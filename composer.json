@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-user-ds",
   "description": "Design-system screens for symfony-user: login, second factor, password, terms, authenticator app",
-  "version": "12.0.20",
+  "version": "12.0.21",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -20,11 +20,11 @@
     "wexample/symfony-user": ">=24.0.0",
     "wexample/symfony-design-system": ">=55.0.0",
     "wexample/symfony-helpers": ">=19.3.0",
-    "wexample/symfony-loader": ">=31.0.0",
+    "wexample/symfony-loader": ">=31.1.0",
     "wexample/symfony-forms": ">=20.0.0",
     "wexample/symfony-tunnels": ">=11.0.5",
     "wexample/symfony-search": ">=10.0.0",
-    "wexample/symfony-ai": ">=10.0.0"
+    "wexample/symfony-ai": ">=11.0.0"
   },
   "repositories": [
     {
