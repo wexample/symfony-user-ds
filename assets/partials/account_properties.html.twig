@@ -4,18 +4,22 @@
     `with_state`: an administrator's concern, not its holder's. -#}
 {%- set account_domain = 'WexampleSymfonyUserDsBundle.common.account::' -%}
 {%- set with_state = with_state|default(false) -%}
+{#- Drawn only when shown: a marker is a node of the page, and one built
+    then left out has no element to stand on. -#}
 {%- set state -%}
-    {%- if account.locked -%}
-        {{ marker('danger', (account_domain ~ 'state.locked') | trans, { compact: true }) }}
-    {%- elseif not account.enabled -%}
-        {{ marker('warning', (account_domain ~ 'state.disabled') | trans, { compact: true }) }}
-    {%- elseif not account.activated -%}
-        {{ marker('info', (account_domain ~ 'state.waiting') | trans, { compact: true }) }}
-    {%- else -%}
-        {{ marker('success', (account_domain ~ 'state.active') | trans, { compact: true }) }}
-    {%- endif -%}
-    {%- if account.password_change_required -%}
-        {{ marker('warning', (account_domain ~ 'state.password_owed') | trans, { compact: true }) }}
+    {%- if with_state -%}
+        {%- if account.locked -%}
+            {{ marker('danger', (account_domain ~ 'state.locked') | trans, { compact: true }) }}
+        {%- elseif not account.enabled -%}
+            {{ marker('warning', (account_domain ~ 'state.disabled') | trans, { compact: true }) }}
+        {%- elseif not account.activated -%}
+            {{ marker('info', (account_domain ~ 'state.waiting') | trans, { compact: true }) }}
+        {%- else -%}
+            {{ marker('success', (account_domain ~ 'state.active') | trans, { compact: true }) }}
+        {%- endif -%}
+        {%- if account.password_change_required -%}
+            {{ marker('warning', (account_domain ~ 'state.password_owed') | trans, { compact: true }) }}
+        {%- endif -%}
     {%- endif -%}
 {%- endset -%}
 {%- set roles -%}
