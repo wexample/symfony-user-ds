@@ -32,7 +32,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
  * What each administrator may then do is AccountAdministrationService's: the
  * roles they administer, the accounts their guards allow, never themselves.
  */
-#[Route(path: '/accounts')]
+#[Route(path: '/accounts', defaults: UserRoute::DEFAULTS)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class AccountsController extends AbstractPagesController
 {

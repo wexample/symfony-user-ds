@@ -8,6 +8,7 @@ use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Component\Security\Http\Attribute\IsGranted;
 use Wexample\SymfonyTunnels\Attribute\TunnelRoute;
 use Wexample\SymfonyTunnels\Controller\AbstractTunnelController;
+use Wexample\SymfonyUser\Routing\UserRoute;
 use Wexample\SymfonyUser\Service\Tunnel\TotpSetup\TotpSetupTunnelManagerService;
 use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
 
@@ -16,7 +17,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
  * /account/authenticator/setup/<step>. Its routes start like the page's, which
  * is what lets a role held until the app is set up walk them (TotpSetupGate).
  */
-#[Route(path: '/account/authenticator/setup/', name: 'user_totp_setup_')]
+#[Route(path: '/account/authenticator/setup/', name: 'user_totp_setup_', defaults: UserRoute::DEFAULTS)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class TotpSetupTunnelController extends AbstractTunnelController
 {

@@ -29,7 +29,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
  * The entry leading here is the application's to add, in the `items` of the
  * user menu.
  */
-#[Route(path: '/account')]
+#[Route(path: '/account', defaults: UserRoute::DEFAULTS)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class ProfileController extends AbstractPagesController
 {

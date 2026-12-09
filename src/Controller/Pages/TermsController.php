@@ -16,7 +16,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
 /**
  * The terms gate: their text, accept, or leave. No third way.
  */
-#[Route(path: '/account/terms')]
+#[Route(path: '/account/terms', defaults: UserRoute::DEFAULTS)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class TermsController extends AbstractPagesController
 {

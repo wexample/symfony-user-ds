@@ -13,7 +13,7 @@ use Wexample\SymfonyUser\Service\FormProcessor\SetPasswordFormProcessor;
 use Wexample\SymfonyUser\Service\PasswordResetService;
 use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
 
-#[Route(path: '/password/')]
+#[Route(path: '/password/', defaults: UserRoute::DEFAULTS)]
 final class PasswordController extends AbstractPagesController
 {
     use SymfonyUserDsBundleClassTrait;

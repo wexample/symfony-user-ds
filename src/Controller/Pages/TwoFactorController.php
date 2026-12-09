@@ -21,7 +21,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
 /**
  * The `auth_form_path` of the firewall: where a login waits for its code.
  */
-#[Route(path: '/login/2fa')]
+#[Route(path: '/login/2fa', defaults: UserRoute::DEFAULTS)]
 final class TwoFactorController extends AbstractPagesController
 {
     use SymfonyUserDsBundleClassTrait;
