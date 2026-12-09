@@ -8,15 +8,9 @@
     {%- include '@WexampleSymfonyUserDsBundle/partials/account_properties.html.twig' -%}
 
     {%- if profile_form -%}
-    <section class="block block--card">
-        <div class="block--title">
-            <span class="block--title-leading">{{ icon('ph:bold/user') }}</span>
-            <span class="block--title-label">{{ '@page::profile.title' | trans }}</span>
-        </div>
-        <div class="block--body">
-            {{ form_load(render_pass, profile_form, '@WexampleSymfonyUserDsBundle/forms/profile_form.html.twig') }}
-        </div>
-    </section>
+    {% component '@WexampleSymfonyDesignSystemBundle/components/block' with { title: '@page::profile.title' | trans, icon: 'ph:bold/user', heading: 'span', card: true } %}
+        {{ form_load(render_pass, profile_form, '@WexampleSymfonyUserDsBundle/forms/profile_form.html.twig') }}
+    {% endcomponent %}
     {%- endif -%}
 
     {#- The groups the account belongs to, where the application has any. -#}
@@ -46,45 +40,33 @@
     </section>
     {%- endif -%}
 
-    <section class="block block--card">
-        <div class="block--title">
-            <span class="block--title-leading">{{ icon('ph:bold/devices') }}</span>
-            <span class="block--title-label">{{ '@page::devices.title' | trans }}</span>
-        </div>
-        <div class="block--body">
-            <p class="text-secondary">{{ '@page::devices.intro' | trans }}</p>
-        </div>
-        <div class="block--footer block--footer--end">
+    {% component '@WexampleSymfonyDesignSystemBundle/components/block' with {
+        title: '@page::devices.title' | trans,
+        description: '@page::devices.intro' | trans,
+        icon: 'ph:bold/devices',
+        heading: 'span',
+        card: true,
+        footer_class: 'block--footer--end',
+    } %}
+        {% slot 'footer' %}
             <form method="post" action="{{ path('user_profile_revoke_devices') }}">
                 <input type="hidden" name="_token" value="{{ csrf_token('profile-revoke-devices') }}">
                 {{ button('ph:bold/prohibit', '@page::devices.revoke' | trans, { type: 'submit' }) }}
             </form>
-        </div>
-    </section>
+        {% endslot %}
+    {% endcomponent %}
 
-    <section class="block block--card">
-        <div class="block--title">
-            <span class="block--title-leading">{{ icon('ph:bold/password') }}</span>
-            <span class="block--title-label">{{ '@page::password.title' | trans }}</span>
-        </div>
-        <div class="block--body">
-            {{ form_load(render_pass, change_password_form, '@WexampleSymfonyUserDsBundle/forms/change_password_form.html.twig') }}
-        </div>
-    </section>
+    {% component '@WexampleSymfonyDesignSystemBundle/components/block' with { title: '@page::password.title' | trans, icon: 'ph:bold/password', heading: 'span', card: true } %}
+        {{ form_load(render_pass, change_password_form, '@WexampleSymfonyUserDsBundle/forms/change_password_form.html.twig') }}
+    {% endcomponent %}
 
     {%- if terms_history -%}
-    <section class="block block--card">
-        <div class="block--title">
-            <span class="block--title-leading">{{ icon('ph:bold/file-text') }}</span>
-            <span class="block--title-label">{{ '@page::terms.title' | trans }}</span>
-        </div>
-        <div class="block--body">
-            {{ properties(terms_history | map(acceptance => {
-                key: acceptance.version,
-                value: date_display(acceptance.acceptedAt, 'date_time_short'),
-                html: true,
-            })) }}
-        </div>
-    </section>
+    {% component '@WexampleSymfonyDesignSystemBundle/components/block' with { title: '@page::terms.title' | trans, icon: 'ph:bold/file-text', heading: 'span', card: true } %}
+        {{ properties(terms_history | map(acceptance => {
+            key: acceptance.version,
+            value: date_display(acceptance.acceptedAt, 'date_time_short'),
+            html: true,
+        })) }}
+    {% endcomponent %}
     {%- endif -%}
 {%- endblock -%}

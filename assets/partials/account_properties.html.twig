@@ -21,7 +21,8 @@
 {%- set roles -%}
     {%- include '@WexampleSymfonyUserDsBundle/partials/roles.html.twig' with { roles: account.roles } -%}
 {%- endset -%}
-<section class="block block--padded">
+{#- Its body inset as `block--padded` insets the block. -#}
+{% component '@WexampleSymfonyDesignSystemBundle/components/block' %}
     {{ properties([
         { key: (account_domain ~ 'field.email') | trans, value: account.email },
         { key: (account_domain ~ 'field.username') | trans, value: account.username ?: '—' },
@@ -30,4 +31,4 @@
         { key: (account_domain ~ 'field.roles') | trans, value: roles, html: true },
         { key: (account_domain ~ 'field.date_last_login') | trans, value: account.date_last_login ? date_display(account.date_last_login, 'date_time_short') : '—', html: true },
     ] | filter(property => property), { columns: true }) }}
-</section>
+{% endcomponent %}
