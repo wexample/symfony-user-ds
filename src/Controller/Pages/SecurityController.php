@@ -16,7 +16,7 @@ use Wexample\SymfonyUser\Service\FormProcessor\MagicLinkRequestFormProcessor;
 use Wexample\SymfonyUser\Service\PostLoginTargetService;
 use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
 
-#[Route(defaults: UserRoute::DEFAULTS)]
+#[Route(options: UserRoute::OPTIONS_NOINDEX)]
 final class SecurityController extends AbstractPagesController
 {
     use SymfonyUserDsBundleClassTrait;

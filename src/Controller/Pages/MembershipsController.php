@@ -24,7 +24,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
  * MembershipManagerInterface of the application. Whoever is neither gets a
  * 404: the group is not theirs to know of.
  */
-#[Route(path: '/memberships', defaults: UserRoute::DEFAULTS)]
+#[Route(path: '/memberships', options: UserRoute::OPTIONS_NOINDEX)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class MembershipsController extends AbstractPagesController
 {

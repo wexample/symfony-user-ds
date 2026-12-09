@@ -20,7 +20,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
  * New codes are made by TotpBackupCodesController, in symfony-user.
  * Setting it up is a tunnel of its own (TotpSetupTunnelController).
  */
-#[Route(path: '/account/authenticator', defaults: UserRoute::DEFAULTS)]
+#[Route(path: '/account/authenticator', options: UserRoute::OPTIONS_NOINDEX)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class TotpController extends AbstractPagesController
 {

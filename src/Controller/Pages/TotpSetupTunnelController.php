@@ -17,7 +17,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
  * /account/authenticator/setup/<step>. Its routes start like the page's, which
  * is what lets a role held until the app is set up walk them (TotpSetupGate).
  */
-#[Route(path: '/account/authenticator/setup/', name: 'user_totp_setup_', defaults: UserRoute::DEFAULTS)]
+#[Route(path: '/account/authenticator/setup/', name: 'user_totp_setup_', options: UserRoute::OPTIONS_NOINDEX)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class TotpSetupTunnelController extends AbstractTunnelController
 {

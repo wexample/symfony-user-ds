@@ -17,7 +17,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
  * Sign in by choosing an account: every one when they are few, a search
  * otherwise. Absent unless the firewall lists AccountPickerAuthenticator.
  */
-#[Route(defaults: UserRoute::DEFAULTS)]
+#[Route(options: UserRoute::OPTIONS_NOINDEX)]
 final class AccountPickerController extends AbstractPagesController
 {
     use SymfonyUserDsBundleClassTrait;

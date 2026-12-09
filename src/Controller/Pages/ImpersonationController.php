@@ -21,7 +21,7 @@ use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
  * whoever lacks its role. While impersonating, the next account, or the way
  * back. One account taken from its own page, too.
  */
-#[Route(path: '/account/impersonate', defaults: UserRoute::DEFAULTS)]
+#[Route(path: '/account/impersonate', options: UserRoute::OPTIONS_NOINDEX)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class ImpersonationController extends AbstractPagesController
 {
