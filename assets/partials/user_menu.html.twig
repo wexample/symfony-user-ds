@@ -25,9 +25,10 @@
     { separator: true },
     { icon: 'ph:bold/sign-out', label: 'WexampleSymfonyUserDsBundle.common.menu::logout' | trans, href: path('user_security_logout') },
 ]) -%}
-{{ button_menu(null, null, entries, {
+{{ button_menu(null, 'WexampleSymfonyUserDsBundle.common.menu::label' | trans, entries, {
+    icon_only: true,
     class: 'button--flat',
     avatar: user.initials,
     menu_align: 'right',
-    attr: { 'aria-label': 'WexampleSymfonyUserDsBundle.common.menu::label' | trans, title: user.displayName },
+    attr: { title: user.displayName },
 }) }}
