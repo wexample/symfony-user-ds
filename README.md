@@ -1,6 +1,6 @@
 # symfony-user-ds
 
-Version: 15.0.0
+Version: 15.0.1
 
 Design-system screens for symfony-user: login, second factor, password, terms, authenticator app
 
