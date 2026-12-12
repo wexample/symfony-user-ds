@@ -10,7 +10,9 @@ use Wexample\SymfonyUserDs\Traits\MembershipGrantsFormTrait;
 
 /**
  * A member added to a group: found by searching — the member class carries
- * `#[Searchable]` —, then given its grants.
+ * `#[Searchable]` and declares the field's context among its contexts,
+ * `SearchContext::FORM_FIELD`, which no other searchable kind of the app may
+ * declare —, then given its grants.
  */
 class MembershipAddForm extends AbstractForm
 {
