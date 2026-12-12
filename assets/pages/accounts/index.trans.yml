@@ -25,7 +25,7 @@ ar:
 hi:
   page_title: खाते
   action:
-    create: 'एक उपयोगकर्ता बनाएँ'
+    create: 'एक उपयोगकर्ता बनाएं'
   page_icon: 'ph:bold/users'
 
 he:
@@ -37,7 +37,7 @@ he:
 fa:
   page_title: حساب‌ها
   action:
-    create: 'یک کاربر ایجاد کنید'
+    create: 'ایجاد یک کاربر'
   page_icon: 'ph:bold/users'
 
 ur:
@@ -59,7 +59,7 @@ ko:
   page_icon: 'ph:bold/users'
 
 bn:
-  page_title: অ্যাকাউন্টস
+  page_title: হিসাবসমূহ
   action:
     create: 'একটি ব্যবহারকারী তৈরি করুন'
   page_icon: 'ph:bold/users'
@@ -67,7 +67,7 @@ bn:
 th:
   page_title: บัญชี
   action:
-    create: สร้างผู้ใช้
+    create: สร้างผู้ใช้งาน
   page_icon: 'ph:bold/users'
 
 de:
@@ -77,7 +77,7 @@ de:
   page_icon: 'ph:bold/users'
 
 fi:
-  page_title: Tilissä
+  page_title: Tilinhallinta
   action:
     create: 'Luo käyttäjä'
   page_icon: 'ph:bold/users'
@@ -101,7 +101,7 @@ es:
   page_icon: 'ph:bold/users'
 
 it:
-  page_title: Conti
+  page_title: Account
   action:
     create: 'Crea un utente'
   page_icon: 'ph:bold/users'
@@ -115,7 +115,7 @@ pt_BR:
 tr:
   page_title: Hesaplar
   action:
-    create: 'Bir kullanıcı oluştur'
+    create: 'Kullanıcı oluştur'
   page_icon: 'ph:bold/users'
 
 vi:

@@ -19,9 +19,9 @@ fr:
     exit: 'Retour à mon compte'
 
 zh:
-  page_title: '以该账户身份登录'
+  page_title: 获取账户身份
   page_icon: 'ph:bold/user-switch'
-  empty: 没有可假装的账户。
+  empty: 没有可获取身份的账户。
   search:
     label: 姓名、电子邮件或用户名
     submit: 搜索
@@ -29,9 +29,9 @@ zh:
     exit: 返回我的账户
 
 ar:
-  page_title: 'الدخول باسم حساب'
+  page_title: 'استعادة هوية حساب'
   page_icon: 'ph:bold/user-switch'
-  empty: 'لا يوجد حساب لتقمصه.'
+  empty: 'لا يوجد أي حساب لاستعادته.'
   search:
     label: 'الاسم أو البريد الإلكتروني أو اسم المستخدم'
     submit: بحث
@@ -39,29 +39,29 @@ ar:
     exit: 'العودة إلى حسابي'
 
 hi:
-  page_title: 'किसी खाते के रूप में लॉग इन करें'
+  page_title: 'एक खाते की पहचान लेना'
   page_icon: 'ph:bold/user-switch'
-  empty: 'नकल करने के लिए कोई खाता नहीं।'
+  empty: 'कोई खाता नहीं है जिसे लिया जा सके।'
   search:
-    label: 'नाम, ईमेल या उपयोगकर्ता नाम'
+    label: 'नाम, ई-मेल या उपयोगकर्ता नाम'
     submit: खोजें
   action:
-    exit: 'मेरे खाते पर वापस जाएं'
+    exit: 'मेरे खाते पर वापस जाएँ'
 
 he:
-  page_title: 'התחברות בשם חשבון'
+  page_title: 'לקחת את הזהות של חשבון'
   page_icon: 'ph:bold/user-switch'
-  empty: 'אין חשבון להתחזות אליו.'
+  empty: 'אין חשבון לקחת את הזהות שלו.'
   search:
     label: 'שם, דוא"ל או שם משתמש'
-    submit: חפש
+    submit: לחפש
   action:
     exit: 'חזרה לחשבון שלי'
 
 fa:
-  page_title: 'ورود به‌جای یک حساب'
+  page_title: 'انتخاب هویت یک حساب'
   page_icon: 'ph:bold/user-switch'
-  empty: 'حسابی برای شبیه‌سازی وجود ندارد.'
+  empty: 'هیچ حسابی برای انتخاب هویت وجود ندارد.'
   search:
     label: 'نام، ایمیل یا نام کاربری'
     submit: جستجو
@@ -69,9 +69,9 @@ fa:
     exit: 'بازگشت به حساب من'
 
 ur:
-  page_title: 'کسی اکاؤنٹ کے طور پر داخل ہوں'
+  page_title: 'اکاؤنٹ کی شناخت حاصل کرنا'
   page_icon: 'ph:bold/user-switch'
-  empty: 'نقالی کرنے کے لیے کوئی اکاؤنٹ نہیں ہے۔'
+  empty: 'کوئی اکاؤنٹ نہیں جس کی شناخت حاصل کی جائے۔'
   search:
     label: 'نام، ای میل یا صارف نام'
     submit: 'تلاش کریں'
@@ -79,9 +79,9 @@ ur:
     exit: 'میرے اکاؤنٹ پر واپس جائیں'
 
 ja:
-  page_title: 'アカウントとしてログイン'
+  page_title: アカウントの身分を取得する
   page_icon: 'ph:bold/user-switch'
-  empty: なりすますアカウントがありません。
+  empty: 取得するアカウントはありません。
   search:
     label: 名前、メールアドレス、またはユーザー名
     submit: 検索
@@ -89,9 +89,9 @@ ja:
     exit: マイアカウントに戻る
 
 ko:
-  page_title: '계정으로 로그인'
+  page_title: '계정의 아이디 가져오기'
   page_icon: 'ph:bold/user-switch'
-  empty: '가장할 계정이 없습니다.'
+  empty: '가져올 계정이 없습니다.'
   search:
     label: '이름, 이메일 또는 사용자 이름'
     submit: 검색
@@ -99,19 +99,19 @@ ko:
     exit: '내 계정으로 돌아가기'
 
 bn:
-  page_title: 'একটি অ্যাকাউন্ট হিসেবে লগইন করুন'
+  page_title: 'একটি অ্যাকাউন্টের পরিচয় গ্রহণ করুন'
   page_icon: 'ph:bold/user-switch'
-  empty: 'নকল করার জন্য কোনো একাউন্ট নেই।'
+  empty: 'গৃহীত কোনো অ্যাকাউন্ট নেই।'
   search:
-    label: 'নাম, ইমেইল বা ইউজারনেম'
-    submit: 'সন্ধান করুন'
+    label: 'নাম, ইমেল অথবা ব্যবহারকারীর নাম'
+    submit: 'অনুসন্ধান করুন'
   action:
-    exit: 'আমার একাউন্টে ফিরে যান'
+    exit: 'আমার অ্যাকাউন্টে ফিরে যান'
 
 th:
-  page_title: 'เข้าสู่ระบบในนามบัญชี'
+  page_title: แอบอ้างบัญชีผู้ใช้
   page_icon: 'ph:bold/user-switch'
-  empty: ไม่มีบัญชีให้ปลอมตัว
+  empty: ไม่มีบัญชีให้แอบอ้าง.
   search:
     label: 'ชื่อ, อีเมล หรือชื่อผู้ใช้'
     submit: ค้นหา
@@ -119,9 +119,9 @@ th:
     exit: กลับสู่บัญชีของฉัน
 
 de:
-  page_title: 'Als Konto anmelden'
+  page_title: 'Die Identität eines Kontos übernehmen'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Kein Konto zum Nachahmen.'
+  empty: 'Kein Konto zum Übernehmen der Identität.'
   search:
     label: 'Name, E-Mail oder Benutzername'
     submit: Suchen
@@ -129,39 +129,39 @@ de:
     exit: 'Zurück zu meinem Konto'
 
 fi:
-  page_title: 'Kirjaudu tilin nimissä'
+  page_title: 'Ota tilin henkilöllisyys'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Ei tilitietoja esitäytettäväksi.'
+  empty: 'Ei tilillä, jonka henkilöllisyyttä voisi ottaa.'
   search:
     label: 'Nimi, sähköposti tai käyttäjätunnus'
     submit: Hae
   action:
-    exit: 'Takaisin omaan tiliini'
+    exit: 'Paluu omaan tiliin'
 
 ru:
-  page_title: 'Войти от имени аккаунта'
+  page_title: 'Взять идентичность аккаунта'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Нет аккаунта для выдачи себя за него.'
+  empty: 'Нет аккаунтов для идентификации.'
   search:
-    label: 'Имя, email или имя пользователя'
+    label: 'Имя, электронная почта или имя пользователя'
     submit: Поиск
   action:
-    exit: 'Вернуться к моему аккаунту'
+    exit: 'Вернуться в мой аккаунт'
 
 pl:
-  page_title: 'Działaj jako inne konto'
+  page_title: 'Przejmij tożsamość konta'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Brak konta do zmiany.'
+  empty: 'Brak kont do przejęcia.'
   search:
-    label: 'Imię, e-mail lub nazwa użytkownika'
+    label: 'Nazwa, e-mail lub nazwa użytkownika'
     submit: Szukaj
   action:
     exit: 'Powrót do mojego konta'
 
 es:
-  page_title: 'Suplantar una cuenta'
+  page_title: 'Tomar la identidad de una cuenta'
   page_icon: 'ph:bold/user-switch'
-  empty: 'No hay cuenta para suplantar.'
+  empty: 'No hay ninguna cuenta de la que tomar la identidad.'
   search:
     label: 'Nombre, correo electrónico o nombre de usuario'
     submit: Buscar
@@ -169,29 +169,29 @@ es:
     exit: 'Volver a mi cuenta'
 
 it:
-  page_title: 'Impersonare un account'
+  page_title: "Prendere l'identità di un account"
   page_icon: 'ph:bold/user-switch'
-  empty: 'Nessun account da impersonare.'
+  empty: "Nessun account di cui prendere l'identità."
   search:
-    label: 'Nome, email o nome utente'
+    label: 'Nome, e-mail o nome utente'
     submit: Cerca
   action:
     exit: 'Torna al mio account'
 
 pt_BR:
-  page_title: 'Entrar como outra conta'
+  page_title: 'Assumir a identidade de uma conta'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Nenhuma conta para imitar.'
+  empty: 'Nenhuma conta para assumir a identidade.'
   search:
     label: 'Nome, e-mail ou nome de usuário'
-    submit: Buscar
+    submit: Pesquisar
   action:
     exit: 'Voltar para minha conta'
 
 tr:
-  page_title: 'Hesap adına oturum aç'
+  page_title: 'Bir hesabın kimliğini alma'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Taklit edilecek hesap yok.'
+  empty: 'Alınacak hesap yok.'
   search:
     label: 'İsim, e-posta veya kullanıcı adı'
     submit: Ara
@@ -199,19 +199,19 @@ tr:
     exit: 'Hesabıma dön'
 
 vi:
-  page_title: 'Đăng nhập dưới danh nghĩa tài khoản'
+  page_title: 'Lấy danh tính của một tài khoản'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Không có tài khoản nào để nhập vai.'
+  empty: 'Không có tài khoản nào để lấy danh tính.'
   search:
-    label: 'Tên, email hoặc tên đăng nhập'
+    label: 'Tên, email hoặc tên người dùng'
     submit: 'Tìm kiếm'
   action:
     exit: 'Quay lại tài khoản của tôi'
 
 id:
-  page_title: 'Masuk sebagai akun'
+  page_title: 'Mengambil identitas akun'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Tidak ada akun untuk ditiru.'
+  empty: 'Tidak ada akun untuk mengambil identitas.'
   search:
     label: 'Nama, email, atau nama pengguna'
     submit: Cari
@@ -219,9 +219,9 @@ id:
     exit: 'Kembali ke akun saya'
 
 nl:
-  page_title: 'Inloggen als account'
+  page_title: 'De identiteit van een account overnemen'
   page_icon: 'ph:bold/user-switch'
-  empty: 'Geen account om te imiteren.'
+  empty: 'Geen account om de identiteit van over te nemen.'
   search:
     label: 'Naam, e-mail of gebruikersnaam'
     submit: Zoeken

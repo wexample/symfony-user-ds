@@ -35,7 +35,7 @@ fa:
 
 ur:
   tab:
-    general: عمومی
+    general: عام
     security: سیکیورٹی
 
 ja:
@@ -65,12 +65,12 @@ de:
 
 fi:
   tab:
-    general: Yleiset
+    general: Yleinen
     security: Turvallisuus
 
 ru:
   tab:
-    general: Основные
+    general: Общие
     security: Безопасность
 
 pl:

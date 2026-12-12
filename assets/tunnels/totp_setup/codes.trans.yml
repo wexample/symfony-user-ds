@@ -9,106 +9,106 @@ fr:
   done: Terminé
 
 zh:
-  intro: 应用已开启。请将这些备份代码安全存放：每个代码可以在没有应用的情况下登录一次。它们只在现在显示。
-  shown: 备份代码只显示过一次，并不会以明文形式保存。新的代码可以在身份验证器页面生成。
+  intro: 应用已激活。请将这些备用代码保存在安全的地方：每个代码都允许在没有应用的情况下登录。它们仅在此时显示。
+  shown: 备用代码只显示一次，不会以明文形式保存。新的代码可以在身份验证器页面生成。
   done: 完成
 
 ar:
-  intro: 'التطبيق قيد التشغيل. احتفظ برموز النسخ الاحتياطي هذه في مكان آمن: كل واحدة منها تستخدم لتسجيل الدخول مرة واحدة، بدون التطبيق. ستظهر فقط الآن.'
-  shown: 'تم عرض رموز النسخ الاحتياطي مرة واحدة ولا يتم الاحتفاظ بها بشكل واضح. يتم إنشاء رموز جديدة من صفحة المصادقة.'
+  intro: 'تم تفعيل التطبيق. احتفظ بهذه الرموز الاحتياطية في مكان آمن: كل رمز يتيح لك الاتصال دون الحاجة للتطبيق. يتم عرضها الآن فقط.'
+  shown: 'تم عرض الرموز الاحتياطية مرة واحدة ولا يتم الاحتفاظ بها بنص واضح. يتم إنشاء رموز جديدة من صفحة المصادق.'
   done: تم
 
 hi:
-  intro: 'ऐप चालू है। इन बैकअप कोड्स को कहीं सुरक्षित रखें: हर एक कोड आपको एक बार साइन इन करने के लिए है, बिना ऐप के। ये केवल अब दिखाए जा रहे हैं।'
-  shown: 'बैकअप कोड्स एक बार दिखाए गए थे और इन्हें स्पष्ट रूप में नहीं रखा गया है। नए कोड्स प्रमाणीकरण पृष्ठ से बनाए जाते हैं।'
-  done: 'हो गया'
+  intro: 'ऐप सक्रिय है। इन बैकअप कोड्स को सुरक्षित रखें: इनमें से प्रत्येक ऐप के बिना लॉगिन करने की अनुमति देता है। ये केवल अब दिखाए जा रहे हैं।'
+  shown: 'बैकअप कोड्स एक बार दिखाए गए हैं और इन्हें स्पष्ट रूप में नहीं रखा गया है। नए कोड्स प्रमाणन पृष्ठ से बनाए जाते हैं।'
+  done: पूर्ण
 
 he:
-  intro: 'האפליקציה פועלת. שמרו את קודי הגיבוי האלה במקום בטוח: כל אחד מהם מאפשר כניסה פעם אחת, ללא האפליקציה. הם מוצגים רק עכשיו.'
-  shown: 'קודי הגיבוי הוצגו פעם אחת ואינם נשמרים בצורה ברורה. קודים חדשים נוצרים מעמוד האותנטיקציה.'
-  done: הושלם
+  intro: 'האפליקציה מופעלת. שמרו את קודי הגיבוי האלה במקום בטוח: כל אחד מהם מאפשר חיבור ללא האפליקציה. הם מוצגים רק עכשיו.'
+  shown: 'קודי הגיבוי הוצגו פעם אחת ואינם נשמרים בצורה גלויה. קודים חדשים נוצרים מדף המאמת.'
+  done: סיים
 
 fa:
-  intro: 'برنامه فعال است. این کدهای پشتیبان را در جایی امن نگه دارید: هر کدام یک بار شما را بدون برنامه وارد می‌کند. این کدها فقط در حال حاضر نمایش داده می‌شوند.'
-  shown: 'کدهای پشتیبان یک بار نمایش داده شدند و به صورت واضح ذخیره نمی‌شوند. کدهای جدید از صفحه تأییدکننده ایجاد می‌شوند.'
-  done: 'انجام شد'
+  intro: 'برنامه فعال شده است. این کدهای پشتیبان را در جای امن نگه دارید: هر یک امکان ورود بدون برنامه را فراهم می‌کند. آن‌ها فقط اکنون نمایش داده می‌شوند.'
+  shown: 'کدهای پشتیبان یک بار نمایش داده شده‌اند و به صورت واضح ذخیره نمی‌شوند. کدهای جدید از صفحه احراز هویت ایجاد می‌شوند.'
+  done: 'تمام شد'
 
 ur:
-  intro: 'ایپ چل رہی ہے۔ ان بیک اپ کوڈز کو کہیں محفوظ رکھیں: ہر ایک کوڈ آپ کو ایک بار سائن ان کرنے کے لیے ہے، بغیر ایپ کے۔ یہ صرف اب دکھائے جا رہے ہیں۔'
-  shown: 'بیک اپ کوڈز ایک بار دکھائے گئے تھے اور انہیں واضح طور پر محفوظ نہیں کیا گیا۔ نئے کوڈز تصدیق کنندہ صفحے سے بنائے جاتے ہیں۔'
+  intro: 'ایپلیکیشن فعال ہو گئی ہے۔ ان بیک اپ کوڈز کو محفوظ جگہ پر رکھیں: ہر ایک ایپلیکیشن کے بغیر لاگ ان کرنے کی اجازت دیتا ہے۔ یہ صرف اب دکھائے جا رہے ہیں۔'
+  shown: 'بیک اپ کوڈز ایک بار دکھائے گئے ہیں اور انہیں واضح طور پر محفوظ نہیں کیا گیا۔ نئے کوڈز مصدقہ صفحے سے بنائے جا سکتے ہیں۔'
   done: 'ہو گیا'
 
 ja:
-  intro: アプリは起動しています。これらのバックアップコードを安全な場所に保管してください：各コードはアプリなしで一度だけサインインできます。コードは今だけ表示されます。
-  shown: バックアップコードは一度だけ表示され、明示的には保持されません。新しいコードは認証アプリのページから生成されます。
+  intro: アプリが有効化されました。これらのバックアップコードは安全な場所に保管してください：それぞれがアプリなしでのログインを可能にします。今だけ表示されています。
+  shown: バックアップコードは一度だけ表示され、平文では保存されません。新しいコードは認証者のページから生成されます。
   done: 完了
 
 ko:
-  intro: '앱이 실행 중입니다. 이 백업 코드를 안전한 곳에 보관하세요: 각 코드는 앱 없이 한 번 로그인할 수 있습니다. 지금만 표시됩니다.'
-  shown: '백업 코드는 한 번만 표시되며, 명확하게 저장되지 않습니다. 새로운 코드는 인증자 페이지에서 생성됩니다.'
+  intro: '앱이 활성화되었습니다. 이 복구 코드를 안전한 곳에 보관하세요: 각각은 앱 없이도 연결할 수 있습니다. 지금만 표시됩니다.'
+  shown: '복구 코드는 한 번만 표시되며 평문으로 저장되지 않습니다. 새로운 코드는 인증기 페이지에서 생성됩니다.'
   done: 완료
 
 bn:
-  intro: 'অ্যাপটি চালু আছে। এই ব্যাকআপ কোডগুলো নিরাপদ জায়গায় রাখুন: প্রতিটি কোড আপনাকে একবার সাইন ইন করতে সাহায্য করবে, অ্যাপ ছাড়াই। এগুলো শুধুমাত্র এখন দেখানো হয়েছে।'
-  shown: 'ব্যাকআপ কোডগুলো একবার দেখানো হয়েছে এবং সাফ অবস্থায় রাখা হয়নি। নতুন কোডগুলো প্রমাণীকরণকারী পৃষ্ঠায় তৈরি করা হয়।'
-  done: 'করা হলো'
+  intro: 'অ্যাপটি সক্রিয় হয়েছে। এই ব্যাকআপ কোডগুলো নিরাপদ স্থানে রাখুন: প্রতিটি কোড অ্যাপ ছাড়া লগইন করতে ব্যবহৃত হয়। এগুলো শুধুমাত্র এখনই প্রদর্শিত হচ্ছে।'
+  shown: 'ব্যাকআপ কোডগুলো একবার প্রদর্শিত হয়েছে এবং সোজা ভাবে সংরক্ষিত হয় না। নতুন কোডগুলো প্রমাণীকরণকারী পৃষ্ঠায় তৈরি হয়।'
+  done: সম্পন্ন
 
 th:
-  intro: 'แอปเปิดอยู่ เก็บรหัสสำรองเหล่านี้ไว้ในที่ปลอดภัย: แต่ละรหัสใช้เข้าสู่ระบบได้ครั้งเดียวโดยไม่ต้องใช้แอป รหัสเหล่านี้จะแสดงเพียงครั้งเดียวเท่านั้น'
-  shown: 'รหัสสำรองแสดงเพียงครั้งเดียวและไม่ถูกเก็บไว้ในรูปแบบที่อ่านได้ รหัสใหม่จะถูกสร้างจากหน้า authenticator'
+  intro: 'แอปพลิเคชันถูกเปิดใช้งานแล้ว เก็บรหัสสำรองเหล่านี้ไว้ในที่ที่ปลอดภัย: แต่ละรหัสอนุญาตให้เชื่อมต่อโดยไม่ต้องใช้แอปพลิเคชัน จะมีการแสดงเฉพาะตอนนี้เท่านั้น'
+  shown: 'รหัสสำรองจะแสดงเพียงครั้งเดียวและจะไม่ถูกเก็บเป็นข้อความธรรมดา รหัสใหม่สามารถสร้างได้จากหน้าตรวจสอบตัวตน'
   done: เสร็จสิ้น
 
 de:
-  intro: 'Die App ist aktiv. Bewahren Sie diese Backup-Codes an einem sicheren Ort auf: Jeder einzelne ermöglicht Ihnen einmal den Zugriff, ohne die App. Sie werden nur jetzt angezeigt.'
-  shown: 'Die Backup-Codes wurden einmal angezeigt und werden nicht im Klartext gespeichert. Neue werden auf der Authenticator-Seite erstellt.'
+  intro: 'Die Anwendung ist aktiviert. Bewahren Sie diese Sicherungscodes an einem sicheren Ort auf: Jeder ermöglicht eine Verbindung ohne die Anwendung. Sie werden nur jetzt angezeigt.'
+  shown: 'Die Sicherungscodes wurden einmal angezeigt und werden nicht im Klartext gespeichert. Neue Codes können über die Seite des Authentifikators erstellt werden.'
   done: Fertig
 
 fi:
-  intro: 'Sovellus on käytössä. Säilytä nämä varakoodit turvallisessa paikassa: jokainen koodi kirjautuu sisään kerran, ilman sovellusta. Ne näytetään vain nyt.'
-  shown: 'Varakoodit näytettiin kerran, eikä niitä säilytetä selväkielisinä. Uudet luodaan autentikoijansivulta.'
+  intro: 'Sovellus on aktivoitu. Säilytä nämä varakoodit turvallisessa paikassa: jokainen mahdollistaa kirjautumisen ilman sovellusta. Ne näkyvät vain nyt.'
+  shown: 'Varakoodit on näytetty kerran, eivätkä ne ole tallennettuna selkeänä. Uusia koodeja luodaan tunnistautumissivulta.'
   done: Valmis
 
 ru:
-  intro: 'Приложение запущено. Сохраните эти резервные коды в надежном месте: каждый из них позволяет вам войти в систему один раз, без приложения. Они показаны только сейчас.'
-  shown: 'Резервные коды были показаны один раз и не хранятся в открытом виде. Новые можно создать на странице аутентификатора.'
+  intro: 'Приложение активировано. Храните эти резервные коды в безопасном месте: каждый из них позволяет подключаться без приложения. Они отображаются только сейчас.'
+  shown: 'Резервные коды были показаны один раз и не сохраняются в открытом виде. Новые коды создаются на странице аутентификатора.'
   done: Готово
 
 pl:
-  intro: 'Aplikacja jest włączona. Zachowaj te kody zapasowe w bezpiecznym miejscu: każdy z nich umożliwia zalogowanie się raz, bez aplikacji. Są wyświetlane tylko teraz.'
-  shown: 'Kody zapasowe zostały wyświetlone raz i nie są przechowywane w formie jawnej. Nowe można wygenerować na stronie uwierzytelniania.'
-  done: Gotowe
+  intro: 'Aplikacja jest aktywna. Zachowaj te kody zapasowe w bezpiecznym miejscu: każdy z nich umożliwia logowanie bez aplikacji. Są wyświetlane tylko teraz.'
+  shown: 'Kody zapasowe zostały wyświetlone raz i nie są przechowywane w postaci jawnej. Nowe kody można utworzyć na stronie uwierzytelniającej.'
+  done: Zakończono
 
 es:
-  intro: 'La aplicación está activa. Guarda estos códigos de respaldo en un lugar seguro: cada uno se utiliza una vez para acceder, sin la aplicación. Solo se muestran ahora.'
-  shown: 'Los códigos de respaldo se mostraron una vez y no se mantienen visibles. Se generan nuevos desde la página del autenticador.'
-  done: Hecho
+  intro: 'La aplicación está activada. Guarda estos códigos de respaldo en un lugar seguro: cada uno permite una conexión sin la aplicación. Solo se muestran ahora.'
+  shown: 'Los códigos de respaldo se mostraron una vez y no se almacenan en texto claro. Se generan nuevos códigos desde la página del autenticador.'
+  done: Listo
 
 it:
-  intro: "L'app è attiva. Tieni questi codici di backup in un luogo sicuro: ognuno di essi ti consente di accedere una sola volta, senza l'app. Vengono mostrati solo ora."
-  shown: "I codici di backup sono stati mostrati una sola volta e non sono conservati in chiaro. Nuovi vengono generati dalla pagina dell'autenticatore."
+  intro: "L'applicazione è attivata. Tieni al sicuro questi codici di emergenza: ognuno consente un accesso senza l'applicazione. Vengono mostrati solo ora."
+  shown: "I codici di emergenza sono stati mostrati una sola volta e non sono conservati in chiaro. Nuovi codici vengono generati dalla pagina dell'autenticatore."
   done: Fatto
 
 pt_BR:
-  intro: 'O aplicativo está ativo. Guarde esses códigos de backup em um lugar seguro: cada um é usado uma vez para fazer login, sem o aplicativo. Eles são exibidos apenas agora.'
-  shown: 'Os códigos de backup foram exibidos uma vez e não são mantidos em claro. Novos são gerados na página do autenticador.'
-  done: Pronto
+  intro: 'O aplicativo está ativado. Guarde estes códigos de recuperação em um lugar seguro: cada um permite uma conexão sem o aplicativo. Eles só são exibidos agora.'
+  shown: 'Os códigos de recuperação foram exibidos uma vez e não são mantidos em texto claro. Novos códigos são gerados a partir da página do autenticador.'
+  done: Concluído
 
 tr:
-  intro: 'Uygulama açık. Bu yedek kodları güvenli bir yerde saklayın: her biri uygulama olmadan bir kez giriş yapmanızı sağlar. Sadece şimdi gösteriliyorlar.'
-  shown: 'Yedek kodlar bir kez gösterildi ve açık olarak saklanmıyor. Yeni olanlar kimlik doğrulayıcı sayfasından oluşturulur.'
-  done: Tamam
+  intro: 'Uygulama etkinleştirildi. Bu yedek kodları güvende saklayın: her biri uygulama olmadan bağlantı sağlar. Sadece şimdi görüntüleniyorlar.'
+  shown: 'Yedek kodlar bir kez görüntülendi ve açıkta tutulmuyor. Yeni kodlar kimlik doğrulama sayfasından oluşturulmaktadır.'
+  done: Tamamlandı
 
 vi:
-  intro: 'Ứng dụng đã được bật. Hãy giữ những mã sao lưu này ở nơi an toàn: mỗi mã chỉ sử dụng một lần để đăng nhập, mà không cần ứng dụng. Chúng chỉ được hiển thị lần này.'
-  shown: 'Các mã sao lưu đã được hiển thị một lần và không được lưu trữ công khai. Các mã mới được tạo từ trang xác thực.'
-  done: 'Đã xong'
+  intro: 'Ứng dụng đã được kích hoạt. Hãy giữ những mã dự phòng này ở nơi an toàn: mỗi mã cho phép đăng nhập mà không cần ứng dụng. Chúng chỉ được hiển thị lúc này.'
+  shown: 'Các mã dự phòng đã được hiển thị một lần và không được lưu ở dạng rõ ràng. Mã mới có thể được tạo từ trang xác thực.'
+  done: 'Hoàn tất'
 
 id:
-  intro: 'Aplikasi sudah aktif. Simpan kode cadangan ini di tempat yang aman: masing-masing dapat digunakan untuk masuk sekali, tanpa aplikasi. Kode ini hanya ditampilkan sekarang.'
-  shown: 'Kode cadangan ditampilkan sekali dan tidak disimpan dengan jelas. Kode baru dibuat dari halaman autentikator.'
-  done: SAME
+  intro: 'Aplikasi diaktifkan. Simpan kode cadangan ini dengan aman: masing-masing memungkinkan koneksi tanpa aplikasi. Mereka hanya ditampilkan sekarang.'
+  shown: 'Kode cadangan ditampilkan sekali dan tidak disimpan dalam bentuk jelas. Kode baru dibuat dari halaman otentikator.'
+  done: Selesai
 
 nl:
-  intro: 'De app is actief. Bewaar deze back-upcodes op een veilige plek: elke code logt je één keer in, zonder de app. Ze worden alleen nu weergegeven.'
-  shown: 'De back-upcodes zijn één keer weergegeven en worden niet in het openbaar bewaard. Nieuwe codes worden gemaakt vanaf de authenticator-pagina.'
+  intro: 'De applicatie is geactiveerd. Bewaar deze herstelcodes op een veilige plaats: elk staat een verbinding zonder de applicatie toe. Ze worden alleen nu weergegeven.'
+  shown: 'De herstelcodes zijn eenmaal weergegeven en worden niet in het openbaar opgeslagen. Nieuwe codes worden aangemaakt vanuit de authenticatorpagina.'
   done: Klaar

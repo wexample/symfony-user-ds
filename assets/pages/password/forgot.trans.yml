@@ -13,10 +13,10 @@ ar:
   page_icon: 'ph:bold/key'
   link_invalid: 'هذا الرابط قد انتهت صلاحيته أو تم استخدامه بالفعل. اطلب رابطًا جديدًا أدناه.'
   action:
-    mailbox: 'افتح صندوق البريد'
+    mailbox: 'فتح صندوق البريد'
   dev_mailbox:
-    title: 'للتطوير فقط'
-    body: 'لا توجد رسائل تغادر هذه الآلة - تم إسقاط الرابط في صندوق البريد الخاص بالتطوير. لا يوجد هذا الصندوق ولا ذلك الصندوق في الإنتاج.'
+    title: 'بيئة التطوير'
+    body: 'لا توجد رسائل بريدية تغادر هذه الآلة — تم إيداع الرابط في صندوق البريد الخاص بالتطوير. لا يوجد لا هذا الصندوق ولا هذه الإضافة في الإنتاج.'
 
 bn:
   page_title: 'পাসওয়ার্ড ভুলে গেছেন?'
@@ -25,8 +25,8 @@ bn:
   action:
     mailbox: 'মেইলবক্স খুলুন'
   dev_mailbox:
-    title: 'শুধুমাত্র উন্নয়নের জন্য'
-    body: 'এই যন্ত্র থেকে কোনো মেইল বের হয় না — লিঙ্কটি উন্নয়ন মেইলবক্সে ফেলা হয়েছে। এই বক্স এবং ওই মেইলবক্স উত্পাদনে নেই।'
+    title: 'ডেভেলপমেন্ট পরিবেশ'
+    body: 'এই মেশিন থেকে কোন ইমেইল বের হয় না — লিঙ্কটি ডেভেলপমেন্ট মেইলবক্সে রাখা হয়েছে। এই প্যানেল বা বক্স উৎপাদনে নেই।'
 
 de:
   page_title: 'Passwort vergessen?'
@@ -35,8 +35,8 @@ de:
   action:
     mailbox: 'Postfach öffnen'
   dev_mailbox:
-    title: 'Nur für Entwickler'
-    body: 'Keine E-Mails verlassen diese Maschine – der Link wurde im Entwicklungs-Postfach abgelegt. Weder dieses Postfach noch das andere Postfach existieren in der Produktion.'
+    title: Entwicklungsumgebung
+    body: 'Keine E-Mail verlässt diese Maschine – der Link wurde im Entwicklungs-Postfach abgelegt. Weder dieser Bereich noch dieses Postfach existieren in der Produktion.'
 
 es:
   page_title: '¿Olvidaste tu contraseña?'
@@ -45,28 +45,28 @@ es:
   action:
     mailbox: 'Abrir la bandeja de entrada'
   dev_mailbox:
-    title: 'Solo para desarrollo'
-    body: 'No se envía correo desde esta máquina — el enlace se dejó en la bandeja de entrada de desarrollo. Ni esta caja ni esa bandeja de entrada existen en producción.'
+    title: 'Entorno de desarrollo'
+    body: 'Ningún correo electrónico sale de esta máquina — el enlace se ha depositado en la bandeja de entrada de desarrollo. Ni este cuadro ni esta bandeja existen en producción.'
 
 fa:
   page_title: 'رمز عبور خود را فراموش کرده‌اید؟'
   page_icon: 'ph:bold/key'
   link_invalid: 'این لینک منقضی شده است یا قبلاً استفاده شده است. برای دریافت لینک جدید در زیر درخواست دهید.'
   action:
-    mailbox: 'ورود به صندوق پستی'
+    mailbox: 'باز کردن صندوق پستی'
   dev_mailbox:
-    title: 'تنها برای توسعه'
-    body: 'هیچ ایمیلی از این دستگاه خارج نمی‌شود — لینک در صندوق پستی توسعه قرار داده شده است. نه این صندوق و نه آن صندوق پستی در محیط تولید وجود ندارد.'
+    title: 'محیط توسعه'
+    body: 'هیچ ایمیلی از این دستگاه خارج نمی‌شود — پیوند در صندوق پستی توسعه قرار داده شده است. نه این بخش و نه این صندوق در تولید وجود ندارند.'
 
 fi:
   page_title: 'Unohditko salasanasi?'
   page_icon: 'ph:bold/key'
   link_invalid: 'Tämä linkki on vanhentunut tai sitä on jo käytetty. Pyydä uutta alla.'
   action:
-    mailbox: 'Avaa postilaatikko'
+    mailbox: 'Avaa sähköpostilaatikko'
   dev_mailbox:
-    title: 'Vain kehittäjille'
-    body: 'Yksikään viesti ei lähde täältä — linkki tiputettiin kehityspostilaatikkoon. Tämä laatikko eikä tuo postilaatikko ole olemassa tuotannossa.'
+    title: Kehitysympäristö
+    body: 'Yhtään sähköpostia ei lähetetä tästä koneesta — linkki on tallennettu kehityssähköpostilaatikkoon. Ei tätä ruutua eikä tätä laatikkoa ole olemassa tuotannossa.'
 
 fr:
   page_title: Mot de passe oublié ?
@@ -85,18 +85,18 @@ he:
   action:
     mailbox: 'פתח את תיבת הדואר'
   dev_mailbox:
-    title: 'לשימוש פיתוח בלבד'
-    body: 'אין דואר שעוזב את המחשב הזה — הקישור הושלך לתיבת הדואר של הפיתוח. לא תיבה זו ולא תיבת הדואר ההיא קיימות בסביבת הייצור.'
+    title: 'סביבת פיתוח'
+    body: 'אין דוא״ל שיוצא מהמכונה הזו — הקישור הונח בתיבת הדואר של הפיתוח. לא תיבה זו ולא ההודעה קיימות בסביבת הייצור.'
 
 hi:
   page_title: 'क्या आप अपना पासवर्ड भूल गए हैं?'
   page_icon: 'ph:bold/key'
   link_invalid: 'यह लिंक समाप्त हो गया है या इसका पहले ही उपयोग किया जा चुका है। नीचे नए के लिए अनुरोध करें।'
   action:
-    mailbox: 'मेलबॉक्स खोलें'
+    mailbox: 'ई-मेल बॉक्स खोलें'
   dev_mailbox:
-    title: 'केवल विकास के लिए'
-    body: 'इस मशीन से कोई मेल नहीं जाता — लिंक विकास मेलबॉक्स में गिरा दिया गया था। न तो यह बॉक्स और न ही वह मेलबॉक्स उत्पादन में मौजूद है।'
+    title: 'विकास पर्यावरण'
+    body: 'कोई भी ई-मेल इस मशीन से नहीं जाता — लिंक विकास ई-मेल बॉक्स में जमा किया गया है। न ही यह बैनर और न ही यह बॉक्स उत्पादन में मौजूद हैं।'
 
 id:
   page_title: 'Lupa kata sandi Anda?'
@@ -105,8 +105,8 @@ id:
   action:
     mailbox: 'Buka kotak surat'
   dev_mailbox:
-    title: 'Hanya untuk pengembangan'
-    body: 'Tidak ada surat yang keluar dari mesin ini — tautan telah dimasukkan ke dalam kotak surat pengembangan. Baik kotak ini maupun kotak surat itu tidak ada di produksi.'
+    title: 'Lingkungan pengembangan'
+    body: 'Tidak ada email yang keluar dari mesin ini — tautan telah ditempatkan di kotak surat pengembangan. Baik kotak ini maupun kotak ini tidak ada di produksi.'
 
 it:
   page_title: 'Hai dimenticato la password?'
@@ -115,8 +115,8 @@ it:
   action:
     mailbox: 'Apri la casella di posta'
   dev_mailbox:
-    title: 'Solo per sviluppo'
-    body: 'Nessuna email lascia questa macchina — il link è stato inserito nella casella di posta per lo sviluppo. Né questa casella né quella casella di posta esistono in produzione.'
+    title: 'Ambiente di sviluppo'
+    body: 'Nessuna email lascia questa macchina — il collegamento è stato depositato nella casella di posta di sviluppo. Né questo riquadro né questa casella esistono in produzione.'
 
 ja:
   page_title: パスワードをお忘れですか？
@@ -125,8 +125,8 @@ ja:
   action:
     mailbox: メールボックスを開く
   dev_mailbox:
-    title: 開発専用
-    body: 'このマシンからメールは送信されません — リンクは開発用メールボックスにドロップされました。このボックスも、そのメールボックスも本番環境には存在しません。'
+    title: 開発環境
+    body: 'このマシンからはメールは送信されません — リンクは開発用メールボックスに保存されました。このセクションとこのボックスは本番環境には存在しません。'
 
 ko:
   page_title: '비밀번호를 잊으셨나요?'
@@ -135,8 +135,8 @@ ko:
   action:
     mailbox: '메일함 열기'
   dev_mailbox:
-    title: '개발 전용'
-    body: '이 기계에서 나가는 메일은 없습니다 — 링크는 개발 메일함에 저장되었습니다. 이 박스나 저 메일함은 운영 환경에 존재하지 않습니다.'
+    title: '개발 환경'
+    body: '이 기계에서 나가는 이메일은 없습니다 — 링크는 개발 메일함에 저장되었습니다. 이 항목이나 이 박스는 프로덕션에 존재하지 않습니다.'
 
 nl:
   page_title: 'Vergeten je wachtwoord?'
@@ -145,8 +145,8 @@ nl:
   action:
     mailbox: 'Open de mailbox'
   dev_mailbox:
-    title: 'Alleen ontwikkeling'
-    body: 'Geen post verlaat deze machine — de link is in de ontwikkelingsmailbox gedropt. Noch deze box, noch die mailbox bestaat in productie.'
+    title: Ontwikkelomgeving
+    body: 'Geen enkele e-mail verlaat deze machine — de link is in de ontwikkelmailbox geplaatst. Noch deze sectie, noch deze box bestaan in productie.'
 
 pl:
   page_title: 'Zapomniałeś hasła?'
@@ -155,8 +155,8 @@ pl:
   action:
     mailbox: 'Otwórz skrzynkę pocztową'
   dev_mailbox:
-    title: 'Tylko dla deweloperów'
-    body: 'Żaden mail nie opuszcza tej maszyny — link został umieszczony w skrzynce pocztowej dewelopera. Ani ta skrzynka, ani tamta skrzynka pocztowa nie istnieją w produkcji.'
+    title: 'Środowisko deweloperskie'
+    body: 'Żaden e-mail nie opuszcza tej maszyny — link został zapisany w skrzynce pocztowej dewelopera. Ani ten komunikat, ani ta skrzynka nie istnieją w produkcji.'
 
 pt_BR:
   page_title: 'Esqueceu sua senha?'
@@ -165,8 +165,8 @@ pt_BR:
   action:
     mailbox: 'Abrir a caixa de entrada'
   dev_mailbox:
-    title: 'Apenas para desenvolvimento'
-    body: 'Nenhum e-mail sai desta máquina — o link foi colocado na caixa de entrada de desenvolvimento. Nem esta caixa nem aquela caixa de entrada existem em produção.'
+    title: 'Ambiente de desenvolvimento'
+    body: 'Nenhum e-mail sai desta máquina — o link foi depositado na caixa de entrada de desenvolvimento. Nem este painel nem esta caixa existem em produção.'
 
 ru:
   page_title: 'Забыли пароль?'
@@ -175,18 +175,18 @@ ru:
   action:
     mailbox: 'Открыть почтовый ящик'
   dev_mailbox:
-    title: 'Только для разработчиков'
-    body: 'Почта не покидает этот компьютер — ссылка была помещена в почтовый ящик разработки. Ни этот ящик, ни тот почтовый ящик не существуют в производственной среде.'
+    title: 'Среда разработки'
+    body: 'Ни одно письмо не покидает эту машину — ссылка была помещена в почтовый ящик разработки. Ни этот блок, ни этот ящик не существуют в продакшене.'
 
 th:
   page_title: 'ลืมรหัสผ่านใช่ไหม?'
   page_icon: 'ph:bold/key'
   link_invalid: 'ลิงก์นี้หมดอายุหรือถูกใช้แล้ว ขอรับลิงก์ใหม่ด้านล่าง.'
   action:
-    mailbox: เปิดกล่องจดหมาย
+    mailbox: เปิดกล่องอีเมล
   dev_mailbox:
-    title: สำหรับการพัฒนาเท่านั้น
-    body: 'ไม่มีอีเมลใดที่ออกจากเครื่องนี้ — ลิงก์ถูกวางในกล่องจดหมายการพัฒนา กล่องนี้หรือกล่องจดหมายดังกล่าวไม่มีอยู่ในสภาพการผลิต.'
+    title: สภาพแวดล้อมการพัฒนา
+    body: 'ไม่มีอีเมลใดออกจากเครื่องนี้ — ลิงก์ถูกฝากไว้ในกล่องอีเมลสำหรับการพัฒนา ทั้งกล่องนี้และช่องนี้ไม่มีอยู่ในสภาพแวดล้อมการผลิต.'
 
 tr:
   page_title: 'Şifrenizi mi unuttunuz?'
@@ -195,8 +195,8 @@ tr:
   action:
     mailbox: 'Posta kutusunu aç'
   dev_mailbox:
-    title: 'Sadece geliştirme'
-    body: 'Bu makineden hiçbir mail çıkmaz — bağlantı geliştirme posta kutusuna bırakıldı. Ne bu kutu ne de o posta kutusu üretimde mevcut.'
+    title: 'Geliştirme Ortamı'
+    body: 'Bu makinadan hiçbir e-posta çıkmıyor — bağlantı geliştirme posta kutusuna bırakıldı. Bu kutucuk veya bu kutu üretimde mevcut değildir.'
 
 ur:
   page_title: 'کیا آپ اپنا پاس ورڈ بھول گئے ہیں؟'
@@ -205,8 +205,8 @@ ur:
   action:
     mailbox: 'میل باکس کھولیں'
   dev_mailbox:
-    title: 'صرف ترقیاتی'
-    body: 'کوئی میل اس مشین سے نہیں نکلتا — یہ لنک ترقیاتی میل باکس میں ڈراپ کیا گیا تھا۔ نہ تو یہ باکس اور نہ ہی وہ میل باکس پروڈکشن میں موجود ہے۔'
+    title: 'ترقیاتی ماحول'
+    body: 'کوئی ای میل اس مشین سے نہیں جاتی — لنک ترقیاتی میل باکس میں رکھا گیا ہے۔ نہ یہ باکس اور نہ ہی یہ جگہ پیداوار میں موجود ہیں۔'
 
 vi:
   page_title: 'Quên mật khẩu của bạn?'
@@ -215,8 +215,8 @@ vi:
   action:
     mailbox: 'Mở hộp thư'
   dev_mailbox:
-    title: 'Chỉ dành cho phát triển'
-    body: 'Không có thư nào rời khỏi máy này — liên kết đã được đặt trong hộp thư phát triển. Cả hộp này và hộp thư đó đều không tồn tại trong sản xuất.'
+    title: 'Môi trường phát triển'
+    body: 'Không có email nào rời khỏi máy này — liên kết đã được lưu vào hộp thư phát triển. Cả khung này và hộp này đều không tồn tại trong môi trường sản xuất.'
 
 zh:
   page_title: 忘记密码了吗？
@@ -225,5 +225,5 @@ zh:
   action:
     mailbox: 打开邮箱
   dev_mailbox:
-    title: 仅限开发使用
-    body: '没有邮件离开这台机器 — 链接被放入开发邮箱。此箱和那个邮箱在生产环境中都不存在。'
+    title: 开发环境
+    body: 没有电子邮件会离开这台机器——链接已放入开发邮箱中。此框和此邮箱在生产环境中不存在。

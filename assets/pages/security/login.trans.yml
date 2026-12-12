@@ -10,42 +10,42 @@ ar:
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'نسيت كلمة المرور؟'
   magic_link: 'بدون كلمة مرور'
-  session_expired: 'انتهت جلستك بعد تركها وحدها. سجّل الدخول مرة أخرى للمتابعة.'
+  session_expired: 'انتهت جلستك بعد فترة من عدم النشاط. قم بتسجيل الدخول للمتابعة.'
 
 bn:
   page_title: 'সাইন ইন'
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'আপনার পাসওয়ার্ড ভুলে গেছেন?'
   magic_link: 'পাসওয়ার্ড ছাড়াই'
-  session_expired: 'আপনার সেশন একা ছেড়ে দেওয়ার পরে বন্ধ হয়ে গেছে। এগিয়ে যাওয়ার জন্য আবার সাইন ইন করুন।'
+  session_expired: 'আপনার সেশন নিষ্ক্রিয় থাকার পর বন্ধ হয়ে গেছে। চালিয়ে যেতে লগ ইন করুন।'
 
 de:
   page_title: Anmelden
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Passwort vergessen?'
   magic_link: 'Ohne Passwort'
-  session_expired: 'Ihre Sitzung wurde beendet, nachdem Sie inaktiv waren. Melden Sie sich erneut an, um fortzufahren.'
+  session_expired: 'Ihre Sitzung wurde nach Inaktivität geschlossen. Melden Sie sich erneut an, um fortzufahren.'
 
 es:
   page_title: 'Iniciar sesión'
   page_icon: 'ph:bold/sign-in'
   forgot_password: '¿Olvidaste tu contraseña?'
   magic_link: 'Sin contraseña'
-  session_expired: 'Tu sesión se cerró después de estar inactiva. Inicia sesión nuevamente para continuar.'
+  session_expired: 'Tu sesión se ha cerrado por inactividad. Vuelve a iniciar sesión para continuar.'
 
 fa:
   page_title: 'ورود به حساب'
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'رمز عبور خود را فراموش کرده‌اید؟'
   magic_link: 'بدون رمز عبور'
-  session_expired: 'نشست شما پس از عدم فعالیت بسته شد. دوباره وارد شوید تا ادامه دهید.'
+  session_expired: 'جلسه شما به دلیل عدم فعالیت بسته شده است. برای ادامه وارد شوید.'
 
 fi:
   page_title: 'Kirjaudu sisään'
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Unohditko salasanasi?'
   magic_link: 'Ilman salasanaa'
-  session_expired: 'Istuntosi suljettiin, koska se jätettiin käyttämättömäksi. Kirjaudu sisään jatkaaksesi.'
+  session_expired: 'Istuntosi on sulkeutunut, koska se on ollut käyttämättömänä. Kirjaudu takaisin sisään jatkaaksesi.'
 
 fr:
   page_title: Connexion
@@ -59,102 +59,102 @@ he:
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'שכחת את הסיסמה שלך?'
   magic_link: 'בלי סיסמה'
-  session_expired: 'הסשן שלך נסגר לאחר שנשארת לבד. התחבר שוב כדי להמשיך.'
+  session_expired: 'הסשן שלך נסגר לאחר שהייתה חוסר פעילות. התחבר שוב כדי להמשיך.'
 
 hi:
   page_title: 'साइन इन'
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'क्या आप अपना पासवर्ड भूल गए?'
   magic_link: 'बिना पासवर्ड के'
-  session_expired: 'आपका सत्र बंद हो गया है क्योंकि इसे अकेला छोड़ दिया गया था। आगे बढ़ने के लिए फिर से साइन इन करें।'
+  session_expired: 'आपका सत्र निष्क्रिय रहने के बाद बंद कर दिया गया है। जारी रखने के लिए फिर से लॉगिन करें।'
 
 id:
   page_title: Masuk
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Lupa kata sandi Anda?'
   magic_link: 'Tanpa kata sandi'
-  session_expired: 'Sesi Anda ditutup setelah ditinggalkan. Masuk kembali untuk melanjutkan.'
+  session_expired: 'Sesi Anda telah ditutup karena tidak aktif. Silakan masuk kembali untuk melanjutkan.'
 
 it:
   page_title: Accedi
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Hai dimenticato la password?'
   magic_link: 'Senza password'
-  session_expired: 'La tua sessione è stata chiusa dopo essere stata inattiva. Accedi di nuovo per continuare.'
+  session_expired: 'La tua sessione è stata chiusa dopo un periodo di inattività. Riconnettiti per continuare.'
 
 ja:
   page_title: サインイン
   page_icon: 'ph:bold/sign-in'
   forgot_password: パスワードをお忘れですか？
   magic_link: パスワードなしで
-  session_expired: 一定時間操作がなかったため、セッションが終了しました。再度サインインして続行してください。
+  session_expired: あなたのセッションは非活動のため終了しました。続行するには再度ログインしてください。
 
 ko:
   page_title: 로그인
   page_icon: 'ph:bold/sign-in'
   forgot_password: '비밀번호를 잊으셨나요?'
   magic_link: '비밀번호 없이'
-  session_expired: '사용자가 이탈한 후 세션이 종료되었습니다. 계속 진행하려면 다시 로그인하세요.'
+  session_expired: '세션이 비활성 상태로 유지되어 종료되었습니다. 계속하려면 다시 로그인하세요.'
 
 nl:
   page_title: Aanmelden
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Vergeten uw wachtwoord?'
   magic_link: 'Zonder een wachtwoord'
-  session_expired: 'Je sessie is gesloten omdat je te lang inactief was. Meld je opnieuw aan om door te gaan.'
+  session_expired: 'Uw sessie is gesloten na inactiviteit. Log opnieuw in om door te gaan.'
 
 pl:
   page_title: 'Zaloguj się'
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Zapomniałeś hasła?'
   magic_link: 'Bez hasła'
-  session_expired: 'Twoja sesja została zamknięta po dłuższym pozostawieniu bezczynności. Zaloguj się ponownie, aby kontynuować.'
+  session_expired: 'Twoja sesja została zakończona z powodu braku aktywności. Zaloguj się ponownie, aby kontynuować.'
 
 pt_BR:
   page_title: Entrar
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Esqueceu sua senha?'
   magic_link: 'Sem senha'
-  session_expired: 'Sua sessão foi encerrada após ficar inativa. Faça o login novamente para continuar.'
+  session_expired: 'Sua sessão foi encerrada após ficar inativa. Reconecte-se para continuar.'
 
 ru:
   page_title: Войти
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Забыли пароль?'
   magic_link: 'Без пароля'
-  session_expired: 'Ваша сессия была закрыта из-за бездействия. Войдите снова, чтобы продолжить.'
+  session_expired: 'Ваша сессия была закрыта из-за неактивности. Пожалуйста, войдите снова, чтобы продолжить.'
 
 th:
   page_title: เข้าสู่ระบบ
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'ลืมรหัสผ่านใช่ไหม?'
   magic_link: ไม่ต้องใช้รหัสผ่าน
-  session_expired: 'เซสชันของคุณถูกปิดหลังจากที่ไม่ได้ใช้งาน โปรดเข้าสู่ระบบอีกครั้งเพื่อดำเนินการต่อ'
+  session_expired: 'เซสชันของคุณถูกปิดหลังจากไม่มีกิจกรรม โปรดเข้าสู่ระบบอีกครั้งเพื่อดำเนินการต่อ.'
 
 tr:
   page_title: 'Giriş yap'
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Şifrenizi mi unuttunuz?'
   magic_link: Şifresiz
-  session_expired: 'Oturumunuz yalnız bırakıldıktan sonra kapatıldı. Devam etmek için tekrar giriş yapın.'
+  session_expired: 'Oturumunuz, etkin olmayan bir süre sonunda kapatıldı. Devam etmek için tekrar giriş yapın.'
 
 ur:
   page_title: 'سائن ان کریں'
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'اپنا پاس ورڈ بھول گئے؟'
   magic_link: 'بغیر پاس ورڈ کے'
-  session_expired: 'آپ کا سیشن بند کر دیا گیا ہے کیونکہ آپ نے اکیلے چھوڑ دیا تھا۔ جاری رکھنے کے لیے دوبارہ سائن ان کریں۔'
+  session_expired: 'آپ کا سیشن غیر فعال رہنے کے بعد بند کر دیا گیا ہے۔ جاری رکھنے کے لئے دوبارہ لاگ ان کریں۔'
 
 vi:
   page_title: 'Đăng nhập'
   page_icon: 'ph:bold/sign-in'
   forgot_password: 'Quên mật khẩu?'
   magic_link: 'Không cần mật khẩu'
-  session_expired: 'Phiên của bạn đã bị đóng sau khi không hoạt động. Vui lòng đăng nhập lại để tiếp tục.'
+  session_expired: 'Phiên của bạn đã hết hạn do không hoạt động. Vui lòng đăng nhập lại để tiếp tục.'
 
 zh:
   page_title: 登录
   page_icon: 'ph:bold/sign-in'
   forgot_password: 忘记密码了吗？
   magic_link: 无需密码
-  session_expired: 您的会话因长时间未活动而被关闭。请重新登录以继续。
+  session_expired: 您的会话因不活动而已关闭。请重新登录以继续。

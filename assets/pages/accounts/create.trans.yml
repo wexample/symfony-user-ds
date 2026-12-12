@@ -11,104 +11,104 @@ fr:
 zh:
   page_title: 创建用户
   page_icon: 'ph:bold/user-plus'
-  intro: 该账户创建时不需要密码。持有人会收到一封邮件以选择密码。
+  intro: 账户创建时没有密码。账户持有人将收到一封电子邮件以选择密码。
 
 ar:
   page_title: 'إنشاء مستخدم'
   page_icon: 'ph:bold/user-plus'
-  intro: 'تم إنشاء الحساب بدون كلمة مرور. يتم إرسال بريد إلى صاحبه لاختيار واحدة.'
+  intro: 'تم إنشاء الحساب بدون كلمة مرور. سيتلقى صاحب الحساب بريدًا إلكترونيًا لاختيار واحدة.'
 
 hi:
   page_title: 'उपयोगकर्ता बनाएं'
   page_icon: 'ph:bold/user-plus'
-  intro: 'खाता बिना पासवर्ड के बनाया गया है। इसके धारक को एक पासवर्ड चुनने के लिए मेल भेजा जाता है।'
+  intro: 'खाता बिना पासवर्ड के बनाया गया है। इसके धारक को एक ई-मेल प्राप्त होगा ताकि वह एक चुन सके।'
 
 he:
   page_title: 'צור משתמש'
   page_icon: 'ph:bold/user-plus'
-  intro: 'החשבון נכתב ללא סיסמה. בעליו מתבקש לבחור אחת דרך מייל שנשלח אליו.'
+  intro: 'החשבון נוצר ללא סיסמה. בעל החשבון מקבל דוא״ל כדי לבחור אחת.'
 
 fa:
-  page_title: 'ایجاد کاربر'
+  page_title: 'کاربر جدید بسازید'
   page_icon: 'ph:bold/user-plus'
-  intro: 'حساب بدون رمز عبور نوشته شده است. دارنده آن ایمیلی برای انتخاب یک رمز دریافت می‌کند.'
+  intro: 'حساب بدون رمز عبور ایجاد می‌شود. دارنده آن یک ایمیل دریافت می‌کند تا یکی انتخاب کند.'
 
 ur:
   page_title: 'ایک صارف بنائیں'
   page_icon: 'ph:bold/user-plus'
-  intro: 'اکاؤنٹ بغیر پاس ورڈ کے بنایا گیا ہے۔ اس کے حامل کو ایک میل بھیجی جاتی ہے تاکہ وہ ایک منتخب کر سکے۔'
+  intro: 'اکاؤنٹ بغیر پاس ورڈ کے بنایا گیا ہے۔ اس کا مالک ایک ای میل وصول کرتا ہے تاکہ وہ ایک منتخب کر سکے۔'
 
 ja:
-  page_title: ユーザーを作成
+  page_title: ユーザーを作成する
   page_icon: 'ph:bold/user-plus'
-  intro: アカウントはパスワードなしで作成されます。保持者にはパスワードを選択するためのメールが送信されます。
+  intro: アカウントはパスワードなしで作成されます。所持者はパスワードを選択するためのメールを受け取ります。
 
 ko:
-  page_title: '사용자 만들기'
+  page_title: '사용자 생성'
   page_icon: 'ph:bold/user-plus'
-  intro: '계정은 비밀번호 없이 생성됩니다. 계정 소유자에게 비밀번호를 선택하라는 이메일이 발송됩니다.'
+  intro: '계정은 비밀번호 없이 생성됩니다. 계정 소유자는 비밀번호를 선택하기 위해 이메일을 받게 됩니다.'
 
 bn:
   page_title: 'একটি ব্যবহারকারী তৈরি করুন'
   page_icon: 'ph:bold/user-plus'
-  intro: 'একাউন্টটি পাসওয়ার্ড ছাড়া লেখা হয়েছে। এর মালিককে একটি মেইল পাঠানো হয় একটি পাসওয়ার্ড বাছাই করার জন্য।'
+  intro: 'অ্যাকাউন্টটি পাসওয়ার্ড ছাড়াই তৈরি হয়। এর মালিক একটি পাসওয়ার্ড চয়ন করার জন্য একটি ইমেল পায়।'
 
 th:
   page_title: สร้างผู้ใช้
   page_icon: 'ph:bold/user-plus'
-  intro: 'บัญชีนี้ถูกสร้างโดยไม่ต้องมีรหัสผ่าน ผู้ใช้จะได้รับอีเมลเพื่อเลือกตั้งรหัสผ่านหนึ่ง'
+  intro: 'บัญชีจะถูกสร้างโดยไม่มีรหัสผ่าน ผู้ถือบัญชีจะได้รับอีเมลเพื่อเลือกตั้งรหัสผ่าน'
 
 de:
   page_title: 'Benutzer erstellen'
   page_icon: 'ph:bold/user-plus'
-  intro: 'Das Konto wird ohne Passwort angelegt. Dem Inhaber wird eine E-Mail gesendet, um ein Passwort auszuwählen.'
+  intro: 'Das Konto wird ohne Passwort erstellt. Der Inhaber erhält eine E-Mail, um eines auszuwählen.'
 
 fi:
-  page_title: 'Luo käyttäjä'
+  page_title: 'Käyttäjän luominen'
   page_icon: 'ph:bold/user-plus'
-  intro: 'Tili luodaan ilman salasanaa. Tilin haltijalle lähetetään sähköposti, jossa hän voi valita salasanan.'
+  intro: 'Tili luodaan ilman salasanaa. Sen haltija saa sähköpostin, jonka avulla hän voi valita salasanan.'
 
 ru:
   page_title: 'Создать пользователя'
   page_icon: 'ph:bold/user-plus'
-  intro: 'Аккаунт создаётся без пароля. Его владельцу отправляется письмо для выбора пароля.'
+  intro: 'Учетная запись создана без пароля. Ее владелец получит электронное письмо для выбора пароля.'
 
 pl:
   page_title: 'Utwórz użytkownika'
   page_icon: 'ph:bold/user-plus'
-  intro: 'Konto jest zakładane bez hasła. Jego posiadacz otrzymuje e-mail, aby wybrać hasło.'
+  intro: 'Konto jest tworzone bez hasła. Jego właściciel otrzyma e-mail, aby wybrać hasło.'
 
 es:
   page_title: 'Crear un usuario'
   page_icon: 'ph:bold/user-plus'
-  intro: 'La cuenta se crea sin una contraseña. Su titular recibe un correo para elegir una.'
+  intro: 'La cuenta se crea sin contraseña. Su titular recibe un correo electrónico para elegir una.'
 
 it:
-  page_title: 'Crea un utente'
+  page_title: 'Creare un utente'
   page_icon: 'ph:bold/user-plus'
-  intro: "L'account è creato senza una password. Al titolare viene inviata un'email per sceglierne una."
+  intro: "L'account viene creato senza password. Il titolare riceverà un'email per sceglierne una."
 
 pt_BR:
   page_title: 'Criar um usuário'
   page_icon: 'ph:bold/user-plus'
-  intro: 'A conta é criada sem uma senha. Seu titular recebe um e-mail para escolher uma.'
+  intro: 'A conta é criada sem senha. O titular recebe um e-mail para escolher uma.'
 
 tr:
   page_title: 'Kullanıcı oluştur'
   page_icon: 'ph:bold/user-plus'
-  intro: 'Hesap şifresiz olarak oluşturulmuştur. Sahibi, bir şifre seçmesi için bir e-posta alır.'
+  intro: 'Hesap şifresiz oluşturulmuştur. Sahibi bir şifre seçmek için bir e-posta alır.'
 
 vi:
   page_title: 'Tạo người dùng'
   page_icon: 'ph:bold/user-plus'
-  intro: 'Tài khoản được tạo mà không cần mật khẩu. Người sở hữu sẽ nhận một email để chọn mật khẩu.'
+  intro: 'Tài khoản được tạo mà không cần mật khẩu. Chủ tài khoản sẽ nhận được một email để chọn mật khẩu.'
 
 id:
   page_title: 'Buat pengguna'
   page_icon: 'ph:bold/user-plus'
-  intro: 'Akun dibuat tanpa kata sandi. Pemegangnya akan menerima email untuk memilih satu.'
+  intro: 'Akun dibuat tanpa kata sandi. Pemiliknya akan menerima email untuk memilih satu.'
 
 nl:
   page_title: 'Een gebruiker aanmaken'
   page_icon: 'ph:bold/user-plus'
-  intro: 'Het account wordt aangemaakt zonder een wachtwoord. De houder ontvangt een e-mail om er een te kiezen.'
+  intro: 'Het account wordt aangemaakt zonder wachtwoord. De houder ontvangt een e-mail om er een te kiezen.'

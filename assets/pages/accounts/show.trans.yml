@@ -50,20 +50,20 @@ zh:
   roles:
     title: 角色
   done:
-    deactivate: 账户已停用，无法再登录。
+    deactivate: 账户已被禁用，无法再登录。
     reactivate: 账户已重新激活。
-    lock: 账户已锁定。
+    lock: 账户已被锁定。
     unlock: 账户已解锁。
-    password-mail: 邮件正在发送中。
+    password-mail: 邮件已发送。
   refused:
-    role_not_assignable: 此角色无法分配。
-    email_domain_not_allowed: 此角色要求使用其他域名的地址。
-    exclusive_roles: 这两个角色不能同时拥有。
-    target_out_of_scope: 此账户无法管理。
-    self_deactivation: 账户不能自我停用。
-    self_demotion: 账户不能自我降级。
-    last_protected_role_holder: 这个角色将没有活跃的持有者。
-    account_inactive: 此账户无法登录，因此不发送任何邮件。
+    role_not_assignable: 该角色无法由您分配。
+    email_domain_not_allowed: 该角色需要其他域的地址。
+    exclusive_roles: 这两个角色不能同时存在。
+    target_out_of_scope: 该账户不属于您管理。
+    self_deactivation: 账户无法自我禁用。
+    self_demotion: 账户无法撤销自己的角色。
+    last_protected_role_holder: 该角色将没有有效的持有者。
+    account_inactive: 该账户无法登录，未发送任何邮件。
   activity:
     title: 最近活动
 
@@ -74,19 +74,19 @@ ar:
     title: الأدوار
   done:
     deactivate: 'تم تعطيل الحساب. لم يعد بإمكانه تسجيل الدخول.'
-    reactivate: 'تم تفعيل الحساب مرة أخرى.'
+    reactivate: 'عاد الحساب ليكون نشطًا مرة أخرى.'
     lock: 'تم قفل الحساب.'
-    unlock: 'تم فتح الحساب.'
-    password-mail: 'البريد في طريقه إليك.'
+    unlock: 'تم إلغاء قفل الحساب.'
+    password-mail: 'تم إرسال البريد.'
   refused:
-    role_not_assignable: 'لا يمكنك منح هذا الدور.'
-    email_domain_not_allowed: 'يطلب هذا الدور عنوان بريد إلكتروني من نطاق آخر.'
-    exclusive_roles: 'لا يمكن الاحتفاظ بهذين الدورين معًا.'
+    role_not_assignable: 'هذا الدور ليس لك لتمنحه.'
+    email_domain_not_allowed: 'هذا الدور يتطلب عنوان بريد إلكتروني من نطاق آخر.'
+    exclusive_roles: 'هاتان الدورتان لا يمكن أن تجتمعا معًا.'
     target_out_of_scope: 'هذا الحساب ليس لك لإدارته.'
-    self_deactivation: 'لا يمكن للحساب تعطيل نفسه.'
-    self_demotion: 'لا يمكن للحساب سحب دوره الخاص.'
-    last_protected_role_holder: 'سيبقى هذا الدور دون حامل نشط.'
-    account_inactive: 'لا يمكن لهذا الحساب تسجيل الدخول، لذا لن يتم إرسال بريد.'
+    self_deactivation: 'لا يمكن للحساب أن يعطل نفسه.'
+    self_demotion: 'لا يمكن للحساب أن يسحب دوره الخاص.'
+    last_protected_role_holder: 'سيبقى هذا الدور بدون حامل نشط.'
+    account_inactive: 'لا يمكن لهذا الحساب تسجيل الدخول، ولن يتم إرسال أي بريد إلكتروني له.'
   activity:
     title: 'النشاط الأخير'
 
@@ -96,66 +96,66 @@ hi:
   roles:
     title: भूमिकाएँ
   done:
-    deactivate: 'खाता निष्क्रिय हो गया है। अब यह साइन इन नहीं होता।'
-    reactivate: 'खाता फिर से सक्रिय हो गया है।'
-    lock: 'खाता लॉक कर दिया गया है।'
-    unlock: 'खाता अनलॉक कर दिया गया है।'
-    password-mail: 'मेल भेजी जा रही है।'
+    deactivate: 'खाता निष्क्रिय है। यह अब कनेक्ट नहीं होता।'
+    reactivate: 'खाता फिर से सक्रिय है।'
+    lock: 'खाता लॉक किया गया है।'
+    unlock: 'खाता अनलॉक किया गया है।'
+    password-mail: 'ईमेल भेज दिया गया है।'
   refused:
     role_not_assignable: 'यह भूमिका आपको देने के लिए नहीं है।'
-    email_domain_not_allowed: 'यह भूमिका किसी अन्य डोमेन के पते की मांग करती है।'
-    exclusive_roles: 'ये दो भूमिकाएँ कभी एक साथ नहीं रखी जातीं।'
-    target_out_of_scope: 'यह खाता आपके प्रशासन के लिए नहीं है।'
-    self_deactivation: 'एक खाता अपने आप को निष्क्रिय नहीं कर सकता।'
-    self_demotion: 'एक खाता अपनी भूमिका नहीं छीन सकता।'
-    last_protected_role_holder: 'यह भूमिका सक्रिय धारक के बिना रह जाएगी।'
-    account_inactive: 'यह खाता साइन इन नहीं कर सकता, इसलिए इसे कोई मेल नहीं भेजी जाती।'
+    email_domain_not_allowed: 'इस भूमिका के लिए किसी अन्य डोमेन का पता चाहिए।'
+    exclusive_roles: 'ये दोनों भूमिकाएँ कभी साथ नहीं आतीं।'
+    target_out_of_scope: 'यह खाता आपके प्रशासन में नहीं है।'
+    self_deactivation: 'एक खाता स्वयं को निष्क्रिय नहीं कर सकता।'
+    self_demotion: 'एक खाता अपनी भूमिका को खुद नहीं हटा सकता।'
+    last_protected_role_holder: 'यह भूमिका सक्रिय धारक के बिना रहेगी।'
+    account_inactive: 'यह खाता कनेक्ट नहीं हो सकता, इसे कोई ईमेल नहीं भेजा गया।'
   activity:
     title: 'हाल की गतिविधि'
 
 he:
-  page_title: חשבונך
+  page_title: חשבון
   page_icon: 'ph:bold/user'
   roles:
     title: תפקידים
   done:
-    deactivate: 'החשבון מושבת. לא ניתן להיכנס אליו יותר.'
+    deactivate: 'החשבון הושבת. הוא לא מתחבר יותר.'
     reactivate: 'החשבון שוב פעיל.'
     lock: 'החשבון נעול.'
-    unlock: 'החשבון שוחרר.'
-    password-mail: 'המייל בדרך.'
+    unlock: 'החשבון פתוח.'
+    password-mail: 'המייל נשלח.'
   refused:
-    role_not_assignable: 'תפקיד זה אינו ברשותך לתת.'
+    role_not_assignable: 'תפקיד זה לא שלך לתת.'
     email_domain_not_allowed: 'תפקיד זה דורש כתובת מדומיין אחר.'
-    exclusive_roles: 'שני התפקידים הללו לא יכולים להתקיים יחד.'
-    target_out_of_scope: 'החשבון הזה אינו שלך לנהל.'
-    self_deactivation: 'חשבון אינו יכול להשבית את עצמו.'
-    self_demotion: 'חשבון אינו יכול לקחת את תפקידו שלו.'
+    exclusive_roles: 'שני התפקידים הללו לא יכולים להיות יחד.'
+    target_out_of_scope: 'החשבון הזה לא שלך לנהל.'
+    self_deactivation: 'חשבון לא יכול להשבית את עצמו.'
+    self_demotion: 'חשבון לא יכול להוריד את התפקיד שלו.'
     last_protected_role_holder: 'תפקיד זה יישאר ללא מחזיק פעיל.'
-    account_inactive: 'החשבון הזה אינו יכול להיכנס, ולכן לא נשלח אליו מייל.'
+    account_inactive: 'החשבון הזה לא יכול להתחבר, אף מייל לא נשלח אליו.'
   activity:
     title: 'פעילות אחרונה'
 
 fa:
-  page_title: 'حساب کاربری'
+  page_title: حساب
   page_icon: 'ph:bold/user'
   roles:
     title: نقش‌ها
   done:
-    deactivate: 'حساب کاربری غیرفعال شد. دیگر وارد نمی‌شود.'
-    reactivate: 'حساب کاربری دوباره فعال شد.'
-    lock: 'حساب کاربری قفل شد.'
-    unlock: 'حساب کاربری باز شد.'
-    password-mail: 'ایمیل در راه است.'
+    deactivate: 'حساب غیرفعال شده است. دیگر نمی‌تواند وارد شود.'
+    reactivate: 'حساب دوباره فعال شده است.'
+    lock: 'حساب قفل شده است.'
+    unlock: 'حساب باز شده است.'
+    password-mail: 'ایمیل ارسال شد.'
   refused:
-    role_not_assignable: 'این نقش قابل واگذاری نیست.'
-    email_domain_not_allowed: 'این نقش به آدرس دامنه دیگری نیاز دارد.'
-    exclusive_roles: 'این دو نقش هرگز به طور همزمان نمی‌توانند وجود داشته باشند.'
-    target_out_of_scope: 'این حساب کاربری متعلق به شما نیست.'
+    role_not_assignable: 'این نقش متعلق به شما نیست که بدهید.'
+    email_domain_not_allowed: 'این نقش به آدرسی از دامنه‌ای دیگر نیاز دارد.'
+    exclusive_roles: 'این دو نقش هرگز با هم نمی‌روند.'
+    target_out_of_scope: 'این حساب متعلق به شما نیست که مدیریت کنید.'
     self_deactivation: 'یک حساب نمی‌تواند خود را غیرفعال کند.'
-    self_demotion: 'یک حساب نمی‌تواند نقش خود را از دست بدهد.'
-    last_protected_role_holder: 'این نقش بدون یک صاحب فعال رها می‌شود.'
-    account_inactive: 'این حساب نمی‌تواند وارد شود، بنابراین ایمیلی ارسال نمی‌شود.'
+    self_demotion: 'یک حساب نمی‌تواند نقش خود را بردارد.'
+    last_protected_role_holder: 'این نقش بدون دارنده فعال باقی می‌ماند.'
+    account_inactive: 'این حساب نمی‌تواند وارد شود، هیچ ایمیلی برایش ارسال نمی‌شود.'
   activity:
     title: 'فعالیت‌های اخیر'
 
@@ -165,43 +165,43 @@ ur:
   roles:
     title: کردار
   done:
-    deactivate: 'اکاؤنٹ غیر فعال ہو گیا ہے۔ اب یہ لاگ ان نہیں ہو گا۔'
-    reactivate: 'اکاؤنٹ دوبارہ فعال ہو گیا ہے۔'
-    lock: 'اکاؤنٹ لاک ہو گیا ہے۔'
-    unlock: 'اکاؤنٹ انلاک ہو گیا ہے۔'
-    password-mail: 'میل راستے میں ہے۔'
+    deactivate: 'اکاؤنٹ غیر فعال ہو چکا ہے۔ یہ اب لاگ ان نہیں ہو سکتا۔'
+    reactivate: 'اکاؤنٹ دوبارہ فعال ہو چکا ہے۔'
+    lock: 'اکاؤنٹ بند کر دیا گیا ہے۔'
+    unlock: 'اکاؤنٹ کھول دیا گیا ہے۔'
+    password-mail: 'ای میل بھیج دی گئی ہے۔'
   refused:
-    role_not_assignable: 'یہ کردار آپ کا دینے کے لیے نہیں ہے۔'
-    email_domain_not_allowed: 'یہ کردار دوسرے ڈومین کے ایڈریس کی طلب کرتا ہے۔'
-    exclusive_roles: 'یہ دو کردار کبھی بھی اکٹھے نہیں رکھے جاتے۔'
-    target_out_of_scope: 'یہ اکاؤنٹ آپ کے انتظام کے لیے نہیں ہے۔'
-    self_deactivation: 'اکاؤنٹ خود کو غیر فعال نہیں کر سکتا۔'
-    self_demotion: 'اکاؤنٹ اپنے ہی کردار کو نہیں لے سکتا۔'
-    last_protected_role_holder: 'یہ کردار بغیر ایک فعال حامل کے چھوڑ دیا جائے گا۔'
-    account_inactive: 'یہ اکاؤنٹ لاگ ان نہیں ہو سکتا، اس لیے اسے کوئی میل نہیں بھیجی جائے گی۔'
+    role_not_assignable: 'یہ کردار آپ کے دینے کے لیے نہیں ہے۔'
+    email_domain_not_allowed: 'یہ کردار کسی دوسرے ڈومین کے ایڈریس کی ضرورت ہے۔'
+    exclusive_roles: 'یہ دونوں کردار کبھی ایک ساتھ نہیں ہوتے۔'
+    target_out_of_scope: 'یہ اکاؤنٹ آپ کا نہیں ہے کہ اس کا انتظام کریں۔'
+    self_deactivation: 'ایک اکاؤنٹ خود کو غیر فعال نہیں کر سکتا۔'
+    self_demotion: 'ایک اکاؤنٹ اپنے ہی کردار کو نہیں ہٹا سکتا۔'
+    last_protected_role_holder: 'یہ کردار بغیر کسی فعال حامل کے رہ جائے گا۔'
+    account_inactive: 'یہ اکاؤنٹ لاگ ان نہیں کر سکتا، کوئی ای میل بھیجنا نہیں۔'
   activity:
-    title: 'حالیہ سرگرمی'
+    title: 'حال ہی کی سرگرمی'
 
 ja:
   page_title: アカウント
   page_icon: 'ph:bold/user'
   roles:
-    title: 役割
+    title: ロール
   done:
-    deactivate: アカウントは無効化されました。サインインできません。
-    reactivate: アカウントは再びアクティブになりました。
-    lock: アカウントはロックされました。
+    deactivate: アカウントは無効化されています。ログインできません。
+    reactivate: アカウントは再びアクティブです。
+    lock: アカウントはロックされています。
     unlock: アカウントはロック解除されました。
-    password-mail: メールは送信中です。
+    password-mail: メールが送信されました。
   refused:
-    role_not_assignable: この役割はあなたが与えることはできません。
-    email_domain_not_allowed: この役割には別のドメインのアドレスが必要です。
-    exclusive_roles: これらの2つの役割は同時に保持できません。
+    role_not_assignable: このロールはあなたが与えることのできるものではありません。
+    email_domain_not_allowed: このロールには別のドメインのメールアドレスが必要です。
+    exclusive_roles: これらの2つのロールは一緒には存在できません。
     target_out_of_scope: このアカウントはあなたが管理するものではありません。
-    self_deactivation: アカウントは自分自身を無効化できません。
-    self_demotion: アカウントは自分の役割を剥奪することはできません。
-    last_protected_role_holder: この役割はアクティブな保有者がいなくなります。
-    account_inactive: このアカウントはサインインできないため、メールは送信されません。
+    self_deactivation: アカウントは自分自身を無効化することはできません。
+    self_demotion: アカウントは自分のロールを取り消すことはできません。
+    last_protected_role_holder: このロールはアクティブな保持者がいなくなります。
+    account_inactive: このアカウントはログインできず、メールは送信されません。
   activity:
     title: 最近の活動
 
@@ -213,41 +213,41 @@ ko:
   done:
     deactivate: '계정이 비활성화되었습니다. 더 이상 로그인할 수 없습니다.'
     reactivate: '계정이 다시 활성화되었습니다.'
-    lock: '계정이 잠겼습니다.'
-    unlock: '계정의 잠금이 해제되었습니다.'
-    password-mail: '메일이 발송 중입니다.'
+    lock: '계정이 잠금 상태입니다.'
+    unlock: '계정이 잠금 해제되었습니다.'
+    password-mail: '메일이 발송되었습니다.'
   refused:
     role_not_assignable: '이 역할은 부여할 수 없습니다.'
-    email_domain_not_allowed: '이 역할은 다른 도메인의 주소를 요구합니다.'
-    exclusive_roles: '이 두 역할은 동시에 가질 수 없습니다.'
-    target_out_of_scope: '이 계정은 귀하가 관리할 수 없습니다.'
+    email_domain_not_allowed: '이 역할은 다른 도메인의 이메일 주소를 요구합니다.'
+    exclusive_roles: '이 두 역할은 함께 사용할 수 없습니다.'
+    target_out_of_scope: '이 계정은 관리할 수 없습니다.'
     self_deactivation: '계정은 스스로 비활성화할 수 없습니다.'
-    self_demotion: '계정은 자신의 역할을 제거할 수 없습니다.'
-    last_protected_role_holder: '이 역할은 활성 소유자가 없어질 것입니다.'
-    account_inactive: '이 계정은 로그인할 수 없으므로 메일이 발송되지 않습니다.'
+    self_demotion: '계정은 자신의 역할을 철회할 수 없습니다.'
+    last_protected_role_holder: '이 역할은 활성 소지자가 없어질 것입니다.'
+    account_inactive: '이 계정은 로그인할 수 없으며, 메일이 발송되지 않습니다.'
   activity:
     title: '최근 활동'
 
 bn:
-  page_title: অ্যাকাউন্ট
+  page_title: একাউন্ট
   page_icon: 'ph:bold/user'
   roles:
     title: ভূমিকা
   done:
-    deactivate: 'অ্যাকাউন্ট অকার্যকর করা হয়েছে। এটি আর সাইন ইন হয় না।'
-    reactivate: 'অ্যাকাউন্ট আবার সক্রিয়।'
-    lock: 'অ্যাকাউন্ট লক করা হয়েছে।'
-    unlock: 'অ্যাকাউন্ট আনলক করা হয়েছে।'
-    password-mail: 'মেইলটি পথে আছে।'
+    deactivate: 'একাউন্টটি নিষ্ক্রিয় করা হয়েছে। এটি আর লগ ইন করতে পারে না।'
+    reactivate: 'একাউন্টটি আবার সক্রিয় হয়েছে।'
+    lock: 'একাউন্টটি ব্লক করা হয়েছে।'
+    unlock: 'একাউন্টটি আনলক করা হয়েছে।'
+    password-mail: 'ইমেইলটি পাঠানো হয়েছে।'
   refused:
-    role_not_assignable: 'এই ভূমিকা আপনার দেওয়ার জন্য নয়।'
-    email_domain_not_allowed: 'এই ভূমিকা অন্য ডোমেইনের ঠিকানা দাবি করে।'
-    exclusive_roles: 'এই দুটি ভূমিকা একসাথে ধারণ করা হয় না।'
-    target_out_of_scope: 'এই অ্যাকাউন্ট আপনার প্রশাসনের আওতায় নেই।'
-    self_deactivation: 'একটি অ্যাকাউন্ট নিজেকে অকার্যকর করতে পারে না।'
-    self_demotion: 'একটি অ্যাকাউন্ট তার নিজস্ব ভূমিকা সরাতে পারে না।'
-    last_protected_role_holder: 'এই ভূমিকা একটি সক্রিয় ধারক ছাড়া থাকবে।'
-    account_inactive: 'এই অ্যাকাউন্ট সাইন ইন করতে পারে না, তাই এটি কোন মেইল পাঠানো হয় না।'
+    role_not_assignable: 'এই ভূমিকা আপনার দ্বারা দেওয়া যাবে না।'
+    email_domain_not_allowed: 'এই ভূমিকার জন্য অন্য ডোমেইনের একটি ঠিকানার প্রয়োজন।'
+    exclusive_roles: 'এই দুটি ভূমিকা কখনো একসাথে যাবে না।'
+    target_out_of_scope: 'এই একাউন্টটি আপনার প্রশাসন করার নয়।'
+    self_deactivation: 'একটি একাউন্ট নিজেকে নিষ্ক্রিয় করতে পারে না।'
+    self_demotion: 'একটি একাউন্ট তার নিজের ভূমিকা প্রত্যাহার করতে পারে না।'
+    last_protected_role_holder: 'এই ভূমিকা সক্রিয় কোনো ধারকের ছাড়া থাকবে।'
+    account_inactive: 'এই একাউন্টটি লগ ইন করতে পারে না, কোনও ইমেইল পাঠানো হয়নি।'
   activity:
     title: 'সাম্প্রতিক কার্যকলাপ'
 
@@ -259,18 +259,18 @@ th:
   done:
     deactivate: 'บัญชีถูกปิดใช้งานแล้ว ไม่สามารถเข้าสู่ระบบได้อีกต่อไป'
     reactivate: บัญชีเปิดใช้งานอีกครั้งแล้ว
-    lock: บัญชีถูกล็อกแล้ว
-    unlock: บัญชีถูกปลดล็อกแล้ว
-    password-mail: อีเมลกำลังถูกส่งไป
+    lock: บัญชีถูกล็อค
+    unlock: บัญชีถูกปลดล็อค
+    password-mail: อีเมลส่งออกแล้ว
   refused:
     role_not_assignable: บทบาทนี้ไม่สามารถมอบให้คุณได้
     email_domain_not_allowed: บทบาทนี้ต้องการที่อยู่อีเมลจากโดเมนอื่น
-    exclusive_roles: บทบาททั้งสองนี้ไม่สามารถถือร่วมกันได้
+    exclusive_roles: บทบาททั้งสองนี้ไม่สามารถอยู่ด้วยกันได้
     target_out_of_scope: บัญชีนี้ไม่ใช่ของคุณที่จะจัดการ
     self_deactivation: บัญชีไม่สามารถปิดใช้งานตัวเองได้
-    self_demotion: บัญชีไม่สามารถเอาบทบาทของตัวเองออกได้
-    last_protected_role_holder: บทบาทนี้จะไม่มีผู้ถือที่ใช้งานอยู่
-    account_inactive: 'บัญชีนี้ไม่สามารถเข้าสู่ระบบได้ จึงไม่ส่งอีเมล'
+    self_demotion: บัญชีไม่สามารถถอนบทบาทของตัวเองได้
+    last_protected_role_holder: บทบาทนี้จะไม่มีผู้ถือครองที่ใช้งานอยู่
+    account_inactive: 'บัญชีนี้ไม่สามารถเข้าสู่ระบบได้ ไม่มีอีเมลถูกส่งไปยังบัญชีนี้'
   activity:
     title: กิจกรรมล่าสุด
 
@@ -284,16 +284,16 @@ de:
     reactivate: 'Das Konto ist wieder aktiv.'
     lock: 'Das Konto ist gesperrt.'
     unlock: 'Das Konto ist entsperrt.'
-    password-mail: 'Die E-Mail ist unterwegs.'
+    password-mail: 'Die E-Mail wurde gesendet.'
   refused:
-    role_not_assignable: 'Diese Rolle kann nicht vergeben werden.'
-    email_domain_not_allowed: 'Diese Rolle erfordert eine Adresse einer anderen Domain.'
-    exclusive_roles: 'Diese beiden Rollen können nie gemeinsam gehalten werden.'
-    target_out_of_scope: 'Dieses Konto gehört nicht zu Ihren verwaltbaren Konten.'
+    role_not_assignable: 'Diese Rolle dürfen Sie nicht vergeben.'
+    email_domain_not_allowed: 'Diese Rolle erfordert eine Adresse aus einer anderen Domain.'
+    exclusive_roles: 'Diese beiden Rollen schließen sich gegenseitig aus.'
+    target_out_of_scope: 'Dieses Konto gehört nicht Ihnen zur Verwaltung.'
     self_deactivation: 'Ein Konto kann sich nicht selbst deaktivieren.'
-    self_demotion: 'Ein Konto kann sich seine eigene Rolle nicht entziehen.'
-    last_protected_role_holder: 'Diese Rolle würde ohne aktiven Inhaber bleiben.'
-    account_inactive: 'Dieses Konto kann sich nicht anmelden, daher wird keine E-Mail gesendet.'
+    self_demotion: 'Ein Konto kann seine eigene Rolle nicht ablegen.'
+    last_protected_role_holder: 'Diese Rolle hätte keinen aktiven Inhaber mehr.'
+    account_inactive: 'Dieses Konto kann sich nicht anmelden, es wird keine E-Mail gesendet.'
   activity:
     title: 'Letzte Aktivitäten'
 
@@ -303,20 +303,20 @@ fi:
   roles:
     title: Roolit
   done:
-    deactivate: 'Tili on poistettu käytöstä. Se ei enää kirjaudu sisään.'
+    deactivate: 'Tili on deaktivoitu. Se ei voi enää kirjautua sisään.'
     reactivate: 'Tili on jälleen aktiivinen.'
     lock: 'Tili on lukittu.'
     unlock: 'Tili on avattu.'
-    password-mail: 'Sähköposti on matkalla.'
+    password-mail: 'Sähköposti on lähetetty.'
   refused:
-    role_not_assignable: 'Tätä roolia ei voi antaa sinulle.'
-    email_domain_not_allowed: 'Tämä rooli vaatii toisen verkkotunnuksen osoitteen.'
-    exclusive_roles: 'Näitä kahta roolia ei voi pitää yhdessä.'
-    target_out_of_scope: 'Tätä tiliä et voi hallita.'
-    self_deactivation: 'Tili ei voi poistaa itseään käytöstä.'
-    self_demotion: 'Tili ei voi ottaa omaa rooliaan pois.'
+    role_not_assignable: 'Tätä roolia ei voi antaa sinä.'
+    email_domain_not_allowed: 'Tämä rooli vaatii eri domainin sähköpostiosoitteen.'
+    exclusive_roles: 'Nämä kaksi roolia eivät koskaan sovi yhteen.'
+    target_out_of_scope: 'Tämä tili ei ole sinun hallittavissasi.'
+    self_deactivation: 'Tili ei voi deaktivoida itseään.'
+    self_demotion: 'Tili ei voi poistaa omaa rooliaan.'
     last_protected_role_holder: 'Tämä rooli jäisi ilman aktiivista haltijaa.'
-    account_inactive: 'Tämä tili ei voi kirjautua sisään, joten sille ei lähetetä sähköpostia.'
+    account_inactive: 'Tili ei voi kirjautua sisään, eikä sille lähetetä sähköpostia.'
   activity:
     title: 'Viimeaikainen toiminta'
 
@@ -326,22 +326,22 @@ ru:
   roles:
     title: Роли
   done:
-    deactivate: 'Учетная запись деактивирована. Вход больше невозможен.'
+    deactivate: 'Учетная запись деактивирована. Она больше не может войти.'
     reactivate: 'Учетная запись снова активна.'
     lock: 'Учетная запись заблокирована.'
     unlock: 'Учетная запись разблокирована.'
-    password-mail: 'Письмо уже в пути.'
+    password-mail: 'Письмо отправлено.'
   refused:
-    role_not_assignable: 'Эту роль нельзя назначить.'
-    email_domain_not_allowed: 'Эта роль требует адрес другой доменной зоны.'
-    exclusive_roles: 'Эти две роли нельзя иметь одновременно.'
+    role_not_assignable: 'Эту роль нельзя назначить вам.'
+    email_domain_not_allowed: 'Эта роль требует адрес с другого домена.'
+    exclusive_roles: 'Эти две роли никогда не могут быть вместе.'
     target_out_of_scope: 'Эта учетная запись не ваша для администрирования.'
     self_deactivation: 'Учетная запись не может деактивировать саму себя.'
-    self_demotion: 'Учетная запись не может сама себя лишить роли.'
+    self_demotion: 'Учетная запись не может снять свою собственную роль.'
     last_protected_role_holder: 'Эта роль останется без активного обладателя.'
-    account_inactive: 'Эта учетная запись не может войти, поэтому ей не отправляется письмо.'
+    account_inactive: 'Эта учетная запись не может войти, ей не отправляется никакое письмо.'
   activity:
-    title: 'Недавняя активность'
+    title: 'Последняя активность'
 
 pl:
   page_title: Konto
@@ -349,20 +349,20 @@ pl:
   roles:
     title: Role
   done:
-    deactivate: 'Konto zostało dezaktywowane. Nie można się już zalogować.'
+    deactivate: 'Konto zostało dezaktywowane. Już się nie loguje.'
     reactivate: 'Konto jest znowu aktywne.'
     lock: 'Konto jest zablokowane.'
-    unlock: 'Konto zostało odblokowane.'
-    password-mail: 'Mail jest w drodze.'
+    unlock: 'Konto jest odblokowane.'
+    password-mail: 'E-mail został wysłany.'
   refused:
-    role_not_assignable: 'Ta rola nie jest do przypisania.'
+    role_not_assignable: 'Ta rola nie należy do Ciebie do nadania.'
     email_domain_not_allowed: 'Ta rola wymaga adresu z innej domeny.'
-    exclusive_roles: 'Te dwie role nie mogą być trzymane razem.'
+    exclusive_roles: 'Te dwie role nigdy nie mogą występować razem.'
     target_out_of_scope: 'To konto nie jest Twoje do zarządzania.'
     self_deactivation: 'Konto nie może się samo dezaktywować.'
-    self_demotion: 'Konto nie może odebrać sobie swojej roli.'
-    last_protected_role_holder: 'Ta rola pozostałaby bez aktywnego właściciela.'
-    account_inactive: 'To konto nie może się zalogować, więc nie wysyła się żadnego maila.'
+    self_demotion: 'Konto nie może odebrać sobie własnej roli.'
+    last_protected_role_holder: 'Ta rola pozostałaby bez aktywnego posiadacza.'
+    account_inactive: 'To konto nie może się zalogować, żaden e-mail nie jest do niego wysyłany.'
   activity:
     title: 'Ostatnia aktywność'
 
@@ -372,20 +372,20 @@ es:
   roles:
     title: Roles
   done:
-    deactivate: 'La cuenta está desactivada. Ya no se puede iniciar sesión.'
-    reactivate: 'La cuenta está activa nuevamente.'
+    deactivate: 'La cuenta está desactivada. Ya no se puede conectar.'
+    reactivate: 'La cuenta está activa de nuevo.'
     lock: 'La cuenta está bloqueada.'
     unlock: 'La cuenta está desbloqueada.'
-    password-mail: 'El correo está en camino.'
+    password-mail: 'El correo ha sido enviado.'
   refused:
     role_not_assignable: 'Este rol no es tuyo para otorgar.'
     email_domain_not_allowed: 'Este rol requiere una dirección de otro dominio.'
-    exclusive_roles: 'Estos dos roles nunca se pueden tener juntos.'
+    exclusive_roles: 'Estos dos roles nunca van juntos.'
     target_out_of_scope: 'Esta cuenta no es tuya para administrar.'
     self_deactivation: 'Una cuenta no puede desactivarse a sí misma.'
-    self_demotion: 'Una cuenta no puede quitarse su propio rol.'
-    last_protected_role_holder: 'Este rol quedaría sin un titular activo.'
-    account_inactive: 'Esta cuenta no puede iniciar sesión, por lo que no se envía ningún correo.'
+    self_demotion: 'Una cuenta no puede quitar su propio rol.'
+    last_protected_role_holder: 'Este rol quedaría sin titular activo.'
+    account_inactive: 'Esta cuenta no puede conectarse, no se le envía ningún correo.'
   activity:
     title: 'Actividad reciente'
 
@@ -395,20 +395,20 @@ it:
   roles:
     title: Ruoli
   done:
-    deactivate: "L'account è stato disattivato. Non può più accedere."
+    deactivate: "L'account è disattivato. Non può più connettersi."
     reactivate: "L'account è di nuovo attivo."
     lock: "L'account è bloccato."
     unlock: "L'account è sbloccato."
-    password-mail: "L'email è in arrivo."
+    password-mail: "L'email è stata inviata."
   refused:
-    role_not_assignable: 'Questo ruolo non può essere assegnato a te.'
-    email_domain_not_allowed: 'Questo ruolo richiede un indirizzo di un altro dominio.'
-    exclusive_roles: 'Questi due ruoli non possono essere detenuti insieme.'
+    role_not_assignable: 'Questo ruolo non è tuo da assegnare.'
+    email_domain_not_allowed: "Questo ruolo richiede un'email di un altro dominio."
+    exclusive_roles: 'Questi due ruoli non possono coesistere.'
     target_out_of_scope: 'Questo account non è tuo da amministrare.'
     self_deactivation: 'Un account non può disattivarsi da solo.'
-    self_demotion: 'Un account non può rinunciare al proprio ruolo.'
+    self_demotion: 'Un account non può rimuovere il proprio ruolo.'
     last_protected_role_holder: 'Questo ruolo rimarrebbe senza un titolare attivo.'
-    account_inactive: 'Questo account non può accedere, quindi non riceverà email.'
+    account_inactive: 'Questo account non può connettersi, nessuna email viene inviata.'
   activity:
     title: 'Attività recente'
 
@@ -418,20 +418,20 @@ pt_BR:
   roles:
     title: Funções
   done:
-    deactivate: 'A conta está desativada. Não é mais possível acessar.'
+    deactivate: 'A conta está desativada. Não pode mais se conectar.'
     reactivate: 'A conta está ativa novamente.'
     lock: 'A conta está bloqueada.'
     unlock: 'A conta está desbloqueada.'
-    password-mail: 'O e-mail está a caminho.'
+    password-mail: 'O e-mail foi enviado.'
   refused:
-    role_not_assignable: 'Este papel não pode ser atribuído a você.'
-    email_domain_not_allowed: 'Este papel requer um endereço de outro domínio.'
-    exclusive_roles: 'Esses dois papéis nunca podem ser mantidos juntos.'
+    role_not_assignable: 'Essa função não é sua para atribuir.'
+    email_domain_not_allowed: 'Essa função requer um e-mail de outro domínio.'
+    exclusive_roles: 'Essas duas funções nunca podem coexistir.'
     target_out_of_scope: 'Esta conta não é sua para administrar.'
-    self_deactivation: 'Uma conta não pode se desativar.'
-    self_demotion: 'Uma conta não pode abrir mão de seu próprio papel.'
-    last_protected_role_holder: 'Este papel ficaria sem um titular ativo.'
-    account_inactive: 'Esta conta não pode acessar, portanto nenhum e-mail é enviado.'
+    self_deactivation: 'Uma conta não pode se desativar sozinha.'
+    self_demotion: 'Uma conta não pode remover sua própria função.'
+    last_protected_role_holder: 'Essa função ficaria sem um titular ativo.'
+    account_inactive: 'Esta conta não pode se conectar, nenhum e-mail será enviado a ela.'
   activity:
     title: 'Atividade recente'
 
@@ -441,22 +441,22 @@ tr:
   roles:
     title: Roller
   done:
-    deactivate: 'Hesap devre dışı bırakıldı. Artık giriş yapılamaz.'
-    reactivate: 'Hesap tekrar aktif.'
+    deactivate: 'Hesap devre dışı bırakıldı. Artık bağlanamıyor.'
+    reactivate: 'Hesap tekrar aktif durumda.'
     lock: 'Hesap kilitlendi.'
     unlock: 'Hesap kilidi açıldı.'
-    password-mail: 'Mail yolda.'
+    password-mail: 'Mail gönderildi.'
   refused:
     role_not_assignable: 'Bu rolü verme yetkiniz yok.'
-    email_domain_not_allowed: 'Bu rol, başka bir alan adı adresi gerektiriyor.'
-    exclusive_roles: 'Bu iki rol bir arada tutulamaz.'
+    email_domain_not_allowed: 'Bu rol, başka bir domain adresi gerektiriyor.'
+    exclusive_roles: 'Bu iki rol asla bir arada olamaz.'
     target_out_of_scope: 'Bu hesabı yönetme yetkiniz yok.'
     self_deactivation: 'Bir hesap kendini devre dışı bırakamaz.'
     self_demotion: 'Bir hesap kendi rolünü alamaz.'
-    last_protected_role_holder: 'Bu rol, aktif bir sahibi olmadan bırakılacak.'
-    account_inactive: 'Bu hesap giriş yapamaz, bu yüzden mail gönderilmiyor.'
+    last_protected_role_holder: 'Bu rol aktif bir tutucu olmadan kalamaz.'
+    account_inactive: 'Bu hesap bağlanamaz, kendisine hiçbir mail gönderilmez.'
   activity:
-    title: 'Son faaliyet'
+    title: 'Son Aktivite'
 
 vi:
   page_title: 'Tài khoản'
@@ -468,16 +468,16 @@ vi:
     reactivate: 'Tài khoản đã hoạt động trở lại.'
     lock: 'Tài khoản đã bị khóa.'
     unlock: 'Tài khoản đã được mở khóa.'
-    password-mail: 'Email đang trên đường đến.'
+    password-mail: 'Email đã được gửi đi.'
   refused:
-    role_not_assignable: 'Vai trò này không phải của bạn để cấp.'
-    email_domain_not_allowed: 'Vai trò này yêu cầu địa chỉ của miền khác.'
-    exclusive_roles: 'Hai vai trò này không bao giờ được giữ cùng nhau.'
+    role_not_assignable: 'Vai trò này không phải của bạn để giao.'
+    email_domain_not_allowed: 'Vai trò này yêu cầu một địa chỉ từ miền khác.'
+    exclusive_roles: 'Hai vai trò này không bao giờ đi cùng nhau.'
     target_out_of_scope: 'Tài khoản này không phải của bạn để quản lý.'
-    self_deactivation: 'Tài khoản không thể tự vô hiệu hóa.'
-    self_demotion: 'Tài khoản không thể lấy đi vai trò của chính nó.'
-    last_protected_role_holder: 'Vai trò này sẽ không còn người giữ hoạt động.'
-    account_inactive: 'Tài khoản này không thể đăng nhập, vì vậy không có email nào được gửi.'
+    self_deactivation: 'Một tài khoản không thể tự vô hiệu hóa.'
+    self_demotion: 'Một tài khoản không thể tự rút lại vai trò của mình.'
+    last_protected_role_holder: 'Vai trò này sẽ không còn người nắm giữ hoạt động.'
+    account_inactive: 'Tài khoản này không thể đăng nhập, không có email nào được gửi cho nó.'
   activity:
     title: 'Hoạt động gần đây'
 
@@ -487,20 +487,20 @@ id:
   roles:
     title: Peran
   done:
-    deactivate: 'Akun dinonaktifkan. Tidak bisa masuk lagi.'
-    reactivate: 'Akun aktif kembali.'
+    deactivate: 'Akun telah dinonaktifkan. Tidak dapat terhubung lagi.'
+    reactivate: 'Akun telah diaktifkan kembali.'
     lock: 'Akun terkunci.'
-    unlock: 'Akun dibuka kunci.'
-    password-mail: 'Email sedang dalam perjalanan.'
+    unlock: 'Akun telah dibuka kuncinya.'
+    password-mail: 'Email telah dikirim.'
   refused:
     role_not_assignable: 'Peran ini bukan milik Anda untuk diberikan.'
-    email_domain_not_allowed: 'Peran ini meminta alamat dari domain lain.'
-    exclusive_roles: 'Kedua peran ini tidak dapat dipegang bersamaan.'
+    email_domain_not_allowed: 'Peran ini memerlukan alamat dari domain lain.'
+    exclusive_roles: 'Kedua peran ini tidak dapat digabungkan.'
     target_out_of_scope: 'Akun ini bukan milik Anda untuk dikelola.'
-    self_deactivation: 'Akun tidak dapat menonaktifkan dirinya sendiri.'
-    self_demotion: 'Akun tidak dapat mencabut perannya sendiri.'
-    last_protected_role_holder: 'Peran ini akan ditinggalkan tanpa pemegang aktif.'
-    account_inactive: 'Akun ini tidak bisa masuk, jadi tidak ada email yang dikirim.'
+    self_deactivation: 'Sebuah akun tidak dapat menonaktifkan dirinya sendiri.'
+    self_demotion: 'Sebuah akun tidak dapat menghapus perannya sendiri.'
+    last_protected_role_holder: 'Peran ini akan kosong tanpa pemegang aktif.'
+    account_inactive: 'Akun ini tidak dapat terhubung, tidak ada email yang dikirim kepadanya.'
   activity:
     title: 'Aktivitas terbaru'
 
@@ -513,16 +513,16 @@ nl:
     deactivate: 'Het account is gedeactiveerd. Het kan zich niet meer aanmelden.'
     reactivate: 'Het account is weer actief.'
     lock: 'Het account is vergrendeld.'
-    unlock: 'Het account is gedeblokkeerd.'
-    password-mail: 'De mail is onderweg.'
+    unlock: 'Het account is ontgrendeld.'
+    password-mail: 'De e-mail is verzonden.'
   refused:
     role_not_assignable: 'Deze rol is niet aan jou om toe te wijzen.'
     email_domain_not_allowed: 'Deze rol vereist een adres van een ander domein.'
-    exclusive_roles: 'Deze twee rollen kunnen nooit samen worden gehouden.'
+    exclusive_roles: 'Deze twee rollen kunnen nooit samen gaan.'
     target_out_of_scope: 'Dit account is niet van jou om te beheren.'
     self_deactivation: 'Een account kan zichzelf niet deactiveren.'
-    self_demotion: 'Een account kan zijn eigen rol niet afnemen.'
-    last_protected_role_holder: 'Deze rol zou zonder actieve houder blijven.'
-    account_inactive: 'Dit account kan zich niet aanmelden, dus er wordt geen mail verzonden.'
+    self_demotion: 'Een account kan zijn eigen rol niet intrekken.'
+    last_protected_role_holder: 'Deze rol zou geen actieve houder meer hebben.'
+    account_inactive: 'Dit account kan zich niet aanmelden, er wordt geen e-mail naar gestuurd.'
   activity:
     title: 'Recente activiteit'

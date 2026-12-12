@@ -40,9 +40,9 @@ zh:
   error:
     refused:
       group_not_administered: 此小组不是您管理的。
-      already_member: 该成员已属于该小组。
+      already_member: 该成员已在小组中。
       invalid_grants: 请至少提供一个访问权限。
-      last_administrator: 小组将没有人管理。
+      last_administrator: 小组将没有人来管理。
   success:
     message: 成员已添加。
 
@@ -55,10 +55,10 @@ ar:
     submit: 'إضافة إلى المجموعة'
   error:
     refused:
-      group_not_administered: 'هذه المجموعة ليست لك لإدارتها.'
-      already_member: 'هذا العضو ينتمي بالفعل إلى المجموعة.'
-      invalid_grants: 'أعطِ وصولًا واحدًا على الأقل.'
-      last_administrator: 'ستبقى المجموعة بلا أحد يديرها.'
+      group_not_administered: 'هذه المجموعة ليست لك للإدارة.'
+      already_member: 'هذا العضو هو بالفعل جزء من المجموعة.'
+      invalid_grants: 'قدم وصولًا واحدًا على الأقل.'
+      last_administrator: 'ستبقى المجموعة بلا شخص للإدارة.'
   success:
     message: 'تم إضافة العضو.'
 
@@ -72,9 +72,9 @@ hi:
   error:
     refused:
       group_not_administered: 'यह समूह आपके प्रशासन में नहीं है।'
-      already_member: 'यह सदस्य पहले से समूह में है।'
-      invalid_grants: 'कम से कम एक पहुँच दें।'
-      last_administrator: 'समूह को बिना किसी प्रशासन के छोड़ दिया जाएगा।'
+      already_member: 'यह सदस्य पहले से समूह का हिस्सा है।'
+      invalid_grants: 'कम से कम एक एक्सेस दें।'
+      last_administrator: 'समूह का प्रशासन करने के लिए कोई नहीं बचेगा।'
   success:
     message: 'सदस्य जोड़ा गया।'
 
@@ -87,26 +87,26 @@ he:
     submit: 'הוסף לקבוצה'
   error:
     refused:
-      group_not_administered: 'קבוצה זו איננה שלך לנהל.'
-      already_member: 'החבר הזה כבר משתייך לקבוצה.'
+      group_not_administered: 'הקבוצה הזו אינה שלך לנהל.'
+      already_member: 'חבר זה כבר חלק מהקבוצה.'
       invalid_grants: 'תן לפחות גישה אחת.'
-      last_administrator: 'הקבוצה תישאר ללא מנהל.'
+      last_administrator: 'הקבוצה תישאר ללא מישהו לנהל אותה.'
   success:
-    message: 'החבר נוסף.'
+    message: 'חבר נוסף.'
 
 fa:
   field:
     member:
       label: عضو
-      placeholder: 'جستجوی یک نفر...'
+      placeholder: 'یک نفر را جستجو کنید...'
   action:
-    submit: 'افزودن به گروه'
+    submit: 'به گروه اضافه کنید'
   error:
     refused:
-      group_not_administered: 'این گروه متعلق به شما نیست.'
-      already_member: 'این عضو قبلاً به گروه تعلق دارد.'
+      group_not_administered: 'این گروه متعلق به شما نیست که مدیریت کنید.'
+      already_member: 'این عضو قبلاً بخشی از گروه است.'
       invalid_grants: 'حداقل یک دسترسی بدهید.'
-      last_administrator: 'گروه بدون هیچ مدیری باقی خواهد ماند.'
+      last_administrator: 'گروه بدون هیچ شخصی برای مدیریت باقی می‌ماند.'
   success:
     message: 'عضو اضافه شد.'
 
@@ -119,12 +119,12 @@ ur:
     submit: 'گروپ میں شامل کریں'
   error:
     refused:
-      group_not_administered: 'یہ گروپ آپ کا نہیں ہے۔'
+      group_not_administered: 'یہ گروپ آپ کا نہیں ہے کہ آپ اس کی نگرانی کریں۔'
       already_member: 'یہ رکن پہلے ہی گروپ کا حصہ ہے۔'
-      invalid_grants: 'کم از کم ایک رسائی فراہم کریں۔'
-      last_administrator: 'گروپ کو کوئی منتظم نہیں رہے گا۔'
+      invalid_grants: 'کم از کم ایک رسائی دیں۔'
+      last_administrator: 'گروپ بغیر کسی کے نگرانی میں رہے گا۔'
   success:
-    message: 'رکن شامل کر دیا گیا۔'
+    message: 'رکن شامل کیا گیا۔'
 
 ja:
   field:
@@ -137,8 +137,8 @@ ja:
     refused:
       group_not_administered: このグループはあなたが管理するものではありません。
       already_member: このメンバーはすでにグループに所属しています。
-      invalid_grants: 少なくとも1つのアクセスを付与してください。
-      last_administrator: グループには誰も管理者がいなくなります。
+      invalid_grants: 少なくとも1つのアクセスを与えてください。
+      last_administrator: グループには管理者が誰もいなくなります。
   success:
     message: メンバーが追加されました。
 
@@ -146,15 +146,15 @@ ko:
   field:
     member:
       label: 회원
-      placeholder: '사람을 검색하세요...'
+      placeholder: '누군가를 검색하세요...'
   action:
-    submit: '그룹에 추가'
+    submit: '그룹에 추가하기'
   error:
     refused:
       group_not_administered: '이 그룹은 당신이 관리할 수 없습니다.'
-      already_member: '이 회원은 이미 그룹에 속해 있습니다.'
+      already_member: '이 회원은 이미 그룹의 일원입니다.'
       invalid_grants: '최소한 하나의 접근 권한을 부여하세요.'
-      last_administrator: '그룹을 관리할 사람이 없어집니다.'
+      last_administrator: '그룹을 관리할 사람이 없게 됩니다.'
   success:
     message: '회원이 추가되었습니다.'
 
@@ -164,15 +164,15 @@ bn:
       label: সদস্য
       placeholder: 'কাউকে খুঁজুন...'
   action:
-    submit: 'গোষ্ঠীতে যুক্ত করুন'
+    submit: 'গ্রুপে যোগ করুন'
   error:
     refused:
-      group_not_administered: 'এই গোষ্ঠীটি আপনার প্রশাসনের অধীনে নেই।'
-      already_member: 'এই সদস্য ইতোমধ্যে গোষ্ঠীতে আছে।'
+      group_not_administered: 'এই গ্রুপটি আপনার প্রশাসনের অধীন নয়।'
+      already_member: 'এই সদস্য ইতিমধ্যেই গ্রুপের অংশ।'
       invalid_grants: 'অন্তত একটি অ্যাক্সেস দিন।'
-      last_administrator: 'গোষ্ঠীটি প্রশাসকহীন হয়ে যাবে।'
+      last_administrator: 'গ্রুপটি প্রশাসনের জন্য কাউকে ছাড়া থাকবে।'
   success:
-    message: 'সদস্য যুক্ত হয়েছে।'
+    message: 'সদস্য যোগ করা হয়েছে।'
 
 th:
   field:
@@ -180,13 +180,13 @@ th:
       label: สมาชิก
       placeholder: ค้นหาคน...
   action:
-    submit: เพิ่มในกลุ่ม
+    submit: เพิ่มลงในกลุ่ม
   error:
     refused:
-      group_not_administered: กลุ่มนี้ไม่ใช่ของคุณในการจัดการ.
-      already_member: สมาชิกนี้เป็นสมาชิกของกลุ่มอยู่แล้ว.
-      invalid_grants: ให้สิทธิ์อย่างน้อยหนึ่งสิทธิ์.
-      last_administrator: กลุ่มจะไม่มีผู้ดูแลอีกต่อไป.
+      group_not_administered: กลุ่มนี้ไม่ใช่ของคุณที่จะจัดการ.
+      already_member: สมาชิกนี้เป็นส่วนหนึ่งของกลุ่มแล้ว.
+      invalid_grants: ให้สิทธิ์อย่างน้อยหนึ่งอย่าง.
+      last_administrator: กลุ่มจะไม่มีใครจัดการ.
   success:
     message: สมาชิกถูกเพิ่มแล้ว.
 
@@ -194,15 +194,15 @@ de:
   field:
     member:
       label: Mitglied
-      placeholder: 'Suche nach jemandem...'
+      placeholder: 'Jemanden suchen...'
   action:
-    submit: 'Zur Gruppe hinzufügen'
+    submit: 'Zum Gruppe hinzufügen'
   error:
     refused:
-      group_not_administered: 'Diese Gruppe gehört nicht dir.'
+      group_not_administered: 'Diese Gruppe gehört Ihnen nicht zur Verwaltung.'
       already_member: 'Dieses Mitglied gehört bereits zur Gruppe.'
-      invalid_grants: 'Gib mindestens einen Zugriff an.'
-      last_administrator: 'Die Gruppe hätte dann niemanden, der sie verwaltet.'
+      invalid_grants: 'Geben Sie mindestens einen Zugriff an.'
+      last_administrator: 'Die Gruppe hätte niemanden mehr zur Verwaltung.'
   success:
     message: 'Mitglied hinzugefügt.'
 
@@ -216,9 +216,9 @@ fi:
   error:
     refused:
       group_not_administered: 'Tämä ryhmä ei ole sinun hallittavissasi.'
-      already_member: 'Tämä jäsen kuuluu jo ryhmään.'
-      invalid_grants: 'Anna vähintään yksi käyttöoikeus.'
-      last_administrator: 'Ryhmä jää ilman hallitsijaa.'
+      already_member: 'Tämä jäsen on jo ryhmässä.'
+      invalid_grants: 'Anna ainakin yksi pääsy.'
+      last_administrator: 'Ryhmällä ei olisi ketään hallinnoijaa.'
   success:
     message: 'Jäsen lisätty.'
 
@@ -231,10 +231,10 @@ ru:
     submit: 'Добавить в группу'
   error:
     refused:
-      group_not_administered: 'Эта группа не ваша для администрирования.'
-      already_member: 'Этот участник уже принадлежит группе.'
-      invalid_grants: 'Укажите хотя бы один доступ.'
-      last_administrator: 'Группу оставят без администраторов.'
+      group_not_administered: 'Эта группа не ваша для управления.'
+      already_member: 'Этот участник уже в группе.'
+      invalid_grants: 'Предоставьте как минимум один доступ.'
+      last_administrator: 'Группа останется без администратора.'
   success:
     message: 'Участник добавлен.'
 
@@ -247,10 +247,10 @@ pl:
     submit: 'Dodaj do grupy'
   error:
     refused:
-      group_not_administered: 'Ta grupa nie jest twoją do zarządzania.'
-      already_member: 'Ten członek już należy do grupy.'
-      invalid_grants: 'Przyznaj przynajmniej jeden dostęp.'
-      last_administrator: 'Grupa nie miałaby nikogo do zarządzania.'
+      group_not_administered: 'Ta grupa nie jest twoja do zarządzania.'
+      already_member: 'Ten członek jest już w grupie.'
+      invalid_grants: 'Nadaj przynajmniej jeden dostęp.'
+      last_administrator: 'Grupa pozostałaby bez osoby do zarządzania.'
   success:
     message: 'Członek dodany.'
 
@@ -264,9 +264,9 @@ es:
   error:
     refused:
       group_not_administered: 'Este grupo no es tuyo para administrar.'
-      already_member: 'Este miembro ya pertenece al grupo.'
-      invalid_grants: 'Otorga al menos un acceso.'
-      last_administrator: 'El grupo quedaría sin nadie que lo administre.'
+      already_member: 'Este miembro ya forma parte del grupo.'
+      invalid_grants: 'Dale al menos un acceso.'
+      last_administrator: 'El grupo quedaría sin nadie para administrarlo.'
   success:
     message: 'Miembro agregado.'
 
@@ -280,9 +280,9 @@ it:
   error:
     refused:
       group_not_administered: 'Questo gruppo non è tuo da amministrare.'
-      already_member: 'Questo membro appartiene già al gruppo.'
-      invalid_grants: 'Fornisci almeno un accesso.'
-      last_administrator: 'Il gruppo rimarrebbe senza nessuno che lo amministra.'
+      already_member: 'Questo membro è già parte del gruppo.'
+      invalid_grants: 'Concedi almeno un accesso.'
+      last_administrator: 'Il gruppo rimarrebbe senza nessuno da amministrare.'
   success:
     message: 'Membro aggiunto.'
 
@@ -290,15 +290,15 @@ pt_BR:
   field:
     member:
       label: Membro
-      placeholder: 'Busque por alguém...'
+      placeholder: 'Buscar alguém...'
   action:
     submit: 'Adicionar ao grupo'
   error:
     refused:
       group_not_administered: 'Este grupo não é seu para administrar.'
-      already_member: 'Este membro já pertence ao grupo.'
-      invalid_grants: 'Conceda pelo menos um acesso.'
-      last_administrator: 'O grupo ficaria sem ninguém administrando.'
+      already_member: 'Este membro já faz parte do grupo.'
+      invalid_grants: 'Dê pelo menos um acesso.'
+      last_administrator: 'O grupo ficaria sem ninguém para administrá-lo.'
   success:
     message: 'Membro adicionado.'
 
@@ -311,10 +311,10 @@ tr:
     submit: 'Gruba ekle'
   error:
     refused:
-      group_not_administered: 'Bu grup sizin yönetiminiz altında değil.'
+      group_not_administered: 'Bu grup sizin yönetiminizde değil.'
       already_member: 'Bu üye zaten grupta.'
       invalid_grants: 'En az bir erişim verin.'
-      last_administrator: 'Grup, yöneten kimse kalmadan bırakılacak.'
+      last_administrator: 'Grup, yönetecek kimse olmadan kalır.'
   success:
     message: 'Üye eklendi.'
 
@@ -328,9 +328,9 @@ vi:
   error:
     refused:
       group_not_administered: 'Nhóm này không phải của bạn để quản lý.'
-      already_member: 'Thành viên này đã thuộc về nhóm.'
+      already_member: 'Thành viên này đã là một phần của nhóm.'
       invalid_grants: 'Cung cấp ít nhất một quyền truy cập.'
-      last_administrator: 'Nhóm sẽ không còn ai quản lý.'
+      last_administrator: 'Nhóm sẽ không có ai để quản lý.'
   success:
     message: 'Thành viên đã được thêm.'
 
@@ -343,10 +343,10 @@ id:
     submit: 'Tambahkan ke grup'
   error:
     refused:
-      group_not_administered: 'Grup ini bukan milikmu untuk dikelola.'
-      already_member: 'Anggota ini sudah tergabung dalam grup.'
+      group_not_administered: 'Grup ini bukan milik Anda untuk dikelola.'
+      already_member: 'Anggota ini sudah menjadi bagian dari grup.'
       invalid_grants: 'Berikan setidaknya satu akses.'
-      last_administrator: 'Grup ini akan ditinggalkan tanpa siapa pun yang mengelolanya.'
+      last_administrator: 'Grup akan tanpa orang untuk dikelola.'
   success:
     message: 'Anggota ditambahkan.'
 
@@ -356,12 +356,12 @@ nl:
       label: Lid
       placeholder: 'Zoek iemand...'
   action:
-    submit: 'Toevoegen aan de groep'
+    submit: 'Aan groep toevoegen'
   error:
     refused:
-      group_not_administered: 'Deze groep is niet jouw beheer.'
-      already_member: 'Dit lid behoort al tot de groep.'
-      invalid_grants: 'Geef ten minste één toegang.'
-      last_administrator: 'De groep zou zonder beheerder achterblijven.'
+      group_not_administered: 'Deze groep is niet van jou om te beheren.'
+      already_member: 'Dit lid maakt al deel uit van de groep.'
+      invalid_grants: 'Geef minimaal één toegang.'
+      last_administrator: 'De groep zou zonder iemand om te beheren blijven.'
   success:
     message: 'Lid toegevoegd.'

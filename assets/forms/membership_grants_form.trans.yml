@@ -27,216 +27,216 @@ zh:
     submit: 保存访问权限
   error:
     refused:
-      group_not_administered: 您没有管理此组的权限。
-      already_member: 该成员已经是组成员。
-      invalid_grants: 至少给予一个访问权限。
+      group_not_administered: 该组不是您可以管理的。
+      already_member: 该成员已经是该组的一部分。
+      invalid_grants: 请至少提供一个访问权限。
       last_administrator: 该组将没有人来管理。
   success:
     message: 访问权限已保存。
 
 ar:
   action:
-    submit: 'حفظ الوصول'
+    submit: 'تسجيل الوصول'
   error:
     refused:
-      group_not_administered: 'هذه المجموعة ليست لديك لإدارتها.'
-      already_member: 'هذا العضو ينتمي بالفعل إلى المجموعة.'
-      invalid_grants: 'قم بإعطاء وصول واحد على الأقل.'
-      last_administrator: 'ستبقى المجموعة بلا أحد يديرها.'
+      group_not_administered: 'هذه المجموعة ليست لك للإدارة.'
+      already_member: 'هذا العضو بالفعل جزء من المجموعة.'
+      invalid_grants: 'قم بتقديم وصول واحد على الأقل.'
+      last_administrator: 'ستبقى المجموعة بدون شخص للإدارة.'
   success:
-    message: 'تم حفظ الوصول.'
+    message: 'تم تسجيل الوصول.'
 
 hi:
   action:
-    submit: 'एक्सेस सहेजें'
+    submit: 'पहुँच को सुरक्षित करें'
   error:
     refused:
-      group_not_administered: 'यह समूह आपके प्रबंधन में नहीं है।'
-      already_member: 'यह सदस्य पहले से समूह का हिस्सा है।'
-      invalid_grants: 'कम से कम एक एक्सेस दें।'
-      last_administrator: 'समूह को बिना किसी प्रबंधक के छोड़ दिया जाएगा।'
+      group_not_administered: 'यह समूह आपका नहीं है।'
+      already_member: 'यह सदस्य पहले से ही समूह का हिस्सा है।'
+      invalid_grants: 'कम से कम एक पहुँच दें।'
+      last_administrator: 'समूह बिना किसी प्रशासक के रह जाएगा।'
   success:
-    message: 'एक्सेस सहेजा गया।'
+    message: 'पहुँच सुरक्षित कर दी गई।'
 
 he:
   action:
     submit: 'שמור את הגישה'
   error:
     refused:
-      group_not_administered: 'קבוצה זו אינה שלך לנהל.'
-      already_member: 'חבר זה כבר שייך לקבוצה.'
-      invalid_grants: 'יש לתת לפחות גישה אחת.'
-      last_administrator: 'לא תישאר מנהל לקבוצה.'
+      group_not_administered: 'הקבוצה הזו לא שלך לנהל.'
+      already_member: 'החבר הזה כבר חלק מהקבוצה.'
+      invalid_grants: 'תן לפחות גישה אחת.'
+      last_administrator: 'הקבוצה תישאר בלי מישהו לנהל אותה.'
   success:
     message: 'הגישה נשמרה.'
 
 fa:
   action:
-    submit: 'دسترسی را ذخیره کن'
+    submit: 'دسترسی‌ها را ثبت کنید'
   error:
     refused:
-      group_not_administered: 'این گروه تحت مدیریت شما نیست.'
-      already_member: 'این عضو قبلاً به گروه تعلق دارد.'
+      group_not_administered: 'این گروه متعلق به شما نیست که مدیریت کنید.'
+      already_member: 'این عضو قبلاً جزو گروه است.'
       invalid_grants: 'حداقل یک دسترسی بدهید.'
-      last_administrator: 'گروه بدون هیچ مدیری باقی خواهد ماند.'
+      last_administrator: 'گروه بدون کسی برای مدیریت باقی می‌ماند.'
   success:
-    message: 'دسترسی ذخیره شد.'
+    message: 'دسترسی‌ها ثبت شد.'
 
 ur:
   action:
-    submit: 'رسائی محفوظ کریں'
+    submit: 'اجازتیں محفوظ کریں'
   error:
     refused:
-      group_not_administered: 'یہ گروپ آپ کا نہیں ہے کہ آپ اس کا انتظام کریں۔'
+      group_not_administered: 'یہ گروپ آپ کا انتظام کرنے کے لیے نہیں ہے۔'
       already_member: 'یہ رکن پہلے ہی گروپ کا حصہ ہے۔'
-      invalid_grants: 'کم از کم ایک رسائی دیں۔'
-      last_administrator: 'گروپ بغیر کسی منتظم کے چھوڑ دیا جائے گا۔'
+      invalid_grants: 'کم از کم ایک اجازت دیں۔'
+      last_administrator: 'گروپ بغیر کسی انتظام کرنے والے کے رہ جائے گا۔'
   success:
-    message: 'رسائی محفوظ کر لی گئی ہے۔'
+    message: 'اجازتیں محفوظ ہو گئیں۔'
 
 ja:
   action:
     submit: アクセスを保存
   error:
     refused:
-      group_not_administered: このグループはあなたの管理下にはありません。
-      already_member: このメンバーはすでにグループに属しています。
-      invalid_grants: 少なくとも1つのアクセス権を付与してください。
-      last_administrator: グループには管理者が誰もいなくなります。
+      group_not_administered: このグループはあなたが管理するものではありません。
+      already_member: このメンバーはすでにグループに所属しています。
+      invalid_grants: 少なくとも1つのアクセスを提供してください。
+      last_administrator: グループには管理者がいなくなります。
   success:
     message: アクセスが保存されました。
 
 ko:
   action:
-    submit: '접근 권한 저장'
+    submit: '액세스 저장'
   error:
     refused:
-      group_not_administered: '이 그룹은 관리할 수 없습니다.'
-      already_member: '이 멤버는 이미 그룹에 속해 있습니다.'
-      invalid_grants: '최소한 하나의 접근 권한을 부여해야 합니다.'
-      last_administrator: '그룹에 관리자가 없어집니다.'
+      group_not_administered: '이 그룹은 귀하가 관리할 수 없습니다.'
+      already_member: '이 구성원은 이미 그룹의 일원입니다.'
+      invalid_grants: '최소한 하나의 액세스를 제공하세요.'
+      last_administrator: '그룹에 관리자가 없게 됩니다.'
   success:
-    message: '접근 권한이 저장되었습니다.'
+    message: '액세스가 저장되었습니다.'
 
 bn:
   action:
-    submit: 'অ্যাক্সেস সংরক্ষণ করুন'
+    submit: 'প্রবেশাধিকার সংরক্ষণ করুন'
   error:
     refused:
-      group_not_administered: 'এই গ্রুপটি আপনার প্রশাসনের অন্তর্ভুক্ত নয়।'
-      already_member: 'এই সদস্য ইতিমধ্যে গ্রুপের সদস্য।'
-      invalid_grants: 'অন্তত একটি অ্যাক্সেস দিন।'
-      last_administrator: 'গ্রুপটি প্রশাসক ছাড়া পড়ে যাবে।'
+      group_not_administered: 'এই গ্রুপটি আপনার প্রশাসনের আওতাধীন নয়।'
+      already_member: 'এই সদস্য ইতিমধ্যে গ্রুপের অংশ।'
+      invalid_grants: 'কমপক্ষে একটি প্রবেশাধিকার দিন।'
+      last_administrator: 'গ্রুপটি প্রশাসক ছাড়া থাকবে।'
   success:
-    message: 'অ্যাক্সেস সংরক্ষিত হয়েছে।'
+    message: 'প্রবেশাধিকার সংরক্ষিত হয়েছে।'
 
 th:
   action:
     submit: บันทึกการเข้าถึง
   error:
     refused:
-      group_not_administered: กลุ่มนี้ไม่ใช่ของคุณที่จะจัดการ
-      already_member: สมาชิกนี้เป็นส่วนหนึ่งของกลุ่มแล้ว
-      invalid_grants: ให้การเข้าถึงอย่างน้อยหนึ่งรายการ
+      group_not_administered: กลุ่มนี้ไม่ใช่กลุ่มที่คุณดูแล
+      already_member: สมาชิกนี้เป็นสมาชิกของกลุ่มอยู่แล้ว
+      invalid_grants: โปรดให้สิทธิ์อย่างน้อยหนึ่งรายการ
       last_administrator: กลุ่มจะไม่มีผู้ดูแลอีกต่อไป
   success:
     message: บันทึกการเข้าถึงเรียบร้อยแล้ว
 
 de:
   action:
-    submit: 'Zugriff speichern'
+    submit: 'Zugriffe speichern'
   error:
     refused:
       group_not_administered: 'Diese Gruppe gehört nicht Ihnen zur Verwaltung.'
       already_member: 'Dieses Mitglied gehört bereits zur Gruppe.'
       invalid_grants: 'Geben Sie mindestens einen Zugriff an.'
-      last_administrator: 'Die Gruppe würde ohne Verwaltungsperson dastehen.'
+      last_administrator: 'Die Gruppe hätte niemanden mehr zur Verwaltung.'
   success:
-    message: 'Zugriff gespeichert.'
+    message: 'Zugriffe gespeichert.'
 
 fi:
   action:
-    submit: 'Tallenna pääsy'
+    submit: 'Tallenna pääsyoikeudet'
   error:
     refused:
-      group_not_administered: 'Tätä ryhmää ei ole sinun hallittavissasi.'
+      group_not_administered: 'Tätä ryhmää et voi hallita.'
       already_member: 'Tämä jäsen kuuluu jo ryhmään.'
-      invalid_grants: 'Anna vähintään yksi pääsy.'
+      invalid_grants: 'Anna ainakin yksi pääsy.'
       last_administrator: 'Ryhmä jäisi ilman hallitsijaa.'
   success:
-    message: 'Pääsy tallennettu.'
+    message: 'Pääsyoikeudet tallennettu.'
 
 ru:
   action:
-    submit: 'Сохранить доступ'
+    submit: 'Сохранить доступы'
   error:
     refused:
-      group_not_administered: 'Эта группа не ваша для управления.'
-      already_member: 'Этот участник уже принадлежит группе.'
-      invalid_grants: 'Предоставьте хотя бы один доступ.'
-      last_administrator: 'В группе не останется никого для управления.'
+      group_not_administered: 'Эта группа не ваша для администрирования.'
+      already_member: 'Этот участник уже в группе.'
+      invalid_grants: 'Предоставьте как минимум один доступ.'
+      last_administrator: 'Группа останется без кого-либо для администрирования.'
   success:
-    message: 'Доступ сохранён.'
+    message: 'Доступы сохранены.'
 
 pl:
   action:
     submit: 'Zapisz dostęp'
   error:
     refused:
-      group_not_administered: 'Ta grupa nie jest w twojej gestii.'
-      already_member: 'Ten członek już należy do grupy.'
-      invalid_grants: 'Nadaj przynajmniej jeden dostęp.'
-      last_administrator: 'Grupa nie miałaby nikogo do zarządzania nią.'
+      group_not_administered: 'Ta grupa nie jest Twoja do zarządzania.'
+      already_member: 'Ten członek jest już częścią grupy.'
+      invalid_grants: 'Przyznaj przynajmniej jeden dostęp.'
+      last_administrator: 'Grupa pozostałaby bez nikogo do zarządzania.'
   success:
     message: 'Dostęp zapisany.'
 
 es:
   action:
-    submit: 'Guardar el acceso'
+    submit: 'Guardar accesos'
   error:
     refused:
       group_not_administered: 'Este grupo no es tuyo para administrar.'
-      already_member: 'Este miembro ya pertenece al grupo.'
-      invalid_grants: 'Proporciona al menos un acceso.'
-      last_administrator: 'El grupo quedaría sin nadie que lo administre.'
+      already_member: 'Este miembro ya forma parte del grupo.'
+      invalid_grants: 'Dale al menos un acceso.'
+      last_administrator: 'El grupo quedaría sin nadie para administrarlo.'
   success:
-    message: 'Acceso guardado.'
+    message: 'Accesos guardados.'
 
 it:
   action:
-    submit: "Salva l'accesso"
+    submit: 'Salva gli accessi'
   error:
     refused:
-      group_not_administered: 'Questo gruppo non è sotto la tua amministrazione.'
-      already_member: 'Questo membro è già nel gruppo.'
-      invalid_grants: 'Fornisci almeno un accesso.'
-      last_administrator: 'Il gruppo rimarrebbe senza nessuno che lo amministra.'
+      group_not_administered: 'Questo gruppo non è di tua amministrazione.'
+      already_member: 'Questo membro è già parte del gruppo.'
+      invalid_grants: 'Devi concedere almeno un accesso.'
+      last_administrator: 'Il gruppo rimarrebbe senza nessuno che lo amministri.'
   success:
-    message: 'Accesso salvato.'
+    message: 'Accessi salvati.'
 
 pt_BR:
   action:
-    submit: 'Salvar o acesso'
+    submit: 'Salvar acessos'
   error:
     refused:
       group_not_administered: 'Este grupo não é seu para administrar.'
-      already_member: 'Este membro já pertence ao grupo.'
+      already_member: 'Este membro já faz parte do grupo.'
       invalid_grants: 'Dê pelo menos um acesso.'
-      last_administrator: 'O grupo ficaria sem ninguém administrando.'
+      last_administrator: 'O grupo ficaria sem ninguém para administrá-lo.'
   success:
-    message: 'Acesso salvo.'
+    message: 'Acessos salvos.'
 
 tr:
   action:
-    submit: 'Erişimi Kaydet'
+    submit: 'Erişimleri kaydet'
   error:
     refused:
       group_not_administered: 'Bu grup sizin yönetiminizde değil.'
-      already_member: 'Bu üye zaten grupta mevcut.'
+      already_member: 'Bu üye zaten grubun bir parçası.'
       invalid_grants: 'En az bir erişim verin.'
-      last_administrator: 'Grubun yönetimi için hiç kimse kalmayacak.'
+      last_administrator: 'Grup yönetsiz kalır.'
   success:
-    message: 'Erişim kaydedildi.'
+    message: 'Erişimler kaydedildi.'
 
 vi:
   action:
@@ -244,9 +244,9 @@ vi:
   error:
     refused:
       group_not_administered: 'Nhóm này không phải của bạn để quản lý.'
-      already_member: 'Thành viên này đã thuộc về nhóm.'
+      already_member: 'Thành viên này đã là một phần của nhóm.'
       invalid_grants: 'Cung cấp ít nhất một quyền truy cập.'
-      last_administrator: 'Nhóm sẽ không còn ai quản lý.'
+      last_administrator: 'Nhóm sẽ không có ai để quản lý.'
   success:
     message: 'Quyền truy cập đã được lưu.'
 
@@ -258,9 +258,9 @@ id:
       group_not_administered: 'Grup ini bukan milik Anda untuk dikelola.'
       already_member: 'Anggota ini sudah menjadi bagian dari grup.'
       invalid_grants: 'Berikan setidaknya satu akses.'
-      last_administrator: 'Grup ini akan ditinggalkan tanpa ada yang mengelolanya.'
+      last_administrator: 'Grup ini akan tetap tanpa orang untuk mengelolanya.'
   success:
-    message: 'Akses disimpan.'
+    message: 'Akses berhasil disimpan.'
 
 nl:
   action:
@@ -268,8 +268,8 @@ nl:
   error:
     refused:
       group_not_administered: 'Deze groep is niet van jou om te beheren.'
-      already_member: 'Dit lid behoort al tot de groep.'
-      invalid_grants: 'Geef minimaal één toegang.'
-      last_administrator: 'De groep zou zonder iemand die het beheert achterblijven.'
+      already_member: 'Dit lid maakt al deel uit van de groep.'
+      invalid_grants: 'Geef ten minste één toegang.'
+      last_administrator: 'De groep zou zonder iemand om deze te beheren blijven.'
   success:
     message: 'Toegang opgeslagen.'

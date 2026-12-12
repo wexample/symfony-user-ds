@@ -35,22 +35,22 @@ fr:
     title: "Conditions d'utilisation acceptées"
 
 zh:
-  page_title: 我的账户
+  page_title: 我的帐户
   memberships:
-    title: 我的小组
-    group: 小组
+    title: 我的组
+    group: 组
     grants: 访问权限
   page_icon: 'ph:bold/user-circle'
   profile:
-    title: 姓名和语言
+    title: 名称和语言
   password:
     title: 密码
   devices:
-    title: 可信设备
-    intro: 在输入代码后无需再次输入代码的可信设备。
-    revoke: 全部忘记
+    title: 信任的设备
+    intro: 通过其代码批准的设备无需再次请求即可连接。
+    revoke: 忘记所有
   terms:
-    title: 已接受使用条款
+    title: 接受的使用条款
 
 ar:
   page_title: حسابي
@@ -65,17 +65,17 @@ ar:
     title: 'كلمة المرور'
   devices:
     title: 'الأجهزة الموثوقة'
-    intro: 'الأجهزة التي تم الوثوق بها بعد تسجيل الدخول باستخدام رمزها بدون واحد.'
-    revoke: 'نسيانها جميعًا'
+    intro: 'الأجهزة المعتمدة بعد رمزها تتصل دون إعادة الطلب.'
+    revoke: 'نسيان الكل'
   terms:
-    title: 'تم قبول شروط الاستخدام'
+    title: 'شروط الاستخدام المقبولة'
 
 hi:
-  page_title: 'मेरा खाता'
+  page_title: 'मेरे खाते'
   memberships:
     title: 'मेरे समूह'
     group: समूह
-    grants: पहुँच
+    grants: पहुंच
   page_icon: 'ph:bold/user-circle'
   profile:
     title: 'नाम और भाषा'
@@ -83,10 +83,10 @@ hi:
     title: पासवर्ड
   devices:
     title: 'विश्वसनीय उपकरण'
-    intro: 'वे उपकरण जिनसे बिना कोड साइन इन करने के बाद भरोसा किया गया।'
-    revoke: 'सभी को भूलें'
+    intro: 'कोड के बाद अनुमोदित उपकरण बिना पुनः पूछे कनेक्ट होते हैं।'
+    revoke: 'सब कुछ भूल जाएं'
   terms:
-    title: 'उपयोग की शर्तें स्वीकार की गईं'
+    title: 'स्वीकृत सेवा शर्तें'
 
 he:
   page_title: 'החשבון שלי'
@@ -101,10 +101,10 @@ he:
     title: סיסמה
   devices:
     title: 'מכשירים מהימנים'
-    intro: 'המכשירים שהוסמכו לאחר כניסת קוד ללא אחד.'
-    revoke: 'שכח את כולם'
+    intro: 'המכשירים שאושרו לאחר הקוד שלהם מתחברים ללא צורך בבקשה נוספת.'
+    revoke: 'שכח הכל'
   terms:
-    title: 'תנאי השימוש התקבלו'
+    title: 'תנאי השימוש שהוסכמו'
 
 fa:
   page_title: 'حساب من'
@@ -119,15 +119,15 @@ fa:
     title: 'رمز عبور'
   devices:
     title: 'دستگاه‌های مورد اعتماد'
-    intro: 'دستگاه‌هایی که پس از ورود با کدشان، مورد اعتماد شده‌اند.'
-    revoke: 'فراموش کردن همه'
+    intro: 'دستگاه‌های تأیید شده بعد از وارد کردن کد خود بدون نیاز به تأیید دوباره متصل می‌شوند.'
+    revoke: 'همه را فراموش کن'
   terms:
     title: 'شرایط استفاده پذیرفته شده'
 
 ur:
   page_title: 'میرا اکاؤنٹ'
   memberships:
-    title: 'میری گروپس'
+    title: 'میرے گروپس'
     group: گروپ
     grants: رسائی
   page_icon: 'ph:bold/user-circle'
@@ -136,16 +136,16 @@ ur:
   password:
     title: 'پاس ورڈ'
   devices:
-    title: 'قابل اعتماد آلات'
-    intro: 'ایسے آلات جنہیں ان کے کوڈ کے بغیر سائن ان کے بعد قابل اعتماد سمجھا جاتا ہے۔'
-    revoke: 'ان سب کو بھول جائیں'
+    title: 'معتبر آلات'
+    intro: 'کوڈ کے بعد منظور شدہ آلات بغیر دوبارہ پوچھے لاگ ان ہوتے ہیں۔'
+    revoke: 'سب بھول جائیں'
   terms:
-    title: 'استعمال کی شرائط قبول کی گئی ہیں'
+    title: 'قبول شدہ استعمال کی شرائط'
 
 ja:
   page_title: マイアカウント
   memberships:
-    title: マイグループ
+    title: グループ
     group: グループ
     grants: アクセス
   page_icon: 'ph:bold/user-circle'
@@ -155,33 +155,33 @@ ja:
     title: パスワード
   devices:
     title: 信頼できるデバイス
-    intro: コードでサインインした後に信頼されたデバイス。
-    revoke: すべて忘れる
+    intro: 承認されたデバイスは、コードを入力後に再度要求されることなく接続されます。
+    revoke: すべてを忘れる
   terms:
-    title: 利用規約に同意
+    title: 受け入れた利用規約
 
 ko:
   page_title: '내 계정'
   memberships:
-    title: '내 그룹'
+    title: '내 그룹들'
     group: 그룹
-    grants: '접속 권한'
+    grants: '접근 권한'
   page_icon: 'ph:bold/user-circle'
   profile:
-    title: '이름과 언어'
+    title: '이름 및 언어'
   password:
     title: 비밀번호
   devices:
     title: '신뢰할 수 있는 기기'
-    intro: '코드 로그인 후 신뢰할 수 있는 기기입니다.'
-    revoke: '모두 잊기'
+    intro: '코드 승인 후 기기가 다시 요청 없이 연결됩니다.'
+    revoke: '모두 지우기'
   terms:
-    title: '이용약관 동의'
+    title: '동의한 이용 약관'
 
 bn:
   page_title: 'আমার অ্যাকাউন্ট'
   memberships:
-    title: 'আমার গ্রুপগুলি'
+    title: 'আমার গ্রুপ'
     group: গ্রুপ
     grants: অ্যাক্সেস
   page_icon: 'ph:bold/user-circle'
@@ -191,10 +191,10 @@ bn:
     title: পাসওয়ার্ড
   devices:
     title: 'বিশ্বাসযোগ্য ডিভাইস'
-    intro: 'যে ডিভাইসগুলি তাদের কোড সাইন ইন করার পরে বিশ্বাসযোগ্য।'
-    revoke: 'সব ভুলে যান'
+    intro: 'কোডের পরে অনুমোদিত ডিভাইসগুলি পুনরায় জিজ্ঞাসা ছাড়াই সংযোগ করে।'
+    revoke: 'সব ভুলে যাও'
   terms:
-    title: 'ব্যবহার শর্তাবলী গৃহীত'
+    title: 'গৃহীত ব্যবহার শর্ত'
 
 th:
   page_title: บัญชีของฉัน
@@ -209,10 +209,10 @@ th:
     title: รหัสผ่าน
   devices:
     title: อุปกรณ์ที่เชื่อถือได้
-    intro: อุปกรณ์ที่เชื่อถือได้หลังจากเข้าสู่ระบบด้วยรหัสของพวกเขาโดยไม่มีรหัส.
+    intro: อุปกรณ์ที่ได้รับการอนุมัติหลังจากกรอกรหัสจะเชื่อมต่อโดยไม่ต้องขออีกครั้ง.
     revoke: ลืมทั้งหมด
   terms:
-    title: ยอมรับเงื่อนไขการใช้งาน
+    title: เงื่อนไขการใช้งานที่ยอมรับ
 
 de:
   page_title: 'Mein Konto'
@@ -227,15 +227,15 @@ de:
     title: Passwort
   devices:
     title: 'Vertrauenswürdige Geräte'
-    intro: 'Die Geräte, die nach ihrer Code-Anmeldung ohne einen angemeldet werden.'
+    intro: 'Genehmigte Geräte verbinden sich nach ihrem Code ohne erneute Anfrage.'
     revoke: 'Alle vergessen'
   terms:
-    title: 'Nutzungsbedingungen akzeptiert'
+    title: 'Akzeptierte Nutzungsbedingungen'
 
 fi:
   page_title: 'Oma tili'
   memberships:
-    title: 'Omat ryhmät'
+    title: Ryhmät
     group: Ryhmä
     grants: Pääsy
   page_icon: 'ph:bold/user-circle'
@@ -244,11 +244,11 @@ fi:
   password:
     title: Salasana
   devices:
-    title: 'Luotetut laitteet'
-    intro: 'Laitteet, joilla on luotettavuus niiden koodin kirjautumisen jälkeen ilman yhtä.'
-    revoke: 'Unohda ne kaikki'
+    title: 'Luotettavat laitteet'
+    intro: 'Hyväksytyt laitteet yhdistyvät ilman koodin uudelleen kysymistä.'
+    revoke: 'Unohda kaikki'
   terms:
-    title: 'Käyttöehdot hyväksytty'
+    title: 'Hyväksytyt käyttöehdot'
 
 ru:
   page_title: 'Мой аккаунт'
@@ -263,10 +263,10 @@ ru:
     title: Пароль
   devices:
     title: 'Доверенные устройства'
-    intro: 'Устройства, которым доверяют после входа с кодом без него.'
-    revoke: 'Забыть все'
+    intro: 'Устройства, одобренные после ввода кода, подключаются без повторных запросов.'
+    revoke: 'Забыть всё'
   terms:
-    title: 'Условия использования приняты'
+    title: 'Принятые условия использования'
 
 pl:
   page_title: 'Moje konto'
@@ -281,10 +281,10 @@ pl:
     title: Hasło
   devices:
     title: 'Zaufane urządzenia'
-    intro: 'Urządzenia zaufane po zalogowaniu się kodem bez jednego.'
-    revoke: 'Zapomnij o nich wszystkich'
+    intro: 'Urządzenia zatwierdzone po podaniu kodu łączą się bez ponownego pytania.'
+    revoke: 'Zapomnij wszystko'
   terms:
-    title: 'Akceptowane warunki użytkowania'
+    title: 'Zaakceptowane warunki użytkowania'
 
 es:
   page_title: 'Mi cuenta'
@@ -294,15 +294,15 @@ es:
     grants: Acceso
   page_icon: 'ph:bold/user-circle'
   profile:
-    title: 'Nombre e idioma'
+    title: 'Nombre y idioma'
   password:
     title: Contraseña
   devices:
     title: 'Dispositivos de confianza'
-    intro: 'Los dispositivos de confianza después de iniciar sesión con su código sin uno.'
-    revoke: 'Olvidarlos todos'
+    intro: 'Los dispositivos aprobados después de su código se conectan sin volver a pedirlo.'
+    revoke: 'Olvidar todo'
   terms:
-    title: 'Términos de uso aceptados'
+    title: 'Condiciones de uso aceptadas'
 
 it:
   page_title: 'Il mio account'
@@ -316,11 +316,11 @@ it:
   password:
     title: Password
   devices:
-    title: 'Dispositivi fidati'
-    intro: 'I dispositivi fidati dopo il loro accesso con codice senza uno.'
-    revoke: 'Dimenticali tutti'
+    title: 'Dispositivi di fiducia'
+    intro: 'I dispositivi approvati dopo il loro codice si connettono senza richiederlo nuovamente.'
+    revoke: 'Dimentica tutto'
   terms:
-    title: 'Termini di utilizzo accettati'
+    title: "Condizioni d'uso accettate"
 
 pt_BR:
   page_title: 'Minha conta'
@@ -334,9 +334,9 @@ pt_BR:
   password:
     title: Senha
   devices:
-    title: 'Dispositivos confiáveis'
-    intro: 'Os dispositivos confiáveis após seu código de acesso sem um.'
-    revoke: 'Esquecer todos'
+    title: 'Dispositivos de confiança'
+    intro: 'Os dispositivos aprovados após seu código se conectam sem precisar pedir novamente.'
+    revoke: 'Esquecer tudo'
   terms:
     title: 'Termos de uso aceitos'
 
@@ -348,15 +348,15 @@ tr:
     grants: Erişim
   page_icon: 'ph:bold/user-circle'
   profile:
-    title: 'İsim ve dil'
+    title: 'Ad ve dil'
   password:
     title: Şifre
   devices:
     title: 'Güvenilir cihazlar'
-    intro: 'Kodu ile giriş yaptıktan sonra güvenilen cihazlar.'
-    revoke: 'Hepsini unut'
+    intro: 'Onaylanan cihazlar kodu ile bağlanır, tekrar sormaz.'
+    revoke: 'Hepsini unuttu'
   terms:
-    title: 'Kullanım şartları kabul edildi'
+    title: 'Kabul edilen kullanım şartları'
 
 vi:
   page_title: 'Tài khoản của tôi'
@@ -371,7 +371,7 @@ vi:
     title: 'Mật khẩu'
   devices:
     title: 'Thiết bị đáng tin cậy'
-    intro: 'Các thiết bị đã được tin cậy sau khi đăng nhập bằng mã của chúng mà không cần mã khác.'
+    intro: 'Các thiết bị đã được phê duyệt sau mã của chúng sẽ kết nối mà không cần yêu cầu lại.'
     revoke: 'Quên tất cả'
   terms:
     title: 'Điều khoản sử dụng đã được chấp nhận'
@@ -389,10 +389,10 @@ id:
     title: 'Kata sandi'
   devices:
     title: 'Perangkat tepercaya'
-    intro: 'Perangkat yang dipercaya setelah masuk dengan kode mereka tanpa satu.'
+    intro: 'Perangkat yang disetujui setelah kode mereka terhubung tanpa meminta lagi.'
     revoke: 'Lupakan semua'
   terms:
-    title: 'Syarat penggunaan diterima'
+    title: 'Syarat penggunaan yang diterima'
 
 nl:
   page_title: 'Mijn account'
@@ -407,7 +407,7 @@ nl:
     title: Wachtwoord
   devices:
     title: 'Vertrouwde apparaten'
-    intro: 'De apparaten die vertrouwd zijn na hun code-aanmelding zonder een.'
-    revoke: 'Vergeet ze allemaal'
+    intro: 'Goedgekeurde apparaten verbinden zonder opnieuw om hun code te vragen.'
+    revoke: 'Alles vergeten'
   terms:
     title: 'Geaccepteerde gebruiksvoorwaarden'

@@ -32,16 +32,16 @@ zh:
   field:
     email: 电子邮件
     username: 用户名
-    initials: 首字母
+    initials: 姓名缩写
     state: 状态
     roles: 角色
     date_last_login: 最后登录
   state:
-    active: 激活
-    disabled: 禁用
-    locked: 锁定
+    active: 活跃
+    disabled: 已禁用
+    locked: 已锁定
     waiting: 等待持有者
-    password_owed: 需要更改密码
+    password_owed: 必须更改密码
 
 ar:
   field:
@@ -55,44 +55,44 @@ ar:
     active: نشط
     disabled: معطل
     locked: مقفل
-    waiting: 'في انتظار حامله'
-    password_owed: 'يتوجب عليه تغيير كلمة المرور'
+    waiting: 'في انتظار حاملها'
+    password_owed: 'يجب تغيير كلمة المرور'
 
 hi:
   field:
     email: ईमेल
     username: 'उपयोगकर्ता नाम'
-    initials: उपसर्ग
+    initials: आरंभिक
     state: राज्य
-    roles: भूमिकाएं
-    date_last_login: 'अंतिम साइन-इन'
+    roles: भूमिकाएँ
+    date_last_login: 'अंतिम लॉगिन'
   state:
     active: सक्रिय
     disabled: अक्षम
     locked: 'लॉक किया गया'
-    waiting: 'इसके धारक की प्रतीक्षा कर रहा है'
-    password_owed: 'पासवर्ड परिवर्तन का बकाया है'
+    waiting: 'अपने धारक की प्रतीक्षा में'
+    password_owed: 'पासवर्ड बदलना है'
 
 he:
   field:
     email: 'דוא"ל'
     username: 'שם משתמש'
     initials: 'ראשי תיבות'
-    state: סטטוס
+    state: מצב
     roles: תפקידים
     date_last_login: 'כניסה אחרונה'
   state:
     active: פעיל
     disabled: מושבת
     locked: נעול
-    waiting: 'מחכה למחזיק'
-    password_owed: 'חייב שינוי סיסמה'
+    waiting: 'ממתין למחזיק'
+    password_owed: 'צריך לשנות סיסמה'
 
 fa:
   field:
     email: ایمیل
     username: 'نام کاربری'
-    initials: 'حروف اول'
+    initials: 'حروف اختصاری'
     state: وضعیت
     roles: نقش‌ها
     date_last_login: 'آخرین ورود'
@@ -100,23 +100,23 @@ fa:
     active: فعال
     disabled: غیرفعال
     locked: 'قفل شده'
-    waiting: 'در انتظار صاحبش'
-    password_owed: 'باید تغییر رمز عبور دهد'
+    waiting: 'منتظر صاحبش'
+    password_owed: 'باید رمز عبور را تغییر دهد'
 
 ur:
   field:
     email: 'ای میل'
     username: 'صارف کا نام'
-    initials: 'ابتدائی حروف'
-    state: ریاست
-    roles: رولز
+    initials: خلاصے
+    state: حالت
+    roles: کردار
     date_last_login: 'آخری لاگ ان'
   state:
     active: فعال
     disabled: 'غیر فعال'
-    locked: 'لاک کیا گیا'
-    waiting: 'اس کے حامل کا انتظار'
-    password_owed: 'پاس ورڈ کی تبدیلی واجب ہے'
+    locked: لاکڈ
+    waiting: 'اپنے حامل کا انتظار'
+    password_owed: 'پاس ورڈ تبدیل کرنا ہے'
 
 ja:
   field:
@@ -124,13 +124,13 @@ ja:
     username: ユーザー名
     initials: イニシャル
     state: 状態
-    roles: 役割
-    date_last_login: 最終サインイン
+    roles: ロール
+    date_last_login: 最終ログイン日
   state:
     active: アクティブ
     disabled: 無効
-    locked: ロック中
-    waiting: 保有者を待機中
+    locked: ロック済み
+    waiting: 保有者の待機中
     password_owed: パスワードの変更が必要
 
 ko:
@@ -145,8 +145,8 @@ ko:
     active: 활성
     disabled: 비활성
     locked: 잠김
-    waiting: '소유자를 기다리는 중'
-    password_owed: '비밀번호 변경이 필요함'
+    waiting: '소유자 대기 중'
+    password_owed: '비밀번호 변경 필요'
 
 bn:
   field:
@@ -155,27 +155,27 @@ bn:
     initials: 'প্রাথমিক অক্ষর'
     state: রাজ্য
     roles: ভূমিকা
-    date_last_login: 'শেষ সাইন-ইন'
+    date_last_login: 'শেষ লগ ইন তারিখ'
   state:
     active: সক্রিয়
     disabled: অক্ষম
     locked: 'লক করা'
-    waiting: 'ধারকের জন্য অপেক্ষা করছে'
-    password_owed: 'পাসওয়ার্ড পরিবর্তনের জন্য দায়ী'
+    waiting: 'ধারকের জন্য অপেক্ষায়'
+    password_owed: 'পাসওয়ার্ড পরিবর্তন করতে হবে'
 
 th:
   field:
     email: อีเมล
-    username: ชื่อผู้ใช้งาน
-    initials: อักษรย่อ
+    username: ชื่อผู้ใช้
+    initials: ตัวย่อ
     state: สถานะ
     roles: บทบาท
-    date_last_login: เข้าสู่ระบบล่าสุด
+    date_last_login: การเข้าสู่ระบบครั้งล่าสุด
   state:
     active: ใช้งาน
-    disabled: ปิดการใช้งาน
+    disabled: ปิดใช้งาน
     locked: ถูกล็อก
-    waiting: รอเจ้าของ
+    waiting: รอผู้ใช้
     password_owed: ต้องเปลี่ยนรหัสผ่าน
 
 de:
@@ -191,22 +191,22 @@ de:
     disabled: Deaktiviert
     locked: Gesperrt
     waiting: 'Warten auf den Inhaber'
-    password_owed: 'Hat eine Passwortänderung ausstehend'
+    password_owed: 'Muss Passwort ändern'
 
 fi:
   field:
     email: Sähköposti
     username: Käyttäjänimi
-    initials: Aloituskirjaimet
+    initials: Initialit
     state: Tila
     roles: Roolit
-    date_last_login: 'Viimeisin kirjautuminen'
+    date_last_login: 'Viimeksi kirjautunut'
   state:
     active: Aktiivinen
-    disabled: 'Poissa käytöstä'
+    disabled: 'Poistettu käytöstä'
     locked: Lukittu
-    waiting: 'Odottaa haltijaa'
-    password_owed: 'Velkaa salasanan vaihdon'
+    waiting: 'Odottaa käyttäjältään'
+    password_owed: 'Täytyy vaihtaa salasana'
 
 ru:
   field:
@@ -215,13 +215,13 @@ ru:
     initials: Инициалы
     state: Состояние
     roles: Роли
-    date_last_login: 'Последний вход'
+    date_last_login: 'Дата последнего входа'
   state:
     active: Активный
     disabled: Отключен
     locked: Заблокирован
-    waiting: 'Ожидает своего владельца'
-    password_owed: 'Должен изменить пароль'
+    waiting: 'Ожидание владельца'
+    password_owed: 'Должен сменить пароль'
 
 pl:
   field:
@@ -233,10 +233,10 @@ pl:
     date_last_login: 'Ostatnie logowanie'
   state:
     active: Aktywny
-    disabled: Nieaktywny
+    disabled: Wyłączony
     locked: Zablokowany
-    waiting: 'Czeka na właściciela'
-    password_owed: 'Wymaga zmiany hasła'
+    waiting: 'Oczekuje na przypisanie'
+    password_owed: 'Musi zmienić hasło'
 
 es:
   field:
@@ -248,10 +248,10 @@ es:
     date_last_login: 'Último inicio de sesión'
   state:
     active: Activo
-    disabled: Inactivo
+    disabled: Desactivado
     locked: Bloqueado
     waiting: 'Esperando a su titular'
-    password_owed: 'Debe cambiar la contraseña'
+    password_owed: 'Debe cambiar su contraseña'
 
 it:
   field:
@@ -263,7 +263,7 @@ it:
     date_last_login: 'Ultimo accesso'
   state:
     active: Attivo
-    disabled: Disabilitato
+    disabled: Disattivato
     locked: Bloccato
     waiting: 'In attesa del titolare'
     password_owed: 'Deve cambiare la password'
@@ -275,13 +275,13 @@ pt_BR:
     initials: Iniciais
     state: Estado
     roles: Funções
-    date_last_login: 'Último acesso'
+    date_last_login: 'Último login'
   state:
     active: Ativo
     disabled: Desativado
     locked: Bloqueado
     waiting: 'Aguardando seu titular'
-    password_owed: 'Deve alterar a senha'
+    password_owed: 'Deve mudar a senha'
 
 tr:
   field:
@@ -296,37 +296,37 @@ tr:
     disabled: 'Devre dışı'
     locked: Kilitli
     waiting: 'Sahibini bekliyor'
-    password_owed: 'Şifre değişikliği gerekiyor'
+    password_owed: 'Şifre değiştirilmeli'
 
 vi:
   field:
     email: Email
-    username: 'Tên đăng nhập'
+    username: 'Tên người dùng'
     initials: 'Chữ cái đầu'
     state: 'Tình trạng'
     roles: 'Vai trò'
     date_last_login: 'Lần đăng nhập cuối'
   state:
-    active: 'Hoạt động'
-    disabled: 'Không hoạt động'
+    active: 'Đang hoạt động'
+    disabled: 'Đã bị vô hiệu hóa'
     locked: 'Đã bị khóa'
-    waiting: 'Đang chờ người sử dụng'
+    waiting: 'Đang chờ người giữ'
     password_owed: 'Cần thay đổi mật khẩu'
 
 id:
   field:
     email: Email
-    username: 'Nama Pengguna'
+    username: 'Nama pengguna'
     initials: Inisial
     state: Status
     roles: Peran
-    date_last_login: 'Masuk terakhir'
+    date_last_login: 'Terakhir masuk'
   state:
     active: Aktif
     disabled: Dinonaktifkan
     locked: Terkunci
-    waiting: 'Menunggu pemegangnya'
-    password_owed: 'Perlu mengganti kata sandi'
+    waiting: 'Menunggu pemilik'
+    password_owed: 'Harus mengganti kata sandi'
 
 nl:
   field:
@@ -338,7 +338,7 @@ nl:
     date_last_login: 'Laatste aanmelding'
   state:
     active: Actief
-    disabled: Deactiveer
+    disabled: Uitgeschakeld
     locked: Vergrendeld
-    waiting: 'Wacht op eigenaar'
-    password_owed: 'Moet een wachtwoordwijziging doen'
+    waiting: 'Wacht op de houder'
+    password_owed: 'Moet wachtwoord wijzigen'

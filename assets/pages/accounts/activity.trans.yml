@@ -17,24 +17,24 @@ zh:
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: 类别
-    all: 所有
+    all: 全部
 
 ar:
-  page_title: 'تاريخ الحساب'
+  page_title: 'سجل الحساب'
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: الفئة
-    all: الجميع
+    all: الكل
 
 hi:
   page_title: 'खाता इतिहास'
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: श्रेणी
-    all: 'सब कुछ'
+    all: सभी
 
 he:
-  page_title: 'היסטוריית חשבון'
+  page_title: 'היסטוריית החשבון'
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: קטגוריה
@@ -45,24 +45,24 @@ fa:
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: دسته‌بندی
-    all: 'همه چیز'
+    all: همه
 
 ur:
   page_title: 'اکاؤنٹ کی تاریخ'
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: زمرہ
-    all: 'سب کچھ'
+    all: سب
 
 ja:
-  page_title: アカウント履歴
+  page_title: アカウントの履歴
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
-    label: カテゴリ
+    label: カテゴリー
     all: すべて
 
 ko:
-  page_title: '계정 역사'
+  page_title: '계정 기록'
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: 카테고리
@@ -73,21 +73,21 @@ bn:
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: শ্রেণী
-    all: সবকিছু
+    all: সব
 
 th:
   page_title: ประวัติบัญชี
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: หมวดหมู่
-    all: ทุกอย่าง
+    all: ทั้งหมด
 
 de:
   page_title: Kontohistorie
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: Kategorie
-    all: Alles
+    all: Alle
 
 fi:
   page_title: Tilihistoria
@@ -118,7 +118,7 @@ es:
     all: Todo
 
 it:
-  page_title: 'Storico account'
+  page_title: "Storico dell'account"
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: Categoria
@@ -132,11 +132,11 @@ pt_BR:
     all: Tudo
 
 tr:
-  page_title: 'Hesap geçmişi'
+  page_title: 'Hesap Geçmişi'
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: Kategori
-    all: 'Her şey'
+    all: Hepsi
 
 vi:
   page_title: 'Lịch sử tài khoản'
@@ -146,11 +146,11 @@ vi:
     all: 'Tất cả'
 
 id:
-  page_title: 'Riwayat akun'
+  page_title: 'Riwayat Akun'
   page_icon: 'ph:bold/clock-counter-clockwise'
   filter:
     label: Kategori
-    all: Semuanya
+    all: Semua
 
 nl:
   page_title: Accountgeschiedenis

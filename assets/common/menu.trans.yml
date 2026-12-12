@@ -27,18 +27,18 @@ fr:
   switch_back: 'Revenir à mon compte'
 
 zh:
-  label: 我的账户
-  profile: 我的账户
-  accounts: 账户
+  label: 我的帐户
+  profile: 我的帐户
+  accounts: 帐户
   administration: 管理
-  groups: 我的群组
-  authenticator: 安全性
+  groups: 我的组
+  authenticator: 安全
   language: 语言
-  logout: 退出登录
+  logout: 登出
   development: 开发
   mailbox: 邮箱
   impersonate: 切换用户
-  switch_back: 切换回去
+  switch_back: 返回我的帐户
 
 ar:
   label: حسابي
@@ -51,8 +51,8 @@ ar:
   logout: 'تسجيل الخروج'
   development: التطوير
   mailbox: 'صندوق البريد'
-  impersonate: 'تبديل المستخدم'
-  switch_back: العودة
+  impersonate: 'تغيير المستخدم'
+  switch_back: 'العودة إلى حسابي'
 
 hi:
   label: 'मेरा खाता'
@@ -62,11 +62,11 @@ hi:
   groups: 'मेरे समूह'
   authenticator: सुरक्षा
   language: भाषा
-  logout: 'साइन आउट'
+  logout: 'लॉग आउट करें'
   development: विकास
   mailbox: मेलबॉक्स
   impersonate: 'उपयोगकर्ता बदलें'
-  switch_back: 'पुनः स्विच करें'
+  switch_back: 'मेरे खाते पर वापस जाएं'
 
 he:
   label: 'החשבון שלי'
@@ -76,11 +76,11 @@ he:
   groups: 'הקבוצות שלי'
   authenticator: אבטחה
   language: שפה
-  logout: התנתק
+  logout: התנתקות
   development: פיתוח
   mailbox: 'תיבת דואר'
-  impersonate: 'החלף משתמש'
-  switch_back: 'חזור אחורה'
+  impersonate: 'שינוי משתמש'
+  switch_back: 'חזרה לחשבון שלי'
 
 fa:
   label: 'حساب من'
@@ -90,39 +90,39 @@ fa:
   groups: 'گروه‌های من'
   authenticator: امنیت
   language: زبان
-  logout: خروج
+  logout: 'خروج از حساب'
   development: توسعه
   mailbox: 'صندوق پستی'
   impersonate: 'تغییر کاربر'
-  switch_back: بازگشت
+  switch_back: 'بازگشت به حساب من'
 
 ur:
   label: 'میرا اکاؤنٹ'
   profile: 'میرا اکاؤنٹ'
   accounts: اکاؤنٹس
   administration: انتظامیہ
-  groups: 'میری گروپس'
+  groups: 'میرے گروپ'
   authenticator: سیکیورٹی
   language: زبان
-  logout: 'لاگ آؤٹ'
+  logout: 'لاگ آؤٹ کریں'
   development: ترقی
   mailbox: 'میل باکس'
   impersonate: 'صارف تبدیل کریں'
-  switch_back: 'پیچھے سوئچ کریں'
+  switch_back: 'میرے اکاؤنٹ پر واپس جائیں'
 
 ja:
   label: マイアカウント
   profile: マイアカウント
   accounts: アカウント
   administration: 管理
-  groups: マイグループ
+  groups: 私のグループ
   authenticator: セキュリティ
   language: 言語
-  logout: サインアウト
+  logout: ログアウト
   development: 開発
   mailbox: メールボックス
-  impersonate: ユーザーを切り替え
-  switch_back: 戻る
+  impersonate: ユーザーを切り替える
+  switch_back: マイアカウントに戻る
 
 ko:
   label: '내 계정'
@@ -134,23 +134,23 @@ ko:
   language: 언어
   logout: 로그아웃
   development: 개발
-  mailbox: 메일박스
-  impersonate: '사용자 전환'
-  switch_back: 되돌리기
+  mailbox: 메일함
+  impersonate: '사용자 변경'
+  switch_back: '내 계정으로 돌아가기'
 
 bn:
   label: 'আমার অ্যাকাউন্ট'
   profile: 'আমার অ্যাকাউন্ট'
-  accounts: অ্যাকাউন্ট
+  accounts: অ্যাকাউন্টসমূহ
   administration: প্রশাসন
-  groups: 'আমার গ্রুপ'
+  groups: 'আমার গ্রুপসমূহ'
   authenticator: নিরাপত্তা
   language: ভাষা
-  logout: 'সাইন আউট'
+  logout: 'লগ আউট'
   development: উন্নয়ন
   mailbox: মেইলবক্স
   impersonate: 'ব্যবহারকারী পরিবর্তন করুন'
-  switch_back: 'পুনরায় স্যুইচ করুন'
+  switch_back: 'আমার অ্যাকাউন্টে ফিরে যান'
 
 th:
   label: บัญชีของฉัน
@@ -164,7 +164,7 @@ th:
   development: การพัฒนา
   mailbox: กล่องจดหมาย
   impersonate: เปลี่ยนผู้ใช้
-  switch_back: กลับไป
+  switch_back: กลับไปที่บัญชีของฉัน
 
 de:
   label: 'Mein Konto'
@@ -176,23 +176,23 @@ de:
   language: Sprache
   logout: Abmelden
   development: Entwicklung
-  mailbox: Posteingang
+  mailbox: Postfach
   impersonate: 'Benutzer wechseln'
-  switch_back: Zurückschalten
+  switch_back: 'Zu meinem Konto zurückkehren'
 
 fi:
   label: 'Oma tili'
   profile: 'Oma tili'
-  accounts: Tilith
+  accounts: Tilit
   administration: Ylläpito
-  groups: 'Omat ryhmät'
+  groups: Ryhmät
   authenticator: Turvallisuus
   language: Kieli
   logout: 'Kirjaudu ulos'
   development: Kehitys
   mailbox: Postilaatikko
   impersonate: 'Vaihda käyttäjää'
-  switch_back: 'Palaa takaisin'
+  switch_back: 'Palaa omalle tililleni'
 
 ru:
   label: 'Мой аккаунт'
@@ -206,7 +206,7 @@ ru:
   development: Разработка
   mailbox: 'Почтовый ящик'
   impersonate: 'Сменить пользователя'
-  switch_back: 'Вернуться назад'
+  switch_back: 'Вернуться к моему аккаунту'
 
 pl:
   label: 'Moje konto'
@@ -218,9 +218,9 @@ pl:
   language: Język
   logout: 'Wyloguj się'
   development: Rozwój
-  mailbox: 'Skrzynka odbiorcza'
-  impersonate: 'Przełącz użytkownika'
-  switch_back: Powrót
+  mailbox: 'Skrzynka pocztowa'
+  impersonate: 'Zmień użytkownika'
+  switch_back: 'Wróć do mojego konta'
 
 es:
   label: 'Mi cuenta'
@@ -233,22 +233,22 @@ es:
   logout: 'Cerrar sesión'
   development: Desarrollo
   mailbox: 'Bandeja de entrada'
-  impersonate: 'Cambiar usuario'
-  switch_back: 'Volver atrás'
+  impersonate: 'Cambiar de usuario'
+  switch_back: 'Volver a mi cuenta'
 
 it:
   label: 'Il mio account'
   profile: 'Il mio account'
-  accounts: Account
+  accounts: Conti
   administration: Amministrazione
   groups: 'I miei gruppi'
   authenticator: Sicurezza
   language: Lingua
-  logout: Disconnettiti
+  logout: Disconnettersi
   development: Sviluppo
   mailbox: Posta
   impersonate: 'Cambia utente'
-  switch_back: 'Torna indietro'
+  switch_back: 'Torna al mio account'
 
 pt_BR:
   label: 'Minha conta'
@@ -261,8 +261,8 @@ pt_BR:
   logout: Sair
   development: Desenvolvimento
   mailbox: 'Caixa de entrada'
-  impersonate: 'Trocar usuário'
-  switch_back: Voltar
+  impersonate: 'Trocar de usuário'
+  switch_back: 'Voltar para minha conta'
 
 tr:
   label: Hesabım
@@ -276,7 +276,7 @@ tr:
   development: Geliştirme
   mailbox: 'Posta kutusu'
   impersonate: 'Kullanıcı değiştir'
-  switch_back: 'Geri dön'
+  switch_back: 'Hesabıma dön'
 
 vi:
   label: 'Tài khoản của tôi'
@@ -289,8 +289,8 @@ vi:
   logout: 'Đăng xuất'
   development: 'Phát triển'
   mailbox: 'Hộp thư'
-  impersonate: 'Chuyển người dùng'
-  switch_back: 'Chuyển lại'
+  impersonate: 'Đổi người dùng'
+  switch_back: 'Quay lại tài khoản của tôi'
 
 id:
   label: 'Akun saya'
@@ -304,12 +304,12 @@ id:
   development: Pengembangan
   mailbox: 'Kotak surat'
   impersonate: 'Ganti pengguna'
-  switch_back: 'Beralih kembali'
+  switch_back: 'Kembali ke akun saya'
 
 nl:
   label: 'Mijn account'
   profile: 'Mijn account'
-  accounts: Accounts
+  accounts: Rekeningen
   administration: Beheer
   groups: 'Mijn groepen'
   authenticator: Beveiliging
@@ -317,5 +317,5 @@ nl:
   logout: Afmelden
   development: Ontwikkeling
   mailbox: Postvak
-  impersonate: 'Wissel gebruiker'
-  switch_back: Terugschakelen
+  impersonate: 'Verander gebruiker'
+  switch_back: 'Terug naar mijn account'

@@ -33,14 +33,14 @@ ar:
     use_backup: 'استخدام رمز النسخ الاحتياطي'
     use_app: 'استخدام التطبيق'
     cancel: 'استخدام حساب آخر'
-    mailbox: 'افتح صندوق البريد'
-    skip: 'تخطي هذه الخطوة'
+    mailbox: 'فتح صندوق البريد'
+    skip: 'تجاوز هذه الخطوة'
   dev_skip:
-    title: 'للتطوير فقط'
-    body: 'تابع بدون الشيفرة — كانت كلمة المرور صحيحة. الإنتاج دائمًا يطلبها.'
+    title: 'للاستخدام في التطوير فقط'
+    body: 'تابع دون الرمز — كلمة المرور كانت صحيحة. الإنتاج لا يزال يتطلب ذلك.'
   dev_mailbox:
-    title: 'خاص بالتطوير فقط'
-    body: 'لا يخرج أي بريد من هذه الآلة - تم إسقاط الكود في صندوق بريد التطوير. لا يوجد هذا الصندوق ولا صندوق البريد الآخر في بيئة الإنتاج.'
+    title: 'بيئة التطوير'
+    body: 'لا يوجد بريد إلكتروني يغادر هذه الآلة — تم إيداع الرمز في صندوق البريد الخاص بالتطوير. لا توجد هذه النافذة أو الصندوق في الإنتاج.'
 
 bn:
   page_title: 'নিশ্চিত করুন এটি আপনি'
@@ -58,11 +58,11 @@ bn:
     mailbox: 'মেইলবক্স খুলুন'
     skip: 'এই ধাপটি বাদ দিন'
   dev_skip:
-    title: 'শুধুমাত্র উন্নয়নের জন্য'
-    body: 'কোড ছাড়াই এগিয়ে যান — পাসওয়ার্ড সঠিক ছিল। উৎপাদন সর্বদা এটি চায়।'
+    title: 'শুধুমাত্র উন্নয়ন'
+    body: 'কোড ছাড়া চালিয়ে যান — পাসওয়ার্ড সঠিক ছিল। উৎপাদন এখনও এটি দাবি করে।'
   dev_mailbox:
-    title: 'শুধুমাত্র ডেভেলপমেন্ট'
-    body: 'এই মেশিন থেকে কোনো মেইল বের হয় না — কোডটি ডেভেলপমেন্ট মেইলবক্সে ড্রপ করা হয়েছে। এই বাক্সটি বা সেই মেইলবক্সটি উৎপাদনে নেই।'
+    title: 'উন্নয়ন পরিবেশ'
+    body: 'এই মেশিন থেকে কোন ইমেল বের হয় না — কোড উন্নয়ন মেইলবক্সে জমা হয়েছে। উৎপাদনে এই সন্নিবেশ বা এই মেইলবক্স বিদ্যমান নয়।'
 
 de:
   page_title: 'Bestätigen Sie, dass Sie es sind'
@@ -81,10 +81,10 @@ de:
     skip: 'Diesen Schritt überspringen'
   dev_skip:
     title: 'Nur für die Entwicklung'
-    body: 'Mach weiter ohne den Code – das Passwort war korrekt. Produktion verlangt es immer.'
+    body: 'Fahren Sie ohne den Code fort – das Passwort war korrekt. Die Produktion fordert es weiterhin an.'
   dev_mailbox:
-    title: 'Nur für die Entwicklung'
-    body: 'Keine E-Mails verlassen diese Maschine — der Code wurde im Entwicklungs-Postfach abgelegt. Weder dieses Postfach noch das andere Postfach existieren in der Produktion.'
+    title: Entwicklungsumgebung
+    body: 'Keine E-Mails verlassen diese Maschine – der Code wurde im Entwicklungs-Postfach abgelegt. Weder dieser Bereich noch dieses Postfach existieren in der Produktion.'
 
 es:
   page_title: 'Confirma que eres tú'
@@ -99,14 +99,14 @@ es:
     use_backup: 'Usar un código de respaldo'
     use_app: 'Usar la aplicación'
     cancel: 'Usar otra cuenta'
-    mailbox: 'Abrir el buzón'
+    mailbox: 'Abrir la bandeja de entrada'
     skip: 'Saltar este paso'
   dev_skip:
     title: 'Solo para desarrollo'
-    body: 'Continúa sin el código — la contraseña era correcta. La producción siempre la pide.'
+    body: 'Continúa sin el código — la contraseña era correcta. La producción siempre lo solicita.'
   dev_mailbox:
-    title: 'Solo para desarrollo'
-    body: 'Ningún correo sale de esta máquina — el código fue dejado en el buzón de desarrollo. Ni este buzón ni ese buzón existen en producción.'
+    title: 'Entorno de desarrollo'
+    body: 'Ningún correo sale de esta máquina — el código ha sido depositado en la bandeja de entrada de desarrollo. Ni este cuadro ni esta bandeja existen en producción.'
 
 fa:
   page_title: 'تأیید اینکه شما هستید'
@@ -122,13 +122,13 @@ fa:
     use_app: 'استفاده از برنامه'
     cancel: 'استفاده از حساب دیگر'
     mailbox: 'باز کردن صندوق پستی'
-    skip: 'این مرحله را رد کن'
+    skip: 'رد کردن این مرحله'
   dev_skip:
-    title: 'تنها برای توسعه'
-    body: 'بدون کد ادامه بده — رمز عبور درست بود. در تولید همیشه از آن خواسته می‌شود.'
-  dev_mailbox:
     title: 'فقط برای توسعه'
-    body: 'هیچ ایمیلی از این دستگاه خارج نمی‌شود — کد در صندوق پستی توسعه قرار داده شده است. نه این جعبه و نه آن صندوق پستی در تولید وجود ندارد.'
+    body: 'بدون کد ادامه دهید — رمز عبور صحیح بود. تولید هنوز این را درخواست می‌کند.'
+  dev_mailbox:
+    title: 'محیط توسعه'
+    body: 'هیچ ایمیلی از این ماشین خارج نمی‌شود — کد در صندوق پستی توسعه قرار داده شده است. نه این بخش و نه این صندوق در تولید وجود ندارند.'
 
 fi:
   page_title: 'Vahvista, että olet sinä'
@@ -143,14 +143,14 @@ fi:
     use_backup: 'Käytä varakoodia'
     use_app: 'Käytä sovellusta'
     cancel: 'Käytä toista tiliä'
-    mailbox: 'Avaa postilaatikko'
+    mailbox: 'Avaa sähköpostilaatikko'
     skip: 'Ohita tämä vaihe'
   dev_skip:
-    title: 'Vain kehittäjille'
-    body: 'Jatka ilman koodia — salasana oli oikea. Tuotanto kysyy sitä aina.'
+    title: 'Vain kehittämistä varten'
+    body: 'Jatka ilman koodia — salasana oli oikein. Tuotanto vaatii silti sen.'
   dev_mailbox:
-    title: 'Vain kehittäjille'
-    body: 'Täältä koneelta ei lähde postia — koodi on jätetty kehityspostilaatikkoon. Ei tätä laatikkoa eikä tuota postilaatikkoa ole olemassa tuotannossa.'
+    title: Kehittämisympäristö
+    body: 'Yksikään sähköposti ei lähde tältä koneelta — koodi on tallennettu kehityssähköpostilaatikkoon. Ei tätä ikkunaa eikä tätä laatikkoa ole tuotannossa.'
 
 fr:
   page_title: "Confirmez que c'est vous"
@@ -190,11 +190,11 @@ he:
     mailbox: 'פתח את תיבת הדואר'
     skip: 'דלג על שלב זה'
   dev_skip:
-    title: 'רק לפיתוח'
-    body: 'המשך בלי הקוד — הסיסמה הייתה נכונה. הפקה תמיד דורשת את זה.'
+    title: 'למפתחים בלבד'
+    body: 'המשך ללא הקוד — הסיסמה הייתה נכונה. הייצור עדיין דורש את זה.'
   dev_mailbox:
-    title: 'רק לפיתוח'
-    body: 'אין דואר יוצא מהמכונה הזו — הקוד הועבר לתיבת הדואר של הפיתוח. לא תיבה זו ולא תיבת הדואר ההיא קיימות בסביבת הייצור.'
+    title: 'סביבת פיתוח'
+    body: 'אין דוא״ל שיוצא מהמכונה הזו — הקוד הושם בתיבת הדואר של הפיתוח. לא קיים לא תיבה זו ולא העתק זה בייצור.'
 
 hi:
   page_title: 'यह आप हैं यह सुनिश्चित करें'
@@ -209,14 +209,14 @@ hi:
     use_backup: 'एक बैकअप कोड का उपयोग करें'
     use_app: 'ऐप का उपयोग करें'
     cancel: 'दूसरे खाते का उपयोग करें'
-    mailbox: 'मेलबॉक्स खोलें'
+    mailbox: 'ईमेल बॉक्स खोलें'
     skip: 'इस चरण को छोड़ें'
   dev_skip:
-    title: 'विकास के लिए ही'
-    body: 'कोड के बिना आगे बढ़ें — पासवर्ड सही था। प्रोडक्शन हमेशा इसकी मांग करता है।'
+    title: 'केवल विकास के लिए'
+    body: 'कोड के बिना जारी रखें — पासवर्ड सही था। उत्पादन इसे हमेशा मांगता है।'
   dev_mailbox:
-    title: 'केवल विकास'
-    body: 'इस मशीन से कोई मेल नहीं जाता — कोड विकास मेलबॉक्स में डाला गया था। न तो यह बॉक्स और न ही वह मेलबॉक्स उत्पादन में मौजूद है।'
+    title: 'विकास का वातावरण'
+    body: 'कोई भी ईमेल इस मशीन से बाहर नहीं जाता — कोड विकास ईमेल बॉक्स में जमा किया गया है। न तो यह बैनर और न ही यह बॉक्स उत्पादन में मौजूद हैं।'
 
 id:
   page_title: 'Konfirmasi bahwa ini adalah Anda'
@@ -231,14 +231,14 @@ id:
     use_backup: 'Gunakan kode cadangan'
     use_app: 'Gunakan aplikasi'
     cancel: 'Gunakan akun lain'
-    mailbox: 'Buka kotak surat'
+    mailbox: 'Buka kotak surel'
     skip: 'Lewati langkah ini'
   dev_skip:
     title: 'Hanya untuk pengembangan'
-    body: 'Lanjutkan tanpa kode — kata sandi sudah benar. Produksi selalu memintanya.'
+    body: 'Lanjutkan tanpa kode — kata sandi sudah benar. Produksi masih membutuhkannya.'
   dev_mailbox:
-    title: 'Hanya untuk pengembangan'
-    body: 'Tidak ada surat yang keluar dari mesin ini — kode telah dimasukkan ke dalam kotak surat pengembangan. Baik kotak ini maupun kotak surat itu tidak ada di produksi.'
+    title: 'Lingkungan pengembangan'
+    body: 'Tidak ada email yang keluar dari mesin ini — kode telah disimpan di kotak surel pengembangan. Tidak ada kotak ini atau kotak ini di produksi.'
 
 it:
   page_title: 'Conferma che sei tu'
@@ -256,11 +256,11 @@ it:
     mailbox: 'Apri la casella di posta'
     skip: 'Salta questo passaggio'
   dev_skip:
-    title: 'Solo per lo sviluppo'
-    body: 'Continua senza il codice — la password era corretta. La produzione la richiede sempre.'
-  dev_mailbox:
     title: 'Solo per sviluppatori'
-    body: 'Nessuna mail lascia questa macchina — il codice è stato inserito nella casella di posta per lo sviluppo. Né questa casella né quella casella di posta esistono in produzione.'
+    body: 'Continua senza codice — la password era corretta. La produzione lo richiede comunque.'
+  dev_mailbox:
+    title: 'Ambiente di sviluppo'
+    body: 'Nessuna email lascia questa macchina — il codice è stato depositato nella casella di posta di sviluppo. Né questo riquadro né questa casella esistono in produzione.'
 
 ja:
   page_title: あなたであることを確認
@@ -278,11 +278,11 @@ ja:
     mailbox: メールボックスを開く
     skip: このステップをスキップ
   dev_skip:
-    title: 開発者専用
-    body: 'コードなしで進んでください — パスワードは正しかったです。本番環境では常に要求されます。'
-  dev_mailbox:
     title: 開発専用
-    body: 'このマシンからメールは送信されません — コードは開発用メールボックスにドロップされました。このボックスもあのメールボックスも本番環境には存在しません。'
+    body: 'コードなしで続行 — パスワードは正しかった。プロダクションでは依然として要求されています。'
+  dev_mailbox:
+    title: 開発環境
+    body: 'このマシンからはメールは送信されません — コードは開発メールボックスに配置されました。このセクションとこのボックスはプロダクションには存在しません。'
 
 ko:
   page_title: '본인 확인'
@@ -297,14 +297,14 @@ ko:
     use_backup: '백업 코드 사용'
     use_app: '앱 사용'
     cancel: '다른 계정 사용'
-    mailbox: '메일box 열기'
+    mailbox: '메일함 열기'
     skip: '이 단계 건너뛰기'
   dev_skip:
     title: '개발 전용'
-    body: '코드 없이 진행하세요 — 비밀번호는 맞았습니다. 프로덕션은 항상 요청합니다.'
+    body: '코드 없이 계속 진행하세요 — 비밀번호가 맞았습니다. 프로덕션에서는 여전히 요청합니다.'
   dev_mailbox:
-    title: '개발 전용'
-    body: '이 기계에서 나가는 메일은 없습니다 — 코드는 개발 메일box에 저장되었습니다. 이 박스와 저 메일box는 프로덕션에 존재하지 않습니다.'
+    title: '개발 환경'
+    body: '이 머신에서 이메일이 발송되지 않습니다 — 코드는 개발 메일함에 배포되었습니다. 이 알림과 이 메일함은 프로덕션에 존재하지 않습니다.'
 
 nl:
   page_title: 'Bevestig dat jij het bent'
@@ -323,10 +323,10 @@ nl:
     skip: 'Sla deze stap over'
   dev_skip:
     title: 'Alleen voor ontwikkeling'
-    body: 'Ga verder zonder de code — het wachtwoord was correct. Productie vraagt er altijd om.'
+    body: 'Ga door zonder de code — het wachtwoord was correct. De productie vraagt er nog steeds om.'
   dev_mailbox:
-    title: 'Alleen voor ontwikkeling'
-    body: 'Geen post verlaat deze machine — de code is in de ontwikkelingsmailbox geplaatst. Noch deze box, noch die mailbox bestaat in productie.'
+    title: Ontwikkelomgeving
+    body: 'Geen e-mail verlaat deze machine — de code is in de ontwikkelingsmailbox geplaatst. Noch dit venster, noch deze mailbox bestaan in productie.'
 
 pl:
   page_title: 'Potwierdź, że to ty'
@@ -345,10 +345,10 @@ pl:
     skip: 'Pomiń ten krok'
   dev_skip:
     title: 'Tylko dla deweloperów'
-    body: 'Przejdź dalej bez kodu — hasło było poprawne. Produkcja zawsze o to pyta.'
+    body: 'Kontynuuj bez kodu — hasło było poprawne. Produkcja wciąż tego wymaga.'
   dev_mailbox:
-    title: 'Tylko dla deweloperów'
-    body: 'Żaden mail nie wychodzi z tej maszyny — kod został umieszczony w skrzynce pocztowej dewelopera. Ani ta skrzynka, ani tamta skrzynka pocztowa nie istnieją w produkcji.'
+    title: 'Środowisko deweloperskie'
+    body: 'Żaden e-mail nie opuszcza tej maszyny — kod został umieszczony w skrzynce pocztowej dewelopera. Ani ten komunikat, ani ta skrzynka nie istnieją w produkcji.'
 
 pt_BR:
   page_title: 'Confirme que é você'
@@ -367,10 +367,10 @@ pt_BR:
     skip: 'Pular esta etapa'
   dev_skip:
     title: 'Somente para desenvolvimento'
-    body: 'Continue sem o código — a senha estava correta. A produção sempre pede isso.'
+    body: 'Continue sem o código — a senha estava correta. A produção ainda a solicita.'
   dev_mailbox:
-    title: 'Apenas para desenvolvimento'
-    body: 'Nenhum e-mail sai desta máquina — o código foi colocado na caixa de entrada de desenvolvimento. Nem esta caixa nem aquela caixa de entrada existem em produção.'
+    title: 'Ambiente de desenvolvimento'
+    body: 'Nenhum e-mail sai desta máquina — o código foi enviado para a caixa de entrada de desenvolvimento. Nem este painel nem esta caixa existem na produção.'
 
 ru:
   page_title: 'Подтвердите, что это вы'
@@ -388,11 +388,11 @@ ru:
     mailbox: 'Открыть почтовый ящик'
     skip: 'Пропустить этот шаг'
   dev_skip:
-    title: 'Только для разработчиков'
-    body: 'Продолжить без кода — пароль был правильным. В продакшене он всегда требуется.'
-  dev_mailbox:
     title: 'Только для разработки'
-    body: 'Почта не покидает этот компьютер — код был помещён в почтовый ящик для разработки. Ни этот ящик, ни тот почтовый ящик не существуют в производственной среде.'
+    body: 'Продолжайте без кода — пароль был правильным. Продакшн все еще требует этого.'
+  dev_mailbox:
+    title: 'Разработческая среда'
+    body: 'Ни одно письмо не покидает эту машину — код был помещен в почтовый ящик для разработки. Ни этого блока, ни этого ящика не существует в продакшне.'
 
 th:
   page_title: ยืนยันว่าคุณคือผู้ใช้งาน
@@ -407,14 +407,14 @@ th:
     use_backup: ใช้รหัสสำรอง
     use_app: ใช้แอป
     cancel: ใช้บัญชีอื่น
-    mailbox: เปิดกล่องจดหมาย
+    mailbox: เปิดกล่องอีเมล
     skip: ข้ามขั้นตอนนี้
   dev_skip:
     title: สำหรับการพัฒนาเท่านั้น
-    body: 'ดำเนินการต่อโดยไม่ต้องใช้โค้ด — รหัสผ่านถูกต้องแล้ว การผลิตมักจะขอให้ใส่มัน.'
+    body: 'ดำเนินการต่อโดยไม่ต้องใช้โค้ด — รหัสผ่านถูกต้องแล้ว การผลิตยังคงร้องขออยู่เสมอ.'
   dev_mailbox:
-    title: สำหรับการพัฒนาเท่านั้น
-    body: 'ไม่มีอีเมลใดๆ ออกจากเครื่องนี้ — โค้ดถูกวางไว้ในกล่องจดหมายสำหรับการพัฒนา กล่องนี้และกล่องจดหมายดังกล่าวไม่มีอยู่ในสภาพการผลิต.'
+    title: สภาพแวดล้อมการพัฒนา
+    body: 'ไม่มีอีเมลใดออกจากเครื่องนี้ — โค้ดได้ถูกส่งไปยังกล่องอีเมลสำหรับการพัฒนา ทั้งกล่องนี้และกล่องนี้ไม่มีอยู่ในผลิตภัณฑ์.'
 
 tr:
   page_title: 'Kimliğinizi Doğrulayın'
@@ -429,14 +429,14 @@ tr:
     use_backup: 'Yedek kodu kullan'
     use_app: 'Uygulamayı kullan'
     cancel: 'Başka bir hesabı kullan'
-    mailbox: 'Postayı aç'
+    mailbox: 'Posta kutusunu aç'
     skip: 'Bu adımı atla'
   dev_skip:
     title: 'Sadece geliştirme'
-    body: 'Koda gerek kalmadan devam et — şifre doğruydu. Üretim her zaman onu ister.'
+    body: 'Koda gerek olmadan devam edin — şifre doğruydu. Üretim her zaman bunu talep ediyor.'
   dev_mailbox:
-    title: 'Sadece geliştirme'
-    body: 'Bu makineden hiçbir e-posta çıkmaz — kod geliştirme posta kutusuna bırakıldı. Bu kutu veya o posta kutusu üretimde mevcut değildir.'
+    title: 'Geliştirme ortamı'
+    body: 'Bu makineden hiçbir e-posta çıkmaz — kod geliştirme posta kutusuna bırakıldı. Ne bu alan ne de bu kutu üretimde mevcut.'
 
 ur:
   page_title: 'یہ تصدیق کریں کہ یہ آپ ہیں'
@@ -452,13 +452,13 @@ ur:
     use_app: 'ایپ استعمال کریں'
     cancel: 'دوسرے اکاؤنٹ کا استعمال کریں'
     mailbox: 'میل باکس کھولیں'
-    skip: 'اس مرحلے کو چھوڑ دیں'
+    skip: 'اس مرحلے کو چھوڑیں'
   dev_skip:
-    title: 'صرف ترقی کے لئے'
-    body: 'کوڈ کے بغیر آگے بڑھیں — پاس ورڈ درست تھا۔ پروڈکشن ہمیشہ اس کی درخواست کرتی ہے۔'
-  dev_mailbox:
     title: 'صرف ترقیاتی'
-    body: 'اس مشین سے کوئی میل نہیں جاتی - کوڈ ترقیاتی میل باکس میں ڈالا گیا تھا۔ نہ ہی یہ باکس اور نہ ہی وہ میل باکس پیداوار میں موجود ہیں۔'
+    body: 'کوڈ کے بغیر جاری رکھیں — پاس ورڈ درست تھا۔ پیداوار ابھی بھی اس کی درخواست کرتی ہے۔'
+  dev_mailbox:
+    title: 'ترقیاتی ماحول'
+    body: 'کوئی ای میل اس مشین سے باہر نہیں جاتی — کوڈ ترقیاتی میل باکس میں جمع کیا گیا ہے۔ نہ تو یہ انکار اور نہ ہی یہ باکس پیداوار میں موجود ہیں۔'
 
 vi:
   page_title: 'Xác nhận bạn là người'
@@ -476,11 +476,11 @@ vi:
     mailbox: 'Mở hộp thư'
     skip: 'Bỏ qua bước này'
   dev_skip:
-    title: 'Chỉ dành cho phát triển'
-    body: 'Tiếp tục mà không cần mã — mật khẩu đã đúng. Sản xuất luôn yêu cầu điều đó.'
+    title: 'Dành cho phát triển'
+    body: 'Tiếp tục mà không cần mã — mật khẩu đã chính xác. Sản xuất vẫn yêu cầu điều này.'
   dev_mailbox:
-    title: 'Chỉ dành cho phát triển'
-    body: 'Không có thư nào rời khỏi máy này — mã đã được đưa vào hộp thư phát triển. Cả hộp này và hộp thư đó đều không tồn tại trong sản xuất.'
+    title: 'Môi trường phát triển'
+    body: 'Không có email nào rời khỏi máy này — mã đã được đặt vào hộp thư phát triển. Cả khung này và hộp này đều không tồn tại trong môi trường sản xuất.'
 
 zh:
   page_title: 确认是您
@@ -499,7 +499,7 @@ zh:
     skip: 跳过此步骤
   dev_skip:
     title: 仅限开发
-    body: 继续进行，无需代码——密码是正确的。生产环境总是需要它。
+    body: '继续进行，无需代码 — 密码是正确的。生产环境仍然需要它。'
   dev_mailbox:
-    title: 仅限开发
-    body: 没有邮件离开这台机器——代码被放入开发邮箱。这个邮箱和那个邮箱在生产环境中不存在。
+    title: 开发环境
+    body: '没有电子邮件会离开这台机器 — 代码已放入开发邮箱中。这个框和这个邮箱在生产环境中不存在。'

@@ -17,7 +17,7 @@ fr:
 zh:
   page_title: 使用条款
   page_icon: 'ph:bold/file-text'
-  intro: '继续之前，请接受有效的使用条款（版本 %version%）。'
+  intro: '要继续，请接受当前有效的使用条款（版本 %version%）。'
   action:
     read: 阅读使用条款
     decline: 拒绝并退出
@@ -25,73 +25,73 @@ zh:
 ar:
   page_title: 'شروط الاستخدام'
   page_icon: 'ph:bold/file-text'
-  intro: 'للمتابعة، يرجى قبول شروط الاستخدام السارية (الإصدار %version%).'
+  intro: 'للمتابعة، يرجى قبول شروط الاستخدام السارية (النسخة %version%).'
   action:
     read: 'قراءة شروط الاستخدام'
     decline: 'رفض وتسجيل الخروج'
 
 hi:
-  page_title: 'उपयोग के नियम'
+  page_title: 'उपयोग की शर्तें'
   page_icon: 'ph:bold/file-text'
-  intro: 'आगे बढ़ने के लिए, लागू उपयोग के नियमों को स्वीकार करें (संस्करण %version%).'
+  intro: 'जारी रखने के लिए, कृपया लागू उपयोग की शर्तों को स्वीकार करें (संस्करण %version%).'
   action:
-    read: 'उपयोग के नियम पढ़ें'
-    decline: 'अस्वीकृत करें और साइन आउट करें'
+    read: 'उपयोग की शर्तें पढ़ें'
+    decline: 'अस्वीकृत करें और लॉगआउट करें'
 
 he:
-  page_title: 'תנאי שימוש'
+  page_title: 'תנאי השימוש'
   page_icon: 'ph:bold/file-text'
-  intro: 'כדי להמשיך, יש לקבל את תנאי השימוש בתוקף (גרסה %version%).'
+  intro: 'כדי להמשיך, אנא קבל את תנאי השימוש בתוקף (גרסה %version%).'
   action:
     read: 'קרא את תנאי השימוש'
-    decline: 'סרב וצא מהמערכת'
+    decline: 'סירוב והתנתקות'
 
 fa:
   page_title: 'شرایط استفاده'
   page_icon: 'ph:bold/file-text'
   intro: 'برای ادامه، شرایط استفاده جاری (نسخه %version%) را بپذیرید.'
   action:
-    read: 'شرایط استفاده را بخوانید'
-    decline: 'رد کردن و خروج'
+    read: 'خواندن شرایط استفاده'
+    decline: 'رد کردن و خروج از حساب'
 
 ur:
   page_title: 'استعمال کی شرائط'
   page_icon: 'ph:bold/file-text'
-  intro: 'آگے بڑھنے کے لیے، نافذ العمل استعمال کی شرائط کو قبول کریں (ورژن %version%)۔'
+  intro: 'جاری رکھنے کے لیے، موجودہ استعمال کی شرائط کو قبول کریں (ورژن %version%)۔'
   action:
     read: 'استعمال کی شرائط پڑھیں'
-    decline: 'انکار کریں اور سائن آؤٹ کریں'
+    decline: 'انکار کریں اور لاگ آؤٹ ہوں'
 
 ja:
   page_title: 利用規約
   page_icon: 'ph:bold/file-text'
-  intro: '続行するには、現在の利用規約（バージョン %version%）に同意してください。'
+  intro: '引き続き、現在の利用規約に同意してください（バージョン %version%）。'
   action:
     read: 利用規約を読む
-    decline: 拒否してサインアウト
+    decline: 拒否してログアウトする
 
 ko:
   page_title: '이용 약관'
   page_icon: 'ph:bold/file-text'
-  intro: '계속하려면 적용 중인 이용 약관(버전 %version%)에 동의하십시오.'
+  intro: '계속하려면 현재 이용 약관에 동의하십시오 (버전 %version%).'
   action:
     read: '이용 약관 읽기'
-    decline: '거부하고 로그아웃'
+    decline: '거부하고 로그아웃하기'
 
 bn:
   page_title: 'ব্যবহারের শর্তাবলী'
   page_icon: 'ph:bold/file-text'
-  intro: 'অগ্রসর হতে, কার্যকর শর্তাবলী মেনে নিন (সংস্করণ %version%)।'
+  intro: 'অগ্রসর হতে, কার্যকর ব্যবহারের শর্তাবলী মেনে নিন (সংস্করণ %version%).'
   action:
     read: 'ব্যবহারের শর্তাবলী পড়ুন'
-    decline: 'অস্বীকার করুন এবং সাইন আউট করুন'
+    decline: 'অস্বীকার করুন এবং লগ আউট করুন'
 
 th:
-  page_title: เงื่อนไขการใช้งาน
+  page_title: ข้อกำหนดการใช้งาน
   page_icon: 'ph:bold/file-text'
-  intro: 'เพื่อดำเนินการต่อ โปรดยอมรับเงื่อนไขการใช้งานที่มีผล (เวอร์ชัน %version%)'
+  intro: 'เพื่อดำเนินการต่อ กรุณายอมรับข้อกำหนดการใช้งานที่มีผลบังคับใช้ (เวอร์ชัน %version%)'
   action:
-    read: อ่านเงื่อนไขการใช้งาน
+    read: อ่านข้อกำหนดการใช้งาน
     decline: ปฏิเสธและออกจากระบบ
 
 de:
@@ -105,10 +105,10 @@ de:
 fi:
   page_title: Käyttöehdot
   page_icon: 'ph:bold/file-text'
-  intro: 'Jatkaaksesi hyväksy voimassa olevat käyttöehdot (versio %version%).'
+  intro: 'Jatkaaksesi, hyväksy voimassa olevat käyttöehdot (versio %version%).'
   action:
     read: 'Lue käyttöehdot'
-    decline: 'Hylkää ja kirjaudu ulos'
+    decline: 'Kieltäydy ja kirjaudu ulos'
 
 ru:
   page_title: 'Условия использования'
@@ -116,7 +116,7 @@ ru:
   intro: 'Чтобы продолжить, примите действующие условия использования (версия %version%).'
   action:
     read: 'Прочитать условия использования'
-    decline: 'Отклонить и выйти'
+    decline: 'Отказаться и выйти'
 
 pl:
   page_title: 'Warunki korzystania'
@@ -127,36 +127,36 @@ pl:
     decline: 'Odmów i wyloguj się'
 
 es:
-  page_title: 'Términos de uso'
+  page_title: 'Condiciones de uso'
   page_icon: 'ph:bold/file-text'
-  intro: 'Para continuar, acepta los términos de uso vigentes (versión %version%).'
+  intro: 'Para continuar, acepta las condiciones de uso vigentes (versión %version%).'
   action:
-    read: 'Leer los términos de uso'
-    decline: 'Rechazar y cerrar sesión'
+    read: 'Leer las condiciones de uso'
+    decline: 'Rechazar y desconectarse'
 
 it:
-  page_title: 'Termini di utilizzo'
+  page_title: "Condizioni d'uso"
   page_icon: 'ph:bold/file-text'
-  intro: 'Per continuare, accetta i termini di utilizzo in vigore (versione %version%).'
+  intro: "Per continuare, accetta le condizioni d'uso vigenti (versione %version%)."
   action:
-    read: 'Leggi i termini di utilizzo'
-    decline: 'Rifiuta e disconnettiti'
+    read: "Leggi le condizioni d'uso"
+    decline: 'Rifiuta e disconnetti'
 
 pt_BR:
   page_title: 'Termos de uso'
   page_icon: 'ph:bold/file-text'
-  intro: 'Para continuar, aceite os termos de uso em vigor (versão %version%).'
+  intro: 'Para continuar, aceite os termos de uso vigentes (versão %version%).'
   action:
-    read: 'Leia os termos de uso'
-    decline: 'Recusar e sair'
+    read: 'Ler os termos de uso'
+    decline: 'Recusar e desconectar'
 
 tr:
-  page_title: 'Kullanım şartları'
+  page_title: 'Kullanım koşulları'
   page_icon: 'ph:bold/file-text'
-  intro: 'Devam etmek için geçerli kullanım şartlarını kabul edin (sürüm %version%).'
+  intro: 'Devam etmek için, geçerli kullanım koşullarını kabul edin (sürüm %version%).'
   action:
-    read: 'Kullanım şartlarını oku'
-    decline: 'Reddet ve çık'
+    read: 'Kullanım koşullarını oku'
+    decline: 'Reddet ve çıkış yap'
 
 vi:
   page_title: 'Điều khoản sử dụng'
@@ -167,17 +167,17 @@ vi:
     decline: 'Từ chối và đăng xuất'
 
 id:
-  page_title: 'Syarat penggunaan'
+  page_title: 'Syarat dan ketentuan penggunaan'
   page_icon: 'ph:bold/file-text'
-  intro: 'Untuk melanjutkan, terima syarat penggunaan yang berlaku (versi %version%).'
+  intro: 'Untuk melanjutkan, terima syarat dan ketentuan penggunaan yang berlaku (versi %version%).'
   action:
-    read: 'Baca syarat penggunaan'
+    read: 'Baca syarat dan ketentuan penggunaan'
     decline: 'Tolak dan keluar'
 
 nl:
-  page_title: 'Algemene voorwaarden'
+  page_title: Gebruiksvoorwaarden
   page_icon: 'ph:bold/file-text'
-  intro: 'Om door te gaan, accepteer de geldende algemene voorwaarden (versie %version%).'
+  intro: 'Om door te gaan, accepteer de geldende gebruiksvoorwaarden (versie %version%).'
   action:
-    read: 'Lees de algemene voorwaarden'
-    decline: 'Weigeren en afmelden'
+    read: 'Lees de gebruiksvoorwaarden'
+    decline: 'Weigeren en uitloggen'

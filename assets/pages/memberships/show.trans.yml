@@ -21,9 +21,9 @@ zh:
   page_icon: 'ph:bold/user-gear'
   field:
     member: 成员
-    group: 小组
+    group: 组
   grants:
-    title: 访问权限
+    title: 访问
 
 ar:
   page_title: عضو
@@ -32,7 +32,7 @@ ar:
     member: عضو
     group: مجموعة
   grants:
-    title: الوصول
+    title: وصول
 
 hi:
   page_title: सदस्य
@@ -66,7 +66,7 @@ ur:
   page_icon: 'ph:bold/user-gear'
   field:
     member: رکن
-    group: گروہ
+    group: گروپ
   grants:
     title: رسائی
 
@@ -86,14 +86,14 @@ ko:
     member: 회원
     group: 그룹
   grants:
-    title: '접근 권한'
+    title: 접근
 
 bn:
   page_title: সদস্য
   page_icon: 'ph:bold/user-gear'
   field:
     member: সদস্য
-    group: গ্রুপ
+    group: গোষ্ঠী
   grants:
     title: অ্যাক্সেস
 
@@ -104,7 +104,7 @@ th:
     member: สมาชิก
     group: กลุ่ม
   grants:
-    title: การเข้าถึง
+    title: เข้าถึง
 
 de:
   page_title: Mitglied
@@ -120,7 +120,7 @@ fi:
   page_icon: 'ph:bold/user-gear'
   field:
     member: Jäsen
-    group: Ryhmä
+    group: Ryhmät
   grants:
     title: Pääsy
 

@@ -27,7 +27,7 @@ fr:
     waiting: 'En attente de son titulaire'
 
 zh:
-  search: 地址、用户名、姓名
+  search: 一个地址，一个用户名，一个名字
   column:
     account: 账户
     email: 电子邮件
@@ -36,23 +36,23 @@ zh:
     last_login: 最后登录
   state:
     active: 活跃
-    disabled: 禁用
-    locked: 锁定
-    waiting: 等待持有者
+    disabled: 已禁用
+    locked: 已锁定
+    waiting: 等待持有人
 
 ar:
   search: 'عنوان، اسم مستخدم، اسم'
   column:
-    account: الحساب
+    account: حساب
     email: 'البريد الإلكتروني'
-    roles: الأدوار
-    state: الحالة
+    roles: أدوار
+    state: حالة
     last_login: 'آخر تسجيل دخول'
   state:
     active: نشط
     disabled: معطل
     locked: مغلق
-    waiting: 'في انتظار صاحبه'
+    waiting: 'في انتظار صاحبها'
 
 hi:
   search: 'एक पता, एक उपयोगकर्ता नाम, एक नाम'
@@ -61,26 +61,26 @@ hi:
     email: ईमेल
     roles: भूमिकाएँ
     state: राज्य
-    last_login: 'अंतिम साइन-इन'
+    last_login: 'अंतिम लॉगिन'
   state:
     active: सक्रिय
     disabled: अक्षम
     locked: 'लॉक किया गया'
-    waiting: 'इसके धारक की प्रतीक्षा कर रहा है'
+    waiting: 'उसके धारक की प्रतीक्षा में'
 
 he:
   search: 'כתובת, שם משתמש, שם'
   column:
-    account: חשבון
+    account: חשבונית
     email: 'דוא"ל'
     roles: תפקידים
-    state: סטטוס
-    last_login: 'כניסה אחרונה'
+    state: מצב
+    last_login: 'התחברות אחרונה'
   state:
     active: פעיל
     disabled: מושבת
     locked: נעול
-    waiting: 'ממתין למחזיק שלו'
+    waiting: 'ממתין לבעלים שלה'
 
 fa:
   search: 'یک آدرس، یک نام کاربری، یک نام'
@@ -94,10 +94,10 @@ fa:
     active: فعال
     disabled: غیرفعال
     locked: 'قفل شده'
-    waiting: 'در انتظار صاحب آن'
+    waiting: 'در انتظار دارنده‌اش'
 
 ur:
-  search: 'ایک پتہ، ایک صارف نام، ایک نام'
+  search: 'ایک پتہ، ایک صارف کا نام، ایک نام'
   column:
     account: اکاؤنٹ
     email: 'ای میل'
@@ -107,22 +107,22 @@ ur:
   state:
     active: فعال
     disabled: 'غیر فعال'
-    locked: 'قفل ہے'
-    waiting: 'اس کے حامل کے لیے انتظار'
+    locked: 'قفل شدہ'
+    waiting: 'اپنے مالک کا انتظار'
 
 ja:
-  search: 住所、ユーザー名、名前
+  search: アドレス、ユーザー名、名前
   column:
     account: アカウント
     email: メール
     roles: ロール
-    state: ステータス
-    last_login: 最終サインイン
+    state: 状態
+    last_login: 最終ログイン
   state:
     active: アクティブ
     disabled: 無効
-    locked: ロック済み
-    waiting: 保有者を待機中
+    locked: ロック中
+    waiting: 所有者を待っています
 
 ko:
   search: '주소, 사용자 이름, 이름'
@@ -136,7 +136,7 @@ ko:
     active: 활성
     disabled: 비활성
     locked: 잠김
-    waiting: '소유자를 기다리는 중'
+    waiting: '소유자 대기 중'
 
 bn:
   search: 'একটি ঠিকানা, একটি ব্যবহারকারীর নাম, একটি নাম'
@@ -144,26 +144,26 @@ bn:
     account: অ্যাকাউন্ট
     email: ইমেইল
     roles: ভূমিকা
-    state: রাষ্ট্র
-    last_login: 'সর্বশেষ সাইন ইন'
+    state: অবস্থা
+    last_login: 'শেষ লগইন'
   state:
     active: সক্রিয়
     disabled: অক্ষম
-    locked: 'লক করা'
-    waiting: 'এর ধারকের জন্য অপেক্ষা করছে'
+    locked: লকড
+    waiting: 'ধারকের অপেক্ষায়'
 
 th:
   search: 'ที่อยู่, ชื่อผู้ใช้, ชื่อ'
   column:
     account: บัญชี
     email: อีเมล
-    roles: สิทธิ์
+    roles: บทบาท
     state: สถานะ
     last_login: เข้าสู่ระบบล่าสุด
   state:
     active: ใช้งาน
-    disabled: ถูกปิดใช้งาน
-    locked: ถูกล็อก
+    disabled: ปิดการใช้งาน
+    locked: ล็อค
     waiting: รอผู้ถือ
 
 de:
@@ -178,7 +178,7 @@ de:
     active: Aktiv
     disabled: Deaktiviert
     locked: Gesperrt
-    waiting: 'Wartet auf den Inhaber'
+    waiting: 'Wartend auf den Inhaber'
 
 fi:
   search: 'Osoite, käyttäjänimi, nimi'
@@ -187,12 +187,12 @@ fi:
     email: Sähköposti
     roles: Roolit
     state: Tila
-    last_login: 'Viimeisin kirjautuminen'
+    last_login: 'Viimeksi kirjautunut'
   state:
     active: Aktiivinen
-    disabled: 'Poistettu käytöstä'
+    disabled: 'Poissa käytöstä'
     locked: Lukittu
-    waiting: 'Odottaa omistajaa'
+    waiting: 'Odottamassa omistajaa'
 
 ru:
   search: 'Адрес, имя пользователя, имя'
@@ -206,7 +206,7 @@ ru:
     active: Активен
     disabled: Отключен
     locked: Заблокирован
-    waiting: 'Ожидание владельца'
+    waiting: 'Ожидает своего владельца'
 
 pl:
   search: 'Adres, nazwa użytkownika, imię'
@@ -218,9 +218,9 @@ pl:
     last_login: 'Ostatnie logowanie'
   state:
     active: Aktywny
-    disabled: Nieaktywny
+    disabled: Wyłączony
     locked: Zablokowany
-    waiting: 'Oczekuje na posiadacza'
+    waiting: 'Oczekuje na właściciela'
 
 es:
   search: 'Una dirección, un nombre de usuario, un nombre'
@@ -232,9 +232,9 @@ es:
     last_login: 'Último inicio de sesión'
   state:
     active: Activo
-    disabled: Deshabilitado
+    disabled: Desactivado
     locked: Bloqueado
-    waiting: 'Esperando a su titular'
+    waiting: 'En espera de su titular'
 
 it:
   search: 'Un indirizzo, un nome utente, un nome'
@@ -248,7 +248,7 @@ it:
     active: Attivo
     disabled: Disabilitato
     locked: Bloccato
-    waiting: 'In attesa del suo proprietario'
+    waiting: 'In attesa del suo titolare'
 
 pt_BR:
   search: 'Um endereço, um nome de usuário, um nome'
@@ -257,7 +257,7 @@ pt_BR:
     email: Email
     roles: Funções
     state: Estado
-    last_login: 'Último acesso'
+    last_login: 'Último login'
   state:
     active: Ativo
     disabled: Desativado
@@ -279,13 +279,13 @@ tr:
     waiting: 'Sahibini bekliyor'
 
 vi:
-  search: 'Địa chỉ, tên người dùng, tên'
+  search: 'Một địa chỉ, một tên người dùng, một tên'
   column:
     account: 'Tài khoản'
     email: Email
     roles: 'Vai trò'
     state: 'Trạng thái'
-    last_login: 'Lần đăng nhập cuối'
+    last_login: 'Đăng nhập cuối'
   state:
     active: 'Đang hoạt động'
     disabled: 'Đã bị vô hiệu hóa'
@@ -293,13 +293,13 @@ vi:
     waiting: 'Đang chờ người sở hữu'
 
 id:
-  search: 'Alamat, nama pengguna, nama'
+  search: 'Sebuah alamat, nama pengguna, sebuah nama'
   column:
     account: Akun
     email: Email
     roles: Peran
     state: Status
-    last_login: 'Terakhir masuk'
+    last_login: 'Login Terakhir'
   state:
     active: Aktif
     disabled: Dinonaktifkan
@@ -316,6 +316,6 @@ nl:
     last_login: 'Laatste aanmelding'
   state:
     active: Actief
-    disabled: Inactief
+    disabled: Deactief
     locked: Vergrendeld
-    waiting: 'Wachtend op de houder'
+    waiting: 'In afwachting van de houder'

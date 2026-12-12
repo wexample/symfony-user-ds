@@ -44,17 +44,17 @@ zh:
     activity: 活动
   action:
     edit: 编辑
-    impersonate: 模拟身份
+    impersonate: 冒充
     deactivate: 停用
     reactivate: 重新激活
     lock: 锁定
     unlock: 解锁
     password-mail: 重置密码
-    password-mail_activation: 重新发送激活邮件
+    password-mail_activation: 重新发送激活
   confirm:
     accept: 确认
-    deactivate: '%name% 将无法登录，直到重新激活。'
-    lock: '%name% 将被阻止登录，直到解锁。'
+    deactivate: '%name% 将无法再登录，直到重新激活。'
+    lock: '%name% 将被禁止登录，直到解锁。'
     password-mail: '%name% 将收到一封邮件以选择新密码。'
     password-mail_activation: '%name% 将再次收到激活邮件。'
 
@@ -64,19 +64,19 @@ ar:
     activity: نشاط
   action:
     edit: تعديل
-    impersonate: 'تقمص شخصية'
+    impersonate: 'تقمص الشخصية'
     deactivate: تعطيل
     reactivate: 'إعادة تفعيل'
     lock: قفل
-    unlock: فتح
+    unlock: 'فتح القفل'
     password-mail: 'إعادة تعيين كلمة المرور'
-    password-mail_activation: 'إعادة إرسال التفعيل'
+    password-mail_activation: 'إعادة إرسال تفعيل'
   confirm:
     accept: تأكيد
-    deactivate: '%name% لن يتمكن من تسجيل الدخول، حتى يتم إعادة تفعيله.'
-    lock: 'سيتم منع %name% من تسجيل الدخول، حتى يتم فتحه.'
-    password-mail: 'سيتم إرسال بريد إلى %name% لاختيار كلمة مرور جديدة.'
-    password-mail_activation: 'سيتم إرسال بريد التفعيل مرة أخرى إلى %name%.'
+    deactivate: '%name% لن يتمكن من تسجيل الدخول حتى يتم إعادة تفعيله.'
+    lock: '%name% سيمنع من تسجيل الدخول حتى يتم فتح قفله.'
+    password-mail: '%name% سيتلقى بريدًا لاختيار كلمة مرور جديدة.'
+    password-mail_activation: '%name% سيتلقى مرة أخرى بريد التفعيل.'
 
 hi:
   tab:
@@ -84,39 +84,39 @@ hi:
     activity: गतिविधि
   action:
     edit: 'संपादित करें'
-    impersonate: 'प्रतिनिधित्व करें'
+    impersonate: 'जैसे दिखना'
     deactivate: 'निष्क्रिय करें'
     reactivate: 'पुनः सक्रिय करें'
     lock: 'लॉक करें'
     unlock: 'अनलॉक करें'
     password-mail: 'पासवर्ड रीसेट करें'
-    password-mail_activation: 'सक्रियकरण पुनः भेजें'
+    password-mail_activation: 'सक्रियकरण फिर से भेजें'
   confirm:
     accept: 'पुष्टि करें'
-    deactivate: '%name% अब साइन इन नहीं कर सकेगा, जब तक पुनः सक्रिय नहीं किया जाता।'
-    lock: '%name% साइन इन नहीं कर सकेगा, जब तक अनलॉक नहीं किया जाता।'
-    password-mail: '%name% को नया पासवर्ड चुनने के लिए एक मेल भेजा जाएगा।'
-    password-mail_activation: '%name% को सक्रियकरण मेल फिर से भेजा जाएगा।'
+    deactivate: '%name% पुनः सक्रिय होने तक लॉग इन नहीं कर सकेगा।'
+    lock: '%name% अनलॉक होने तक लॉग इन नहीं कर सकेगा।'
+    password-mail: '%name% नया पासवर्ड चुनने के लिए एक मेल प्राप्त करेगा।'
+    password-mail_activation: '%name% को सक्रियण का मेल फिर से प्राप्त होगा।'
 
 he:
   tab:
     general: כללי
     activity: פעילות
   action:
-    edit: עריכה
-    impersonate: חיקוי
-    deactivate: השבתה
-    reactivate: 'הפעלה מחדש'
-    lock: נעילה
-    unlock: פתיחה
-    password-mail: 'איפוס סיסמה'
-    password-mail_activation: 'שליחת הופעת מחדש'
+    edit: ערוך
+    impersonate: 'התחפש ל'
+    deactivate: השבת
+    reactivate: 'הפעל מחדש'
+    lock: נעול
+    unlock: 'פתח נעילה'
+    password-mail: 'אפס סיסמא'
+    password-mail_activation: 'שלח מחדש את ההפעלה'
   confirm:
-    accept: אישור
-    deactivate: '%name% לא יוכל להיכנס עד שיפעל מחדש.'
-    lock: '%name% לא יוכל להיכנס עד שיפתח.'
-    password-mail: '%name% יישלח מייל לבחור סיסמה חדשה.'
-    password-mail_activation: '%name% יישלח שוב את המייל להפעלה.'
+    accept: אשר
+    deactivate: '%name% לא יוכל להתחבר עד להפעלה מחדש.'
+    lock: '%name% ימנע מהתחברות עד שיפתחו את הנעילה.'
+    password-mail: '%name% יקבל מייל לבחירת סיסמא חדשה.'
+    password-mail_activation: '%name% יקבל שוב את המייל להפעלה.'
 
 fa:
   tab:
@@ -124,59 +124,59 @@ fa:
     activity: فعالیت
   action:
     edit: ویرایش
-    impersonate: شخصیت‌سازی
+    impersonate: جایگزینی
     deactivate: 'غیرفعال کردن'
-    reactivate: 'فعال کردن مجدد'
+    reactivate: 'فعال کردن دوباره'
     lock: 'قفل کردن'
     unlock: 'باز کردن قفل'
-    password-mail: 'نشانی ایمیل برای بازنشانی رمز عبور'
-    password-mail_activation: 'ارسال مجدد ایمیل فعال‌سازی'
+    password-mail: 'تنظیم مجدد رمز عبور'
+    password-mail_activation: 'ارسال دوباره فعال‌سازی'
   confirm:
-    accept: تایید
-    deactivate: '%name% دیگر نمی‌تواند وارد شود تا زمانی که دوباره فعال شود.'
-    lock: '%name% از ورود به سیستم بازداشته خواهد شد تا زمانی که قفل آن باز شود.'
+    accept: 'تایید کردن'
+    deactivate: '%name% تا زمانی که دوباره فعال نشود، نمی‌تواند وارد شود.'
+    lock: '%name% تا زمانی که باز نشود، نمی‌تواند وارد شود.'
     password-mail: '%name% یک ایمیل برای انتخاب رمز عبور جدید دریافت خواهد کرد.'
-    password-mail_activation: 'ایمیل فعال‌سازی دوباره برای %name% ارسال خواهد شد.'
+    password-mail_activation: '%name% دوباره ایمیل فعال‌سازی را دریافت خواهد کرد.'
 
 ur:
   tab:
-    general: عام
+    general: جنرل
     activity: سرگرمی
   action:
     edit: 'ترمیم کریں'
     impersonate: 'نقل کریں'
     deactivate: 'غیر فعال کریں'
-    reactivate: 'فعال کریں'
+    reactivate: 'دوبارہ فعال کریں'
     lock: 'لاک کریں'
     unlock: 'انلاک کریں'
     password-mail: 'پاس ورڈ دوبارہ ترتیب دیں'
     password-mail_activation: 'ایکٹیویشن دوبارہ بھیجیں'
   confirm:
     accept: 'تصدیق کریں'
-    deactivate: '%name% دوبارہ فعال ہونے تک سائن ان نہیں کر پائے گا۔'
-    lock: '%name% انلاک ہونے تک سائن ان نہیں کر پائے گا۔'
-    password-mail: '%name% کو ایک ای میل بھیجی جائے گی تاکہ وہ نیا پاس ورڈ چن سکے۔'
-    password-mail_activation: '%name% کو ایک بار پھر ایکٹیویشن ای میل بھیجی جائے گی۔'
+    deactivate: '%name% دوبارہ فعال ہونے تک لاگ ان نہیں کر سکے گا۔'
+    lock: '%name% کو انلاک ہونے تک لاگ ان کرنے سے روکا جائے گا۔'
+    password-mail: '%name% کو نیا پاس ورڈ منتخب کرنے کے لیے ایک ای میل موصول ہوگا۔'
+    password-mail_activation: '%name% کو ایک بار پھر ایکٹیویشن کی ای میل موصول ہوگی۔'
 
 ja:
   tab:
     general: 一般
-    activity: 活動
+    activity: アクティビティ
   action:
     edit: 編集
-    impersonate: 代理ログイン
+    impersonate: なりすます
     deactivate: 無効化
     reactivate: 再有効化
     lock: ロック
     unlock: ロック解除
     password-mail: パスワードをリセット
-    password-mail_activation: アクティベーションを再送
+    password-mail_activation: アクティベーションを再送信
   confirm:
     accept: 確認
-    deactivate: '%name% は再有効化されるまでサインインできません。'
-    lock: '%name% はロック解除されるまでサインインできません。'
-    password-mail: '%name% に新しいパスワードを選ぶためのメールが送信されます。'
-    password-mail_activation: '%name% にアクティベーションメールが再送されます。'
+    deactivate: '%name% は再有効化されるまでログインできなくなります。'
+    lock: '%name% はロック解除されるまでログインできなくなります。'
+    password-mail: '%name% は新しいパスワードを選択するためのメールを受け取ります。'
+    password-mail_activation: '%name% は再度アクティベーションメールを受け取ります。'
 
 ko:
   tab:
@@ -184,39 +184,39 @@ ko:
     activity: 활동
   action:
     edit: 수정
-    impersonate: '가명 사용'
+    impersonate: 가장하기
     deactivate: 비활성화
     reactivate: 재활성화
     lock: 잠금
     unlock: '잠금 해제'
-    password-mail: '비밀번호 재설정 메일 보내기'
-    password-mail_activation: '활성화 메일 재전송'
+    password-mail: '비밀번호 재설정'
+    password-mail_activation: '활성화 재전송'
   confirm:
     accept: 확인
-    deactivate: '%name%는 재활성화될 때까지 로그인할 수 없습니다.'
-    lock: '%name%는 잠금 해제될 때까지 로그인할 수 없습니다.'
-    password-mail: '%name%에게 새 비밀번호 선택을 위한 메일이 전송됩니다.'
-    password-mail_activation: '%name%에게 활성화 메일이 다시 전송됩니다.'
+    deactivate: '%name%은(는) 재활성화될 때까지 로그인할 수 없습니다.'
+    lock: '%name%은(는) 잠금 해제될 때까지 로그인할 수 없습니다.'
+    password-mail: '%name%은(는) 새로운 비밀번호를 선택하기 위한 이메일을 받을 것입니다.'
+    password-mail_activation: '%name%은(는) 활성화 이메일을 다시 받을 것입니다.'
 
 bn:
   tab:
     general: সাধারণ
-    activity: কার্যকলাপ
+    activity: ক্রিয়াকলাপ
   action:
-    edit: 'সম্পাদনা করুন'
-    impersonate: 'অবতার নিন'
-    deactivate: 'নিষ্ক্রিয় করুন'
+    edit: 'সংশোধন করুন'
+    impersonate: 'প্রতিনিধিত্ব করুন'
+    deactivate: 'অক্ষম করুন'
     reactivate: 'পুনরায় সক্রিয় করুন'
     lock: 'লক করুন'
     unlock: 'আনলক করুন'
-    password-mail: 'পাসওয়ার্ড রিসেট করুন'
+    password-mail: 'পাসওয়ার্ড পুনরায় সেট করুন'
     password-mail_activation: 'সক্রিয়করণ পুনরায় পাঠান'
   confirm:
     accept: 'নিশ্চিত করুন'
-    deactivate: '%name% আর সাইন ইন করতে পারবে না, পুনরায় সক্রিয় না হওয়া পর্যন্ত।'
-    lock: '%name% সাইন ইন করতে বাধা দেওয়া হবে, আনলক না হওয়া পর্যন্ত।'
-    password-mail: '%name%কে একটি মেইল পাঠানো হবে নতুন পাসওয়ার্ড চয়নের জন্য।'
-    password-mail_activation: '%name%কে আবার সক্রিয়করণ মেইল পাঠানো হবে।'
+    deactivate: '%name% আর লগইন করতে পারবে না, পুনরায় সক্রিয় হওয়া পর্যন্ত।'
+    lock: '%name% লগইন করতে বাধা দেওয়া হবে, আনলক হওয়া পর্যন্ত।'
+    password-mail: '%name% একটি নতুন পাসওয়ার্ড নির্বাচন করার জন্য একটি ইমেল পাবে।'
+    password-mail_activation: '%name% সক্রিয়করণের জন্য আবারও একটি ইমেল পাবে।'
 
 th:
   tab:
@@ -224,18 +224,18 @@ th:
     activity: กิจกรรม
   action:
     edit: แก้ไข
-    impersonate: ทำตัวเป็น
-    deactivate: ปิดใช้งาน
-    reactivate: เปิดใช้งานอีกครั้ง
-    lock: ล็อก
-    unlock: ปลดล็อก
+    impersonate: แสดงตัวเป็น
+    deactivate: ปิดการใช้งาน
+    reactivate: เปิดการใช้งานอีกครั้ง
+    lock: ล็อค
+    unlock: ปลดล็อค
     password-mail: รีเซ็ตรหัสผ่าน
     password-mail_activation: ส่งการเปิดใช้งานอีกครั้ง
   confirm:
     accept: ยืนยัน
-    deactivate: '%name% จะไม่สามารถเข้าสู่ระบบได้ จนกว่าจะเปิดใช้งานอีกครั้ง.'
-    lock: '%name% จะไม่สามารถเข้าสู่ระบบได้ จนกว่าจะปลดล็อก.'
-    password-mail: '%name% จะได้รับอีเมลเพื่อเลือกตั้งรหัสผ่านใหม่.'
+    deactivate: '%name% จะไม่สามารถเข้าสู่ระบบได้จนกว่าจะเปิดใช้งานอีกครั้ง.'
+    lock: '%name% จะไม่สามารถเข้าสู่ระบบได้จนกว่าจะถูกปลดล็อค.'
+    password-mail: '%name% จะได้รับอีเมลเพื่อเลือก รหัสผ่านใหม่.'
     password-mail_activation: '%name% จะได้รับอีเมลการเปิดใช้งานอีกครั้ง.'
 
 de:
@@ -244,79 +244,79 @@ de:
     activity: Aktivität
   action:
     edit: Bearbeiten
-    impersonate: 'Als jemand anderes anmelden'
+    impersonate: 'Als jemand anderes auftreten'
     deactivate: Deaktivieren
     reactivate: Reaktivieren
     lock: Sperren
     unlock: Entsperren
     password-mail: 'Passwort zurücksetzen'
-    password-mail_activation: 'Aktivierungs-E-Mail erneut senden'
+    password-mail_activation: 'Aktivierung erneut senden'
   confirm:
     accept: Bestätigen
     deactivate: '%name% kann sich bis zur Reaktivierung nicht mehr anmelden.'
-    lock: '%name% kann sich bis zur Entsperrung nicht anmelden.'
+    lock: '%name% wird bis zur Entsperrung daran gehindert, sich anzumelden.'
     password-mail: '%name% erhält eine E-Mail, um ein neues Passwort auszuwählen.'
-    password-mail_activation: '%name% wird die Aktivierungs-E-Mail erneut zugesendet.'
+    password-mail_activation: '%name% erhält die Aktivierungs-E-Mail erneut.'
 
 fi:
   tab:
     general: Yleinen
     activity: Toiminta
   action:
-    edit: Muokkaa
-    impersonate: Esitä
-    deactivate: 'Poista käytöstä'
-    reactivate: 'Ota käyttöön'
-    lock: Lukitse
-    unlock: 'Avaa lukitus'
+    edit: Muokata
+    impersonate: Esittää
+    deactivate: 'Poistaa käytöstä'
+    reactivate: 'Aktivoida uudelleen'
+    lock: Lukita
+    unlock: Avaaminen
     password-mail: 'Nollaa salasana'
     password-mail_activation: 'Lähetä aktivointi uudelleen'
   confirm:
     accept: Vahvista
-    deactivate: '%name% ei voi enää kirjautua sisään, ennen kuin se otetaan uudelleen käyttöön.'
-    lock: '%name% estetään kirjautumasta sisään, ennen kuin se avataan.'
+    deactivate: '%name% ei voi enää kirjautua, ennen kuin se aktivoidaan uudelleen.'
+    lock: '%name% estetään kirjautumasta, kunnes se avataan.'
     password-mail: '%name% saa sähköpostin uuden salasanan valitsemiseksi.'
-    password-mail_activation: '%name% saa aktivointisähköpostin uudelleen.'
+    password-mail_activation: '%name% saa uudelleen aktivointisähköpostin.'
 
 ru:
   tab:
-    general: Общее
+    general: Общие
     activity: Активность
   action:
     edit: Редактировать
-    impersonate: 'Выдать полномочия'
+    impersonate: 'Выдать себя за'
     deactivate: Деактивировать
     reactivate: Реактивировать
     lock: Заблокировать
     unlock: Разблокировать
     password-mail: 'Сбросить пароль'
-    password-mail_activation: 'Повторно отправить активацию'
+    password-mail_activation: 'Отправить активацию повторно'
   confirm:
     accept: Подтвердить
-    deactivate: '%name% больше не сможет войти в систему, пока не будет реактивирован.'
-    lock: '%name% не сможет войти в систему, пока не будет разблокирован.'
-    password-mail: '%name% будет отправлено письмо для выбора нового пароля.'
-    password-mail_activation: '%name% снова будет отправлено письмо для активации.'
+    deactivate: '%name% больше не сможет войти до повторной активации.'
+    lock: '%name% будет заблокирован для входа, пока не будет разблокирован.'
+    password-mail: '%name% получит письмо для выбора нового пароля.'
+    password-mail_activation: '%name% снова получит письмо активации.'
 
 pl:
   tab:
     general: Ogólne
     activity: Aktywność
   action:
-    edit: Edytuj
-    impersonate: Zastąp
-    deactivate: Dezaktywuj
-    reactivate: Reaktywuj
-    lock: Zablokuj
-    unlock: Odblokuj
-    password-mail: 'Zresetuj hasło'
-    password-mail_activation: 'Wyślij ponownie aktywację'
+    edit: Edytować
+    impersonate: 'Podszywać się'
+    deactivate: Dezaktywować
+    reactivate: Reaktywować
+    lock: Zablokować
+    unlock: Odblokować
+    password-mail: 'Zresetować hasło'
+    password-mail_activation: 'Wysłać ponownie aktywację'
   confirm:
-    accept: Potwierdź
+    accept: Potwierdzić
     deactivate: '%name% nie będzie mógł się zalogować, aż do ponownej aktywacji.'
-    lock: '%name% nie będzie mógł się zalogować, aż do odblokowania.'
-    password-mail: '%name% otrzyma maila w celu wybrania nowego hasła.'
-    password-mail_activation: '%name% otrzyma ponownie mail aktywacyjny.'
+    lock: '%name% będzie uniemożliwiony w logowaniu, aż do odblokowania.'
+    password-mail: '%name% otrzyma e-mail, aby wybrać nowe hasło.'
+    password-mail_activation: '%name% otrzyma ponownie e-mail aktywacyjny.'
 
 es:
   tab:
@@ -329,14 +329,14 @@ es:
     reactivate: Reactivar
     lock: Bloquear
     unlock: Desbloquear
-    password-mail: 'Restablecer contraseña'
-    password-mail_activation: 'Reenviar activación'
+    password-mail: 'Restablecer la contraseña'
+    password-mail_activation: 'Reenviar la activación'
   confirm:
     accept: Confirmar
-    deactivate: '%name% ya no podrá iniciar sesión, hasta que se reactive.'
-    lock: '%name% no podrá iniciar sesión, hasta que se desbloquee.'
-    password-mail: 'Se enviará un correo a %name% para elegir una nueva contraseña.'
-    password-mail_activation: 'Se enviará nuevamente el correo de activación a %name%.'
+    deactivate: '%name% no podrá conectarse, hasta su reactivación.'
+    lock: '%name% será impedido de conectarse, hasta que sea desbloqueado.'
+    password-mail: '%name% recibirá un correo para elegir una nueva contraseña.'
+    password-mail_activation: '%name% recibirá nuevamente el correo de activación.'
 
 it:
   tab:
@@ -344,19 +344,19 @@ it:
     activity: Attività
   action:
     edit: Modifica
-    impersonate: Impersonare
+    impersonate: 'Fingere di essere'
     deactivate: Disattivare
     reactivate: Riattivare
-    lock: Bloccare
-    unlock: Sbloccare
-    password-mail: 'Reimposta password'
-    password-mail_activation: 'Invia nuovamente attivazione'
+    lock: Blocco
+    unlock: Sblocco
+    password-mail: 'Reimposta la password'
+    password-mail_activation: "Invia nuovamente l'attivazione"
   confirm:
     accept: Conferma
-    deactivate: '%name% non potrà più accedere, fino a nuova attivazione.'
-    lock: '%name% non potrà accedere, fino a sblocco.'
-    password-mail: "A %name% verrà inviata un'email per scegliere una nuova password."
-    password-mail_activation: "A %name% verrà inviata nuovamente l'email di attivazione."
+    deactivate: '%name% non potrà più accedere, fino alla sua riattivazione.'
+    lock: "%name% sarà bloccato dall'accesso, fino a quando non sarà sbloccato."
+    password-mail: "%name% riceverà un'email per scegliere una nuova password."
+    password-mail_activation: "%name% riceverà nuovamente l'email di attivazione."
 
 pt_BR:
   tab:
@@ -364,19 +364,19 @@ pt_BR:
     activity: Atividade
   action:
     edit: Editar
-    impersonate: Impersonar
+    impersonate: 'Se passar por'
     deactivate: Desativar
     reactivate: Reativar
     lock: Bloquear
     unlock: Desbloquear
-    password-mail: 'Redefinir senha'
-    password-mail_activation: 'Reenviar ativação'
+    password-mail: 'Redefinir a senha'
+    password-mail_activation: 'Reenviar a ativação'
   confirm:
     accept: Confirmar
-    deactivate: '%name% não poderá mais fazer login, até ser reativado.'
-    lock: '%name% será impedido de fazer login, até ser desbloqueado.'
-    password-mail: 'Um email será enviado para %name% para escolher uma nova senha.'
-    password-mail_activation: 'O email de ativação será enviado novamente para %name%.'
+    deactivate: '%name% não poderá mais se conectar, até sua reativação.'
+    lock: '%name% será impedido de se conectar, até que seja desbloqueado.'
+    password-mail: '%name% receberá um e-mail para escolher uma nova senha.'
+    password-mail_activation: '%name% receberá novamente o e-mail de ativação.'
 
 tr:
   tab:
@@ -388,15 +388,15 @@ tr:
     deactivate: 'Devre dışı bırak'
     reactivate: 'Tekrar etkinleştir'
     lock: Kilitle
-    unlock: 'Kilidi aç'
+    unlock: 'Kilit aç'
     password-mail: 'Şifreyi sıfırla'
-    password-mail_activation: 'Aktivasyon linkini yeniden gönder'
+    password-mail_activation: 'Aktivasyonu yeniden gönder'
   confirm:
     accept: Onayla
-    deactivate: '%name% artık oturum açamayacak, yeniden etkinleştirilene kadar.'
-    lock: '%name% oturum açamaz hale getirilecek, kilidi açılana kadar.'
-    password-mail: "%name%'ya yeni bir şifre seçmesi için bir mail gönderilecektir."
-    password-mail_activation: "%name%'ya aktivasyon maili tekrar gönderilecektir."
+    deactivate: '%name% tekrar etkinleştirilene kadar giriş yapamayacak.'
+    lock: '%name% kilit açılana kadar giriş yapamayacak.'
+    password-mail: '%name% yeni bir şifre seçmesi için bir e-posta alacak.'
+    password-mail_activation: '%name% aktivasyon e-postasını tekrar alacak.'
 
 vi:
   tab:
@@ -404,17 +404,17 @@ vi:
     activity: 'Hoạt động'
   action:
     edit: 'Chỉnh sửa'
-    impersonate: 'Đóng giả'
+    impersonate: 'Giả mạo'
     deactivate: 'Vô hiệu hóa'
     reactivate: 'Kích hoạt lại'
     lock: Khóa
     unlock: 'Mở khóa'
     password-mail: 'Đặt lại mật khẩu'
-    password-mail_activation: 'Gửi lại email kích hoạt'
+    password-mail_activation: 'Gửi lại mail kích hoạt'
   confirm:
     accept: 'Xác nhận'
-    deactivate: '%name% sẽ không còn có thể đăng nhập, cho đến khi được kích hoạt lại.'
-    lock: '%name% sẽ không thể đăng nhập, cho đến khi được mở khóa.'
+    deactivate: '%name% sẽ không thể đăng nhập cho đến khi được kích hoạt lại.'
+    lock: '%name% sẽ bị ngăn không thể đăng nhập cho đến khi được mở khóa.'
     password-mail: '%name% sẽ nhận được một email để chọn mật khẩu mới.'
     password-mail_activation: '%name% sẽ nhận lại email kích hoạt.'
 
@@ -424,17 +424,17 @@ id:
     activity: Aktivitas
   action:
     edit: Edit
-    impersonate: Meniru
+    impersonate: 'Menjadi perwakilan'
     deactivate: Nonaktifkan
     reactivate: 'Aktifkan kembali'
     lock: Kunci
     unlock: 'Buka kunci'
-    password-mail: 'Reset kata sandi'
+    password-mail: 'Atur ulang kata sandi'
     password-mail_activation: 'Kirim ulang aktivasi'
   confirm:
     accept: Konfirmasi
-    deactivate: '%name% tidak akan dapat masuk, sampai diaktifkan kembali.'
-    lock: '%name% tidak akan dapat masuk, sampai dibuka kuncinya.'
+    deactivate: '%name% tidak akan bisa masuk, sampai diaktifkan kembali.'
+    lock: '%name% akan dicegah untuk masuk, sampai dibuka kuncinya.'
     password-mail: '%name% akan menerima email untuk memilih kata sandi baru.'
     password-mail_activation: '%name% akan menerima email aktivasi lagi.'
 
@@ -444,16 +444,16 @@ nl:
     activity: Activiteit
   action:
     edit: Bewerken
-    impersonate: Imiteren
+    impersonate: 'Verkleden als'
     deactivate: Deactiveren
     reactivate: Heractiveren
     lock: Vergrendelen
     unlock: Deblokkeren
-    password-mail: 'Wachtwoord resetten'
-    password-mail_activation: 'Heractiveer activatiemail'
+    password-mail: 'Wachtwoord opnieuw instellen'
+    password-mail_activation: 'Activatie opnieuw verzenden'
   confirm:
     accept: Bevestigen
-    deactivate: '%name% kan zich niet meer aanmelden, totdat deze weer geactiveerd is.'
-    lock: '%name% kan zich niet aanmelden, totdat deze is gedeblokkeerd.'
+    deactivate: '%name% kan zich niet meer aanmelden totdat hij/zij is heractiveerd.'
+    lock: '%name% zal worden verhinderd om zich aan te melden totdat hij/zij is gedeblokkeerd.'
     password-mail: '%name% ontvangt een mail om een nieuw wachtwoord te kiezen.'
-    password-mail_activation: '%name% ontvangt de activatiemail opnieuw.'
+    password-mail_activation: '%name% ontvangt opnieuw de activatiemail.'

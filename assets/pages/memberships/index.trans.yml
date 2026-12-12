@@ -23,7 +23,7 @@ he:
   page_icon: 'ph:bold/users-three'
 
 fa:
-  page_title: اعضا
+  page_title: 'اعضای تیم'
   page_icon: 'ph:bold/users-three'
 
 ur:
@@ -35,7 +35,7 @@ ja:
   page_icon: 'ph:bold/users-three'
 
 ko:
-  page_title: 구성원
+  page_title: 회원
   page_icon: 'ph:bold/users-three'
 
 bn:
