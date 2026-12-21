@@ -6,9 +6,10 @@
     {%- if form.trusted is defined -%}
         {{ form_row(form.trusted) }}
     {%- endif -%}
-    {#- A code of the app or of a mail sends itself once complete: there is
-        nothing to press. A backup code, typed as text, keeps its button. -#}
-    {%- if 'otp_input' in form.code.vars.block_prefixes -%}
+    {#- A code of the app or of a mail sends itself once complete, a device's
+        signature once the page's script has it: there is nothing to press.
+        A backup code, typed as text, keeps its button. -#}
+    {%- if 'otp_input' in form.code.vars.block_prefixes or 'hidden' in form.code.vars.block_prefixes -%}
         {%- do form.submit.setRendered() -%}
     {%- else -%}
         {{ form_actions(form) }}

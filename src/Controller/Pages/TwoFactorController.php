@@ -13,6 +13,7 @@ use Wexample\SymfonyUser\Controller\TwoFactorSkipController;
 use Wexample\SymfonyUser\Entity\AbstractUser;
 use Wexample\SymfonyUser\Form\TwoFactorCodeForm;
 use Wexample\SymfonyUser\Routing\UserRoute;
+use Wexample\SymfonyUser\Security\TwoFactor\WebauthnTwoFactorProvider;
 use Wexample\SymfonyUser\Service\ActivationProgressService;
 use Wexample\SymfonyUser\Service\FormProcessor\TwoFactorCodeFormProcessor;
 use Wexample\SymfonyUser\Service\TwoFactorCodeService;
@@ -38,8 +39,26 @@ final class TwoFactorController extends AbstractPagesController
             return $this->redirectToRoute(UserRoute::LOGIN);
         }
 
+        $token = $tokenStorage->getToken();
+        $providers = $token->getTwoFactorProviders();
+
+        // A device first, when the account added one: a touch rather than a
+        // code to read and type. The visitor may ask for the app instead.
+        $method = $request->query->get('method');
+        $method = in_array($method, $providers, true)
+            ? $method
+            : (in_array(WebauthnTwoFactorProvider::NAME, $providers, true) && ! $request->query->has('method') ? WebauthnTwoFactorProvider::NAME : null);
+
+        if ($method && $method !== $token->getCurrentTwoFactorProvider()) {
+            $token->preferTwoFactorProvider($method);
+        }
+
         $backupCode = $request->query->getBoolean('backup');
-        $form = $formProcessor->createForm(null, [TwoFactorCodeForm::OPTION_BACKUP_CODE => $backupCode]);
+        $current = $token->getCurrentTwoFactorProvider();
+        $form = $formProcessor->createForm(null, [
+            TwoFactorCodeForm::OPTION_BACKUP_CODE => $backupCode,
+            TwoFactorCodeForm::OPTION_DEVICE => ! $backupCode && $current === WebauthnTwoFactorProvider::NAME,
+        ]);
 
         if ($request->query->has('failed')) {
             $formProcessor->addFailure($form, $codeService->getLastFailure());
@@ -47,7 +66,10 @@ final class TwoFactorController extends AbstractPagesController
 
         return $this->renderPage('index', [
             'email' => $user->getEmail(),
-            'method' => $backupCode ? 'backup_code' : $tokenStorage->getToken()->getCurrentTwoFactorProvider(),
+            'method' => $backupCode ? 'backup_code' : $current,
+            // The other ways the account has, to switch to.
+            'has_app' => in_array('totp', $providers, true),
+            'has_device' => in_array(WebauthnTwoFactorProvider::NAME, $providers, true),
             'has_backup_codes' => $user->countBackupCodes() > 0,
             'resend_wait' => $codeService->getResendWait(),
             'two_factor_code_form' => $form->createView(),

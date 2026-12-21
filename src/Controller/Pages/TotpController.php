@@ -8,11 +8,13 @@ use Symfony\Component\Security\Http\Attribute\IsGranted;
 use Wexample\SymfonyAi\Attribute\AgentRoute;
 use Wexample\SymfonyHelpers\Attribute\RouteDescription;
 use Wexample\SymfonyLoader\Controller\AbstractPagesController;
+use Wexample\SymfonyUser\Controller\WebauthnController;
 use Wexample\SymfonyUser\Entity\AbstractUser;
 use Wexample\SymfonyUser\Routing\UserRoute;
 use Wexample\SymfonyUser\Service\FormProcessor\TotpDisableFormProcessor;
 use Wexample\SymfonyUser\Service\TotpService;
 use Wexample\SymfonyUser\Service\TwoFactorPolicyService;
+use Wexample\SymfonyUser\Service\WebauthnService;
 use Wexample\SymfonyUserDs\Traits\SymfonyUserDsBundleClassTrait;
 
 /**
@@ -31,10 +33,28 @@ final class TotpController extends AbstractPagesController
     #[Route(path: '', name: UserRoute::TOTP)]
     public function index(
         TwoFactorPolicyService $policy,
-        TotpDisableFormProcessor $disableFormProcessor
+        TotpDisableFormProcessor $disableFormProcessor,
+        WebauthnService $webauthn
     ): Response {
         $user = $this->getAbstractUser();
         $required = $policy->requiresApp($user);
+
+        // Devices allowed: the page offers both ways, the app and the devices,
+        // whether either is there yet — a role that must have one chooses.
+        if ($webauthn->isEnabled()) {
+            $app = $user->isTotpAuthenticationEnabled();
+
+            return $this->renderPage('index', [
+                'enabled' => $app,
+                'required' => ! $policy->mayDisableApp($user),
+                'held' => $policy->mustSetAppUp($user),
+                'backup_codes_count' => $user->countBackupCodes(),
+                'totp_disable_form' => $app && $policy->mayDisableApp($user) ? $disableFormProcessor->createForm()->createView() : null,
+                'devices' => $webauthn->getCredentials($user),
+                'may_remove_device' => $webauthn->canRemove($user),
+                'device_csrf_token_id' => WebauthnController::CSRF_TOKEN_ID,
+            ]);
+        }
 
         if ($user->isTotpAuthenticationEnabled()) {
             return $this->renderPage('index', [

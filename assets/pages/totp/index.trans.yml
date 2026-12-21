@@ -6,6 +6,21 @@ en:
     intro: Scan this code with an authenticator app, then type the code it shows. It will then be asked at sign-in, instead of the email code.
     qr_alt: QR code to scan with the authenticator app
     secret: "Cannot scan? Type this key in the app:"
+  held: "Your role requires a second factor of your own: set up the app or add a device to go on."
+  app:
+    title: Authenticator app
+    intro: A code from an app on your phone, asked at sign-in on the devices not trusted yet.
+  devices:
+    title: Fingerprint and security keys
+    intro: This computer or phone confirms it is you — its fingerprint, its face or a security key —, asked at sign-in before the app.
+    none: No device added yet.
+    added: Added %date%
+    last_used: last used %date%
+    add: Add this device
+    remove: Remove
+    remove_confirm: Remove %name%? It will no longer confirm your sign-in.
+    required: "Your role requires a second factor: the last one cannot be removed."
+    failed: The device did not answer, or this browser cannot ask it. Try again, or set the app up.
   enabled:
     intro: Your authenticator app is asked at sign-in, on the devices not trusted yet.
     backup_codes: "Backup codes left: %count%."
@@ -14,6 +29,7 @@ en:
     intro: Turn the app off. The code will be sent by email again.
   action:
     regenerate: New backup codes
+    set_app_up: Set the app up
   steps:
     scan: Scan
     verify: Verify

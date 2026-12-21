@@ -4,12 +4,16 @@ en:
   intro:
     email_code: A code has been sent to %email%.
     totp: Type the code your authenticator app shows for this account.
-    backup_code: Type one of the backup codes given when the app was set up. Each works once.
+    backup_code: Type one of the backup codes given when the app or the first device was set up. Each works once.
+    webauthn: Confirm with this device — its fingerprint, its face or its security key.
+  device_failed: The device did not answer. Try again, or use another way below.
   resend_later: You can ask for a new code in a minute.
   action:
     resend: Send a new code
     use_backup: Use a backup code
     use_app: Use the app
+    use_device: Use a device
+    use_device_now: Use this device
     cancel: Use another account
     mailbox: Open the mailbox
     skip: Skip this step

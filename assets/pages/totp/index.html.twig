@@ -1,25 +1,95 @@
 {%- extends '@WexampleSymfonyUserDsBundle/pages/profile/layout/profile.html.twig' -%}
 
-{#- The app set up: the backup codes left, and the way out. Setting it up is
-    the setup tunnel's (tunnels/totp_setup). -#}
+{#- The second factors of the account. The app: its backup codes, the way
+    out — setting it up is the setup tunnel's (tunnels/totp_setup). Where the
+    application allows devices (`two_factor.webauthn`, `devices` given), the
+    devices beside it: each one added, the one in hand to add, and the page
+    shows whichever is there yet. -#}
 {%- block page_body -%}
+    {%- set devices_allowed = devices is defined -%}
+
+    {%- if held|default(false) -%}
+        {{ message_info('@page::held' | trans) }}
+    {%- endif -%}
+
+    {#- The app. -#}
     <section class="block block--card">
+        {%- if devices_allowed -%}
+            <div class="block--title">
+                <span class="block--title-leading">{{ icon('ph:bold/device-mobile') }}</span>
+                <span class="block--title-label">{{ '@page::app.title' | trans }}</span>
+            </div>
+        {%- endif -%}
         <div class="block--body stack--vertical">
-            <p class="lead">{{ '@page::enabled.intro' | trans }}</p>
-            <p>{{ '@page::enabled.backup_codes' | trans({'%count%': backup_codes_count}) }}</p>
-            <form method="post" action="{{ path('user_totp_regenerate') }}">
-                {{ button('ph:bold/arrow-clockwise', '@page::action.regenerate' | trans, { type: 'submit' }) }}
-            </form>
-        </div>
-    </section>
-    <section class="block block--card">
-        <div class="block--body stack--vertical">
-            {%- if required -%}
-                <p class="text-secondary">{{ '@page::disable.required' | trans }}</p>
+            {%- if enabled -%}
+                <p class="lead">{{ '@page::enabled.intro' | trans }}</p>
+                {%- if required -%}
+                    <p class="text-secondary">{{ '@page::disable.required' | trans }}</p>
+                {%- elseif totp_disable_form -%}
+                    <p>{{ '@page::disable.intro' | trans }}</p>
+                    {{ form_load(render_pass, totp_disable_form, '@WexampleSymfonyUserDsBundle/forms/totp_disable_form.html.twig') }}
+                {%- endif -%}
             {%- else -%}
-                <p>{{ '@page::disable.intro' | trans }}</p>
-                {{ form_load(render_pass, totp_disable_form, '@WexampleSymfonyUserDsBundle/forms/totp_disable_form.html.twig') }}
+                <p>{{ '@page::app.intro' | trans }}</p>
             {%- endif -%}
         </div>
+        {%- if not enabled -%}
+            <div class="block--footer block--footer--end">
+                {{ button_link('ph:bold/qr-code', '@page::action.set_app_up' | trans, path('user_totp_setup_index')) }}
+            </div>
+        {%- endif -%}
     </section>
+
+    {#- The devices. -#}
+    {%- if devices_allowed -%}
+        <section class="block block--card" data-webauthn-creation="{{ path('user_webauthn_creation_options') }}" data-webauthn-register="{{ path('user_webauthn_register') }}">
+            <div class="block--title">
+                <span class="block--title-leading">{{ icon('ph:bold/fingerprint') }}</span>
+                <span class="block--title-label">{{ '@page::devices.title' | trans }}</span>
+            </div>
+            <div class="block--body stack--vertical">
+                <p>{{ '@page::devices.intro' | trans }}</p>
+                {%- for device in devices -%}
+                    <div class="cluster totp--device">
+                        <span class="text-strong">{{ device.name }}</span>
+                        <span class="text-secondary">
+                            {{ '@page::devices.added' | trans({ '%date%': device.createdAt | date('Y-m-d') }) }}
+                            {%- if device.lastUsedAt %} · {{ '@page::devices.last_used' | trans({ '%date%': device.lastUsedAt | date('Y-m-d') }) }}{% endif -%}
+                        </span>
+                        {%- if may_remove_device -%}
+                            <form method="post" action="{{ path('user_webauthn_remove', { credentialId: device.credentialId }) }}">
+                                <input type="hidden" name="_token" value="{{ csrf_token(device_csrf_token_id) }}">
+                                {{ button('ph:bold/trash', '@page::devices.remove' | trans, {
+                                    type: 'submit',
+                                    class: 'button--flat',
+                                    confirm: { message: '@page::devices.remove_confirm' | trans({ '%name%': device.name }) },
+                                }) }}
+                            </form>
+                        {%- endif -%}
+                    </div>
+                {%- else -%}
+                    <p class="text-secondary">{{ '@page::devices.none' | trans }}</p>
+                {%- endfor -%}
+                {%- if devices and not may_remove_device -%}
+                    <p class="text-secondary">{{ '@page::devices.required' | trans }}</p>
+                {%- endif -%}
+                <p class="text-secondary" data-webauthn-failed hidden>{{ '@page::devices.failed' | trans }}</p>
+            </div>
+            <div class="block--footer block--footer--end">
+                {{ button('ph:bold/fingerprint', '@page::devices.add' | trans, { type: 'button', 'data-webauthn-add': '' }) }}
+            </div>
+        </section>
+    {%- endif -%}
+
+    {#- What stands in for the app and the devices when neither is at hand. -#}
+    {%- if enabled or devices|default([]) is not empty -%}
+        <section class="block block--card">
+            <div class="block--body stack--vertical">
+                <p>{{ '@page::enabled.backup_codes' | trans({'%count%': backup_codes_count}) }}</p>
+                <form method="post" action="{{ path('user_totp_regenerate') }}">
+                    {{ button('ph:bold/arrow-clockwise', '@page::action.regenerate' | trans, { type: 'submit' }) }}
+                </form>
+            </div>
+        </section>
+    {%- endif -%}
 {%- endblock -%}
