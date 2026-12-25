@@ -87,6 +87,7 @@
             <div class="block--body stack--vertical">
                 <p>{{ '@page::enabled.backup_codes' | trans({'%count%': backup_codes_count}) }}</p>
                 <form method="post" action="{{ path('user_totp_regenerate') }}">
+                    <input type="hidden" name="_token" value="{{ csrf_token(backup_codes_csrf_token_id) }}">
                     {{ button('ph:bold/arrow-clockwise', '@page::action.regenerate' | trans, { type: 'submit' }) }}
                 </form>
             </div>

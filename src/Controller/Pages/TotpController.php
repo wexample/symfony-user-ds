@@ -8,6 +8,7 @@ use Symfony\Component\Security\Http\Attribute\IsGranted;
 use Wexample\SymfonyAi\Attribute\AgentRoute;
 use Wexample\SymfonyHelpers\Attribute\RouteDescription;
 use Wexample\SymfonyLoader\Controller\AbstractPagesController;
+use Wexample\SymfonyUser\Controller\TotpBackupCodesController;
 use Wexample\SymfonyUser\Controller\WebauthnController;
 use Wexample\SymfonyUser\Entity\AbstractUser;
 use Wexample\SymfonyUser\Routing\UserRoute;
@@ -53,6 +54,7 @@ final class TotpController extends AbstractPagesController
                 'devices' => $webauthn->getCredentials($user),
                 'may_remove_device' => $webauthn->canRemove($user),
                 'device_csrf_token_id' => WebauthnController::CSRF_TOKEN_ID,
+                'backup_codes_csrf_token_id' => TotpBackupCodesController::CSRF_TOKEN_ID,
             ]);
         }
 
@@ -62,6 +64,7 @@ final class TotpController extends AbstractPagesController
                 'required' => $required,
                 'backup_codes_count' => $user->countBackupCodes(),
                 'totp_disable_form' => $required ? null : $disableFormProcessor->createForm()->createView(),
+                'backup_codes_csrf_token_id' => TotpBackupCodesController::CSRF_TOKEN_ID,
             ]);
         }
 
