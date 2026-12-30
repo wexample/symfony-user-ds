@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-user-ds",
   "description": "Design-system screens for symfony-user: login, second factor, password, terms, authenticator app",
-  "version": "17.0.1",
+  "version": "17.0.2",
   "type": "library",
   "license": "MIT",
   "autoload": {
