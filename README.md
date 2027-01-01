@@ -1,6 +1,6 @@
 # symfony-user-ds
 
-Version: 17.0.3
+Version: 18.0.0
 
 Design-system screens for symfony-user: login, second factor, password, terms, authenticator app
 
