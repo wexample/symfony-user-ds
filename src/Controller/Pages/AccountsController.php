@@ -9,6 +9,7 @@ use Symfony\Component\Security\Http\Attribute\IsGranted;
 use Wexample\SymfonyActivity\Class\ActivitySubject;
 use Wexample\SymfonyActivity\Repository\ActivityRepository;
 use Wexample\SymfonyAi\Attribute\AgentRoute;
+use Wexample\SymfonyDesignSystem\Attribute\MenuItem;
 use Wexample\SymfonyHelpers\Attribute\RouteDescription;
 use Wexample\SymfonyHelpers\Controller\AbstractController;
 use Wexample\SymfonyLoader\Controller\AbstractPagesController;
@@ -49,6 +50,7 @@ final class AccountsController extends AbstractPagesController
     #[AgentRoute]
     #[RouteDescription('The accounts of the application, for an administrator to manage.')]
     #[Route(path: '', name: UserRoute::ACCOUNTS)]
+    #[MenuItem(MenuItem::GROUP_ADMIN, 10)]
     public function index(AccountAdministrationService $administration): Response
     {
         $this->assertMayAdminister($administration);
